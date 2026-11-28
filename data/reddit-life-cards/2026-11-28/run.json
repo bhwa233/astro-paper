@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "archiveDate": "2026-11-28",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 10,
+    "wechat_channels": 15,
+    "wechat_mp": 82
+  },
+  "gap": 10,
+  "complete": false,
+  "model": "gemini-3.8-flash",
+  "items": [
+    {
+      "id": 1042,
+      "postId": "1xi8m2i",
+      "contentSha256": "0dfac16059a59efe6881732c13af38d04d2b561aba71bebd47ea4152fb539e1a",
+      "question": "你害怕死亡吗？比起“不再存在”，大家更恐惧的是什么",
+      "title": "比起死亡本身，人们真正恐惧的是什么",
+      "summary": "多数人并不害怕绝对的虚无，真正让人恐惧的是漫长的病痛折磨，以及放不下所爱之人的牵挂。",
+      "tags": [
+        "人性观察",
+        "身心健康",
+        "灵魂拷问",
+        "破防瞬间"
+      ],
+      "answerCount": 14,
+      "cards": [
+        {
+          "index": 1,
+          "body": "很多人并不害怕死亡本身，真正让人恐惧的是走向死亡的过程与痛苦。经历过严重车祸的人表示，车辆翻滚五次后眼前瞬间漆黑、毫无痛觉；死本身并不可怕，可怕的是死前的折磨、严重伤残以及失去生活自理能力。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "对死亡的恐惧往往是从成为父母开始的。单身时觉得随时离开都无所谓；但有了孩子后，每天都在害怕自己过早缺席，留下年幼的孩子无人庇护、孤苦伶仃。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "也有人完全不怕死，唯独惧怕失控的退行性疾病。最深的焦虑莫过于患上阿尔茨海默病或重度失智症，不仅身体机能丧失，连自己该如何体面地结束生命都无法做主。",
+          "sourceIndex": 4,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "濒死体验重塑了对死亡的认知。有老兵服役时两度陷入临床死亡，在俯瞰视角下感受到难以言喻的温暖与平静；一位产后大出血濒危的母亲也体验过这种“一切都会安好”的绝对宁静，从此彻底告别了对死亡的恐惧。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "一位年仅22岁、多次复发的癌症患者表示，自己早就习惯了肉体折磨，也不怕死本身，真正让他心碎的是不知道时间还有多久，害怕不得不早早抛下年轻的妻子孤身面对漫长余生。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "有人将恐惧归结为对未竟之事的遗憾。就像在大型游乐园里还没来得及坐遍所有想玩的项目，就被硬生生催促着必须离场关门。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "很多人的挂念微小却极其深情。有人坦言自己唯一的软肋就是家里的宠物狗，只要能确定自己走后毛孩子能被善待、有人照顾，面对死亡就再也没有任何牵挂与恐惧。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "有人用马克·吐温名言宽慰“出生前数十亿年我都是死的状态且未受困扰”；但反驳者认为，出生前没有意识与记忆，而死亡剥夺的是人已经拥有、且永不再来的存在痕迹，这才是最令人不寒而栗的。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "生活本身的沉重让部分人觉得死亡是一种解脱。有人直言现实生活带来的精神损耗和压力远超肉体消亡，如果活得并不快乐，死亡不过是一场终于可以停下来的漫长休息。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "也有人因为找到了相濡以沫的爱人而变得无所畏惧。知道自己在这个世界上被毫无保留地深爱过，也全心全意爱过了对方，生命便已经足够圆满，随时可以坦然离去。",
+          "sourceIndex": 14,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-00.png",
+          "sha256": "b64f0954e78f82138a3a139a49b03aed72595bb365f300bf3fe5a091302d437e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-01.png",
+          "sha256": "ac8f877e0b2f9ed92deeabede440a2c65aa2908fc82ebbabf101c93ecc4a3fb9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-02.png",
+          "sha256": "6f61d1ea5307390ddf36b4053708ebaa30461197fb09c37aa24e25b338d6c14b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-03.png",
+          "sha256": "1689371dcc6bb9aa154ca0e35ff93d175fcda767ef76f99f258d5f030564aefa"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-04.png",
+          "sha256": "54194b8e0e00b0bcd9b6499aa40a63b7fb7ecd80296ee329ab5a6baf147d609e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-05.png",
+          "sha256": "d6b6588737ba52528b6b86c1494c257cb2c892bd8634b1a93582637acbe6ad8f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-06.png",
+          "sha256": "f14e1d3568702f7f6f0ededf8497286201982767e9ae746ee83b9c46dd93b053"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-07.png",
+          "sha256": "056e398697928373bcc51aa8db23d710648aab6a9799a7fe03445426864ff4a5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-08.png",
+          "sha256": "a74a9ae1781195f078dad1cea54940167c23b09d770bc0ceebd39e063ae3645c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-09.png",
+          "sha256": "260b81f974e45db18e4a7d03494e009dbb47c99810081dcc036fdbded1b77fa4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/1042/card-10.png",
+          "sha256": "80854894ccda1028018be18b0b9be19c2a6a576a78a57e9016a0906930fbb17f"
+        }
+      ]
+    },
+    {
+      "id": 968,
+      "postId": "1xgqdyg",
+      "contentSha256": "84d17bc5880e9a00039325ab222ca21597ca7d6b097a6e7114a7b696304bafb2",
+      "question": "如果一觉醒来回到2006年10月27日，你会做什么？",
+      "title": "回到2006年，有人囤币有人抱头痛哭",
+      "summary": "除了抄底英伟达、比特币和楼市，更多人想挽救挚爱亲人，而父母最怕穿越抹掉孩子。",
+      "tags": [
+        "人性观察",
+        "家庭关系",
+        "婚姻情感",
+        "破防瞬间",
+        "灵魂拷问"
+      ],
+      "answerCount": 25,
+      "cards": [
+        {
+          "index": 1,
+          "body": "只能抱头痛哭。好不容易把生活过出起色，一睁眼却回到人生低谷，又胖了50磅、宿醉头疼地躺在糟糕的前任身边。更崩溃的是，原本六岁大的女儿彻底化为乌有，这种痛苦会让人当场哭到歇斯底里。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "倾家荡产把所有能拿出来的钱全砸进英伟达股票。那时候一股只要五毛多美元，紧紧攥住二十年不卖，安心等待时代的风口把财富推上顶峰。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "飞奔去医院探望躺在病床上的父亲，看着他的眼睛告诉他：这绝不是你的终点。二十年后你依然健在，不仅会牵着我的手走过婚礼红毯，还会成为一个无与伦比的好外公。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "陷入最残酷的抉择：到底还要不要和前任结婚？如果拒绝那段令人窒息的婚姻，深爱的孩子就永远不可能出生；但只要带着未来的记忆重新生活，蝴蝶效应就会让后续的因果彻底改变，原来的孩子大概率也再也回不来了。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "打算立刻去警告所有人“九一一事件”要爆发了——等一下，2006年好像早就发生过了？看来网络延迟有点严重。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "那天我18岁，在佐治亚州本宁堡基地，距步兵训练结业只剩一周，伊拉克战争正打得火热。后来我去了两次伊拉克，有了妻子和两个孩子；若重来一次，面对白纸黑字的服役合同也根本无法逃跑，只能咬牙再走一遍。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "毫不犹豫地向今生挚爱求婚。如果早知道婚礼誓词里的“至死不渝”竟然来得那么仓促短暂，当年我就绝不会因为害怕婚姻而犹豫退缩。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "立刻高中退学打工，住父母家省房租。2008年趁楼市腰斩半价买房；2009年趁能用中央处理器挖矿时挖比特币，2010年再大肆买进。等疫情期间高点全部套现，告别工薪生活，转投地产和指数基金后环游世界。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "那天距离母亲因肝衰竭去世只剩一年多，我会动用一切可能的力量去干预和挽救她，绝不让悲剧重演。",
+          "sourceIndex": 22,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "那天正好是星期五，我还在上初二，所以最想做的事就是开开心心放学回家瘫着，满心期待接下来的周末和万圣节。",
+          "sourceIndex": 11,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-00.png",
+          "sha256": "db7bd0809b92f302807c20653bce1974246cb63310d3bdf7a214cb1de7711021"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-01.png",
+          "sha256": "a99dc66a6ea00b96001b202bc21d86d5e31795e98076410d0f5281c4b446663c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-02.png",
+          "sha256": "7594fb6bcb3958ac079d66c962ea76d030a5da8a289ba9c51c6489af617d90da"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-03.png",
+          "sha256": "e999487c974cbc40faa0c9723fcd884c2680f6461045dc6c6c1a036a436ed051"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-04.png",
+          "sha256": "6ae6ebd64ff7e3063b5c3157ad2de406e8bc4777137ab0ecaed999a1f85a3f69"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-05.png",
+          "sha256": "6b327a8dc20f2a75b086879a50eedc4c53f74b1fa0a20f005bbf34597d6208bd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-06.png",
+          "sha256": "3be75ec64f53090c41fad01daf9b65241973c8d6ed9dbbb3936cddee4c4eaf5c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-07.png",
+          "sha256": "ad30974c2b51904ff3c0426c075a6c6abb210ae012cc6c242534ab028a148a92"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-08.png",
+          "sha256": "7bf46d05272c9be8b28af080753b0f3afaf5652a0ed525911363e10e2b1473ab"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-09.png",
+          "sha256": "506da9b88e3f3b63dae45f14ace7ca4264e0d2a913e19236b106d0441e731942"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-28/968/card-10.png",
+          "sha256": "0a561c25a6a1ada40f63baaf1069ec5437e2029d3de5b02be2951af4fd740d57"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 1402,
+      "postId": "1xse59e",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    },
+    {
+      "id": 1170,
+      "postId": "1xmhoas",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    },
+    {
+      "id": 1031,
+      "postId": "1xi9ov0",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-11-28",
+    "assets": [
+      {
+        "asset": "1042-card-00.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-00.png",
+        "sha256": "b64f0954e78f82138a3a139a49b03aed72595bb365f300bf3fe5a091302d437e"
+      },
+      {
+        "asset": "1042-card-01.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-01.png",
+        "sha256": "ac8f877e0b2f9ed92deeabede440a2c65aa2908fc82ebbabf101c93ecc4a3fb9"
+      },
+      {
+        "asset": "1042-card-02.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-02.png",
+        "sha256": "6f61d1ea5307390ddf36b4053708ebaa30461197fb09c37aa24e25b338d6c14b"
+      },
+      {
+        "asset": "1042-card-03.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-03.png",
+        "sha256": "1689371dcc6bb9aa154ca0e35ff93d175fcda767ef76f99f258d5f030564aefa"
+      },
+      {
+        "asset": "1042-card-04.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-04.png",
+        "sha256": "54194b8e0e00b0bcd9b6499aa40a63b7fb7ecd80296ee329ab5a6baf147d609e"
+      },
+      {
+        "asset": "1042-card-05.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-05.png",
+        "sha256": "d6b6588737ba52528b6b86c1494c257cb2c892bd8634b1a93582637acbe6ad8f"
+      },
+      {
+        "asset": "1042-card-06.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-06.png",
+        "sha256": "f14e1d3568702f7f6f0ededf8497286201982767e9ae746ee83b9c46dd93b053"
+      },
+      {
+        "asset": "1042-card-07.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-07.png",
+        "sha256": "056e398697928373bcc51aa8db23d710648aab6a9799a7fe03445426864ff4a5"
+      },
+      {
+        "asset": "1042-card-08.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-08.png",
+        "sha256": "a74a9ae1781195f078dad1cea54940167c23b09d770bc0ceebd39e063ae3645c"
+      },
+      {
+        "asset": "1042-card-09.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-09.png",
+        "sha256": "260b81f974e45db18e4a7d03494e009dbb47c99810081dcc036fdbded1b77fa4"
+      },
+      {
+        "asset": "1042-card-10.png",
+        "path": "data/reddit-life-cards/2026-11-28/1042/card-10.png",
+        "sha256": "80854894ccda1028018be18b0b9be19c2a6a576a78a57e9016a0906930fbb17f"
+      },
+      {
+        "asset": "968-card-00.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-00.png",
+        "sha256": "db7bd0809b92f302807c20653bce1974246cb63310d3bdf7a214cb1de7711021"
+      },
+      {
+        "asset": "968-card-01.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-01.png",
+        "sha256": "a99dc66a6ea00b96001b202bc21d86d5e31795e98076410d0f5281c4b446663c"
+      },
+      {
+        "asset": "968-card-02.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-02.png",
+        "sha256": "7594fb6bcb3958ac079d66c962ea76d030a5da8a289ba9c51c6489af617d90da"
+      },
+      {
+        "asset": "968-card-03.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-03.png",
+        "sha256": "e999487c974cbc40faa0c9723fcd884c2680f6461045dc6c6c1a036a436ed051"
+      },
+      {
+        "asset": "968-card-04.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-04.png",
+        "sha256": "6ae6ebd64ff7e3063b5c3157ad2de406e8bc4777137ab0ecaed999a1f85a3f69"
+      },
+      {
+        "asset": "968-card-05.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-05.png",
+        "sha256": "6b327a8dc20f2a75b086879a50eedc4c53f74b1fa0a20f005bbf34597d6208bd"
+      },
+      {
+        "asset": "968-card-06.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-06.png",
+        "sha256": "3be75ec64f53090c41fad01daf9b65241973c8d6ed9dbbb3936cddee4c4eaf5c"
+      },
+      {
+        "asset": "968-card-07.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-07.png",
+        "sha256": "ad30974c2b51904ff3c0426c075a6c6abb210ae012cc6c242534ab028a148a92"
+      },
+      {
+        "asset": "968-card-08.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-08.png",
+        "sha256": "7bf46d05272c9be8b28af080753b0f3afaf5652a0ed525911363e10e2b1473ab"
+      },
+      {
+        "asset": "968-card-09.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-09.png",
+        "sha256": "506da9b88e3f3b63dae45f14ace7ca4264e0d2a913e19236b106d0441e731942"
+      },
+      {
+        "asset": "968-card-10.png",
+        "path": "data/reddit-life-cards/2026-11-28/968/card-10.png",
+        "sha256": "0a561c25a6a1ada40f63baaf1069ec5437e2029d3de5b02be2951af4fd740d57"
+      }
+    ]
+  }
+}

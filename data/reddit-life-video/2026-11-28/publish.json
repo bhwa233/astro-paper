@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-11-28",
+  "model": "gemini-3.8-flash",
+  "sourceSha": "d94c9e45f93750d1cafe373da4e04ad81f99709c4edaaa08e1e3a5c407fda985",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "冷知识",
+        "反常识"
+      ],
+      "summary": "露齿微笑会被灵长类视为敌意挑衅，行动迟缓会激发捕杀冲动，唯有慢眨眼才是通用友好信号。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "身心健康",
+        "年轻人困境",
+        "灵魂拷问"
+      ],
+      "summary": "潜力的保质期已经结束，即便拼尽全力也可能输，你必须学会独自为人生兜底并与遗憾和解。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

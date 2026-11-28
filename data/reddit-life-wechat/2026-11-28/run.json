@@ -1,0 +1,37 @@
+{
+  "version": 6,
+  "archiveDate": "2026-11-28",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "a812987b52f386386d826ca3ac18456824c212ca",
+    "workflowRun": "46174982752",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-11-28-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-11-28/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 3,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 1,
+        "score": 78,
+        "reason": "虽聚焦美国具体城市，但回答生动呈现了汽车规划导致的市中心“空城鬼城”奇观，细节画面感强且具备鲜明的文化反差与长尾趣味，普通读者零门槛即可读懂。"
+      },
+      {
+        "rank": 2,
+        "score": 78,
+        "reason": "回答包含大量具象生动的衰败图景与社会见闻，无需背景知识即可理解，文化反差与现实观察极具吸引力，长尾价值与可读性高。"
+      },
+      {
+        "rank": 3,
+        "score": 52,
+        "reason": "属于特定游戏台词盘点与情怀清单，回答高度依赖具体作品的情节背景与游玩经验，对普通大众读者门槛偏高、共鸣较弱。"
+      }
+    ]
+  },
+  "posts": []
+}

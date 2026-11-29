@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "archiveDate": "2026-11-29",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 12,
+    "wechat_channels": 17,
+    "wechat_mp": 84
+  },
+  "gap": 8,
+  "complete": false,
+  "model": "gemini-3.8-flash",
+  "items": [
+    {
+      "id": 979,
+      "postId": "1xgntzr",
+      "contentSha256": "980f0f3f301321662181fe15d480e5ff00ae061a41d65a3ae6de8419ed5d3965",
+      "question": "舍不得睡？你也在报复性熬夜吗",
+      "title": "明知会后悔，为什么你还是舍不得睡？",
+      "summary": "报复性熬夜本质是在向深夜偷取生活掌控感，但透支健康后，把独处时间挪到清晨才是正解。",
+      "tags": [
+        "身心健康",
+        "人性观察",
+        "职场生存",
+        "年轻人困境",
+        "亲身经历"
+      ],
+      "answerCount": 18,
+      "cards": [
+        {
+          "index": 1,
+          "body": "白天是属于别人的时间，夜晚才是属于自己的时间。宁可在属于别人的时间里感到疲倦，也绝不放弃属于自己的充电时刻。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "每天晚上十点在沙发上困得东倒西歪，可一旦爬上床盖好被子，整个人突然精神抖擞，甚至开始兴致勃勃地在手机上研究怎么亲手搭建一个小木棚。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "心理学上这叫作报复性熬夜。现代职场和生活责任吞噬了白天几乎所有时间，人们为了夺回掌控感，不得不从深夜偷取一小段闲暇。虽然明知次日必后悔，但那一刻熬夜成了唯一能证明生活属于自己的方式。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "工作日每天清晨五点起床，晚上八九点才到家，周末还常有紧急事务。面临的现实选择只有两个：要么恨自己毫无个人时间，要么恨自己严重缺觉整天难受，两害相权只能选择后者。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "每一个带娃的父母看到这个问题，都会毫无悬念地给出肯定的回答。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "尝试过强迫自己早睡，但很快发现如果彻底失去睡前的独处时间，心理状态和情绪会以肉眼可见的速度恶化；为了维持起码的心理健康，熬夜犯困是不得不付出的代价。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "这很容易演变成持续一整年的恶性循环：因为舍不得个人时间而熬夜，第二天起不来导致上班迟到，进而工作被拖延到更晚才能回家，回家后更懊恼没有自己的时间，于是继续熬夜。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "二十岁出头时每天都在这么干，可一旦接近三十岁，身体就彻底吃不消了。缺觉会导致严重的偏头痛、开车时打瞌睡以及脑雾加剧，在真正伤到身体之前，必须学会把保证充足睡眠当成不可逾越的底线。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "没必要把这浪漫化为夺回生活掌控权。深夜盯着手机屏幕既不是自我关怀，也不是追求爱好，本质上只是自律匮乏和网络成瘾，为了廉价的多巴胺刺激，把次日的精力与健康全盘出卖，是一种伪装成自由的自我毁灭。",
+          "sourceIndex": 16,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "后来彻底颠倒了时间分配，改成晚上极早入睡，把属于自己的私人时间挪到清晨四点半到六点之间，既享受到了完全不被打扰的宁静时光，白天的精力也大幅改善。",
+          "sourceIndex": 10,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-00.png",
+          "sha256": "3fd46d0b5af175c9292842aa1dd8e8671ab2427a125606caa7e9734a603af841"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-01.png",
+          "sha256": "fc0019ba14430e2c3cf618097a481fed97e245e385d8f02c0ff19f40cea3f90e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-02.png",
+          "sha256": "b3d785df8a22eb0547288a313306209904ae33c3401cc11890358e59b8bf2981"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-03.png",
+          "sha256": "188cd87ed6b473772238ec7791b440550d51101e0a9e3b2c54d130cad89bc0b0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-04.png",
+          "sha256": "f54bfd4cb13cceef2043ab11dfe2f096ffd5d03727c34ac31e9d81a0933207fb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-05.png",
+          "sha256": "1aaa7c6aea2d970fe592138e0bfe4f67388ece13766497e6251cb4b53cf7b841"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-06.png",
+          "sha256": "fea47ab2b1e67fc49c011195293bc988dd31b73e731d968d5edaf28a75bd33ad"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-07.png",
+          "sha256": "7e591de50162662e5724d10545d6cf3bafa95008f9d5eba75eb54e71783e144b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-08.png",
+          "sha256": "1c65f83e161f52067844249f732656ab78d1c2c2929be06beb803ab014771253"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-09.png",
+          "sha256": "5f7a9be0ed196d83b48be3277a2912983ef809782a00bc80d3321fed1e8f8324"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-29/979/card-10.png",
+          "sha256": "bca11e80b5796e7ff42f065e20750ebf3e70ed9330c36d363a69cac293af08bb"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 1402,
+      "postId": "1xse59e",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    },
+    {
+      "id": 1170,
+      "postId": "1xmhoas",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    },
+    {
+      "id": 1031,
+      "postId": "1xi9ov0",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    },
+    {
+      "id": 751,
+      "postId": "1xac9pz",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"内容违规，请求已拒绝；未扣费\",\"status\":\"INVALID_ARGUMENT\"}}"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-11-29",
+    "assets": [
+      {
+        "asset": "979-card-00.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-00.png",
+        "sha256": "3fd46d0b5af175c9292842aa1dd8e8671ab2427a125606caa7e9734a603af841"
+      },
+      {
+        "asset": "979-card-01.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-01.png",
+        "sha256": "fc0019ba14430e2c3cf618097a481fed97e245e385d8f02c0ff19f40cea3f90e"
+      },
+      {
+        "asset": "979-card-02.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-02.png",
+        "sha256": "b3d785df8a22eb0547288a313306209904ae33c3401cc11890358e59b8bf2981"
+      },
+      {
+        "asset": "979-card-03.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-03.png",
+        "sha256": "188cd87ed6b473772238ec7791b440550d51101e0a9e3b2c54d130cad89bc0b0"
+      },
+      {
+        "asset": "979-card-04.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-04.png",
+        "sha256": "f54bfd4cb13cceef2043ab11dfe2f096ffd5d03727c34ac31e9d81a0933207fb"
+      },
+      {
+        "asset": "979-card-05.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-05.png",
+        "sha256": "1aaa7c6aea2d970fe592138e0bfe4f67388ece13766497e6251cb4b53cf7b841"
+      },
+      {
+        "asset": "979-card-06.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-06.png",
+        "sha256": "fea47ab2b1e67fc49c011195293bc988dd31b73e731d968d5edaf28a75bd33ad"
+      },
+      {
+        "asset": "979-card-07.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-07.png",
+        "sha256": "7e591de50162662e5724d10545d6cf3bafa95008f9d5eba75eb54e71783e144b"
+      },
+      {
+        "asset": "979-card-08.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-08.png",
+        "sha256": "1c65f83e161f52067844249f732656ab78d1c2c2929be06beb803ab014771253"
+      },
+      {
+        "asset": "979-card-09.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-09.png",
+        "sha256": "5f7a9be0ed196d83b48be3277a2912983ef809782a00bc80d3321fed1e8f8324"
+      },
+      {
+        "asset": "979-card-10.png",
+        "path": "data/reddit-life-cards/2026-11-29/979/card-10.png",
+        "sha256": "bca11e80b5796e7ff42f065e20750ebf3e70ed9330c36d363a69cac293af08bb"
+      }
+    ]
+  }
+}

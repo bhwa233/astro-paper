@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "archiveDate": "2026-11-29",
+  "model": "gemini-3.8-flash",
+  "sourceSha": "f3af404d2f3d8f072e3fbb7599d6f85f609330a271812d21f42ac75e584a6360",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "身心健康",
+        "灵魂拷问",
+        "反常识"
+      ],
+      "summary": "比起盲目加钱，大家更倾向于撬动健康、执行力与日常幸福感这类高杠杆指标",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "社会变迁",
+        "生活妙招",
+        "避坑指南"
+      ],
+      "summary": "许多打着智能与升级旗号的创新，实际上只是在用繁琐软件剥夺用户的控制权",
+      "droppedTags": [
+        "吐槽见闻"
+      ],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

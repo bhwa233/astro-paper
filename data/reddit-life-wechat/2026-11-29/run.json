@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "archiveDate": "2026-11-29",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "3705711c03e64bc1344d51b41da74d1be9aa1c69",
+    "workflowRun": "46296895426",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-11-29-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-11-29/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 1,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 1,
+        "score": 72,
+        "reason": "以玩家生活状态切入，前两条关于电子阳痿和新手奶爸的自嘲极具共鸣，各类游戏体验具体有趣且跨越文化门槛。"
+      }
+    ]
+  },
+  "posts": []
+}

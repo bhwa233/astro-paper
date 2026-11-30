@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-11-30",
+  "model": "gemini-3.8-flash",
+  "sourceSha": "08a27bd1ebf60fb366241a0ab9ae798ff69cec522d143ebceaac98b480da02d8",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "有人靠每小时加4%复利算崩全球经济，也有人只想把这4%押在基础快乐值和亲人手术上。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "反常识",
+        "避坑指南"
+      ],
+      "summary": "从汽车触控屏、智能冰箱到流媒体会员，许多所谓升级本质上只是在转嫁成本与制造麻烦。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "archiveDate": "2026-11-30",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 0,
+    "wechat_channels": 4,
+    "wechat_mp": 71
+  },
+  "gap": 20,
+  "complete": false,
+  "model": "gemini-3.8-flash",
+  "items": [
+    {
+      "id": 1402,
+      "postId": "1xse59e",
+      "contentSha256": "7a2f19ccd4ec29bcc7dcaf989c5bb83509a45ee3def20bb82fc8c4e9a41a703c",
+      "question": "三岁孩子手指伤愈后一直紧握拳头不肯张开，该怎么引导？",
+      "title": "孩子手指伤愈后一直握拳不肯松手",
+      "summary": "强行掰开只会加剧恐惧，用仪式感创可贴或双手游戏转移注意力，完全不关注反而好得最快。",
+      "tags": [
+        "家庭关系",
+        "身心健康",
+        "认知思维",
+        "相处之道",
+        "反常识"
+      ],
+      "answerCount": 6,
+      "cards": [
+        {
+          "index": 1,
+          "body": "孩子睡觉时手能完全放松张开，说明生理已愈合，剩下的是心理反应。不要尝试强行掰开，那只会让她确认手正面临危险。越解释关注执念越强；彻底把它当空气，一周不去看不去提，许多孩子玩着玩着就自然遗忘了。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "试试重新贴一片创可贴并告诉她：“换满三片手就彻底好啦。”撕下第三片时宣布全都好啦！幼儿不吃成人逻辑，但这种仪式感规则往往有奇效，就像给幼儿系统排查故障：重新安装创可贴，倒数三秒，重启手部系统。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "不动声色地创造需要双手的场景：准备必须双手捧着吃的食物，或双手各递一颗棉花糖——拿得到就拿，拿不到就若无其事收回自己吃；洗澡放漂浮玩具。只要注意力被有趣的事彻底转移不再全神戒备，手自然会松开。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "对只有三年人生经验的孩子来说，创可贴是把血液锁在体内的安全罩。被拿走后，紧握的拳头就成了保护自己的“新创可贴”。试着站在她的视角聊聊，让她自己挑选喜欢的图案换上，看她是否愿意用新创可贴换取张开小手。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "安慰剂创可贴对幼儿效果出奇地好。紧握拳头是孩子合理的自我保护机制。可用美食玩具占满好手，诱导她自然动用受伤的手；但切记不要特意表扬关注，直到她彻底遗忘，目标是在不增加焦虑的前提下覆盖这层防护。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "成人常记得小时候类似偏执：有人眼睛伤愈依然五天拒绝睁眼，有人摔破嘴角紧闭嘴巴只用吸管直到快粘住。孩子对损伤的理解非常夸张，一道口子堪比断肢，他们只是在用大人眼里匪夷所思的方式处理巨大的惊吓与创伤。",
+          "sourceIndex": 6,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-00.png",
+          "sha256": "12f60d9c426c02e8f063881cce3b7610200c90317f8ea96d8cab447de48bd0b5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-01.png",
+          "sha256": "57bab8d1e4a1f230e010d85512d5ee45e4c135730c588d35bd4943cf0a9f48d5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-02.png",
+          "sha256": "4b519f8f06332b30ba02972f652871fb82e753f74565f37490637e658fc44a05"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-03.png",
+          "sha256": "3a3b75d3381cf22ff0b5d1f5a80248b3f1a2cd88b9a953a28fc4cbcd5bd2eb30"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-04.png",
+          "sha256": "d328c2cb791f8cbe42c7564558beeff9fc84600bbb8815cc3fde2220f2f9c7d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-05.png",
+          "sha256": "9d7c546783b78522c8447448cc4af3f30122cb13aff41ad7f970e9a1ffb5f332"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1402/card-06.png",
+          "sha256": "696f6d94c662640e1a82375c4f6e8832e5913219b2185a13436255d805d24706"
+        }
+      ]
+    },
+    {
+      "id": 1170,
+      "postId": "1xmhoas",
+      "contentSha256": "3b6c24d2e7b681d50aa27ef7e56659ad9e5d4a72cbb851c2cb737382aaff9a83",
+      "question": "全世界到底欠谁一个郑重的道歉？",
+      "title": "曾被误解和嘲弄，历史欠他们一个郑重道歉",
+      "summary": "那些救人无数、揭露真相却遭媒体抹黑与公众群嘲的先驱和无辜者，才最该被历史正名。",
+      "tags": [
+        "人性观察",
+        "社会变迁",
+        "认知思维",
+        "反常识",
+        "破防瞬间"
+      ],
+      "answerCount": 15,
+      "cards": [
+        {
+          "index": 1,
+          "body": "日本前村长和村幸德顶住非议，花 35 亿日元建 15.5 米高防波堤，被嘲笑几十年面子工程。2011 年东日本大地震海啸时，这座水闸挡住巨浪护住 3000 名村民，幸存者纷纷到他墓前谢罪。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "麦当劳热咖啡案老人 Stella Liebeck 被诬为贪婪敲诈者。实际麦当劳为省豆子将咖啡加热到 88 摄氏度，无视 700 多起烫伤投诉；她遭三度烧伤需植皮，最初只索赔 2 万美元医疗费。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "19 世纪匈牙利医生 Ignaz Semmelweis 推行强制洗手，将产妇死亡率从 18% 降至 2%。但同行坚称“绅士的手不可能肮脏”并将他排挤，他精神崩溃后被骗入精神病院，遭毒打感染离世。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "1996 年亚特兰大奥运会爆炸案中，保安 Richard Jewell 最先发现炸弹并疏散群众，救了数百人。但媒体和执法部门为制造噱头将他误定为头号嫌疑人，围堵毁了他一生，洗清罪名后也再难平静。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "营养学先驱 John Yudkin 博士指出过量添加糖而非脂肪才是心血管疾病和肥胖元凶。糖业基金会收买哈佛研究员写综述嫁祸脂肪，抹黑并雪藏他的理论数十年，误导人类依赖高糖低脂食品并引发健康危机。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "Lindy Chamberlain 三个月大的婴儿被澳洲野犬叼走残杀，她却因媒体带节奏和民众恶意被扣上杀婴罪名入狱。“野犬吃掉了我的孩子”更被当成热梗反复调侃，把丧子含冤的母亲变成了低俗笑话。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "艾伦·图灵在二战期间破译德军恩尼格玛密码机，将战争提前缩短至少两年并挽救数百万生命，奠定了现代计算机科学基石。然而战后他仅因同性恋身份遭逮捕起诉，被迫接受化学阉割，最终在极度屈辱中服毒自尽。",
+          "sourceIndex": 14,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "歌手 Sinéad O'Connor 1992 年在直播中撕碎教皇照片，抗议天主教教会系统性儿童性虐待，却遭全行业封杀与数十年嘲弄。多年后教会掩盖神职人员性侵罪行曝光，人们才意识到她的警告完全属实。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "1951 年 Henrietta Lacks 治疗宫颈癌时，医生未经同意采集她的癌细胞。这株细胞成为首个体外永生人类细胞系“海拉细胞”，推动小儿麻痹疫苗等重大医学突破，但她和家人毫不知情且未获补偿。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "Monica Lewinsky 当年只有 22 岁，却被推上全球舆论审判台经受羞辱谩骂，成为全美深夜脱口秀讲了十年下流笑料。真正掌握至高权力的男人几乎全身而退，所有道德谴责和荡妇羞辱却全落在她身上。",
+          "sourceIndex": 3,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-00.png",
+          "sha256": "bf5cb7bb8537e3eb57e27de3c275cc1664bc97e8fb32975a3324db47bde8d666"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-01.png",
+          "sha256": "e3c7c46803f833116501d0daabcfe31fdb4bad2e27e099154436d5e5f890ab8a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-02.png",
+          "sha256": "add5e2dc2ce30043a4575c8459695fed182b3c00fa460e5e920785ac6da2a09e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-03.png",
+          "sha256": "3d3b6644b3345a7e5ff0a57939b499693e734f59e45a9c63475b2235bcb9abb7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-04.png",
+          "sha256": "93440b5d4badcc124ca60411fcca1c7f61f6e34386fcf5dd7c071417792c15f1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-05.png",
+          "sha256": "4ee7f9f9992042975e58676fa195b8ec841b7f24312695b16bef2bb3663ec77a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-06.png",
+          "sha256": "1ec9d37cc75922b151bd598999df6a8108768e01f392ea3c86f13b60ec60db9c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-07.png",
+          "sha256": "f24119aaf0b228f9e1a874135946e367bc2c6fe6490b04582cf663026a9a9e87"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-08.png",
+          "sha256": "0aa729051f80be007f54da60297470462c4eed64465ec0e065f96df3768f961f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-09.png",
+          "sha256": "f40a6dbeaf5f1ee03941b676559748153dc192dc239c6adaaab40d37ac129d3d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/1170/card-10.png",
+          "sha256": "806c9a57ac9807af186a96c0752d11b7d9e72bff89080777dfcec874308725fb"
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "postId": "1x0v2ag",
+      "contentSha256": "afc6dc305404943251a918a65aa9e75b2b34ab1a8eac57e760309fc6000725f6",
+      "question": "多年未联系后突然去搜熟人的近况，你查到过什么最离谱的事？",
+      "title": "多年未联系搜熟人，查出的离谱反转",
+      "summary": "老好人可能犯下重罪，混蛋也会为救人献身，多年后的熟人近况往往彻底颠覆当年印象。",
+      "tags": [
+        "人性观察",
+        "婚姻情感",
+        "离谱见闻",
+        "意想不到",
+        "细思极恐"
+      ],
+      "answerCount": 22,
+      "cards": [
+        {
+          "index": 1,
+          "body": "读研时遇到过一个被多名女生私下提醒「动手动脚、举止怪异」的助教，他人很聪明热情，但总是时不时在肢体或言语上越界。多年后大家得知他的去向时所有人都吓懵了——他把自己的亲生母亲给斩首了。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "我小学时暗恋过一个男孩，多年后搜他，发现他成了广告界大佬还写了书。翻开其中一本，里面赫然有个以我名字命名的角色，做的事完全取材于我们当年一起干过的坏事。他真的记了我二十多年。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "搜了初一时霸凌我的女孩，本期待看到她遭遇戏剧性的人生惨败，结果一查她成了一名牙科卫生员，养了只金毛猎犬，婚礼礼品清单也极其普通平淡。这种毫无波澜的现世安好，反而成了最让人憋屈的结局。",
+          "sourceIndex": 20,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "年轻时我和一个叫李的男人同时追求一个我一直念念不忘的女孩，她最终选了李，两人步入婚姻。15 年后我上网搜了搜她的名字，结果发现结婚 10 年后，李开枪杀了她，随后饮弹自尽。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "14 岁时我给一个家庭当保姆照看了一个小男孩几年。多年后查了查他的近况，发现他成了一名相当成功的职业飞镖选手，而且在采访中提到我曾是他的初恋。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "我从小一起长大的邻居兼同学一直是个标准的老好人，按入狱可能性排名我根本不会把他算进去。结果他后来成了精神科医生，因大规模违规过量开具阿片类处方药被判入狱五年，严重到当地药房直接拒绝调剂他的处方。",
+          "sourceIndex": 19,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "搜了初中时的死对头，当年他长得帅又受女孩欢迎，我讨厌透了他。结果发现他依然英俊，拥有一家成功的科技媒体公司，闲钱多到开了几家高端水疗中心找乐子。长大后我心态并没平和，依然讨厌他，庆幸他住得很远。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "以前有个朋友对女性极度不尊重，我跟他绝交了。多年后搜他才知他已离世：他入狱错过了女儿出生，出狱后洗心革面，在停车场劝阻殴打女性的男人并护送女子回餐厅后，被行凶者埋伏刺死，为保护陌生人献出生命。",
+          "sourceIndex": 21,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "出于好奇搜了搜我的初恋女友。她拿到了博士学位，工作体面，业余爱好是开着一辆定制宝马玩漂移。更巧的是，她现任丈夫的名字跟我一模一样，看来我当年至少没给她留下太坏的印象。",
+          "sourceIndex": 9,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "我一直寻找曾向我表白并写过长信的女同学，网上却毫无音讯。今年我去探望哥哥的墓地，路过骨灰安置所壁龛时突然看到一张熟悉的面孔——正是她，原来十五年前她就已离世，在我寻找她的岁月里早已长眠于此。",
+          "sourceIndex": 18,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-00.png",
+          "sha256": "f3777d7fc07e79f8e21ad1283f29a89d9dd03d7f90c9feaaebfef48a2c5fbe97"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-01.png",
+          "sha256": "f36ea7c3017690ae901155b0f15f195758805008f3cdaaab3528dbc63a9b7db9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-02.png",
+          "sha256": "637b781c5d00858c9b75f6f938819108c2a9e552381400d69a8a3ce829bb3c33"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-03.png",
+          "sha256": "8c1081c40202ed776cc689a3af0bfa8eeaa1a3bc1e9a18883ad56e6c6cd89ffb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-04.png",
+          "sha256": "e920cb1891eabccfa5298c2842276689c0d760e6f3d697325c6f9f68ba7f3c1a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-05.png",
+          "sha256": "d590a1f9924dca960877ce5ba0255501b3605ae4deb23093fc526edd3d93a93f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-06.png",
+          "sha256": "fecb630913c5f21f244abd0882191b55672193cfb8e03c067a04c0f149d05778"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-07.png",
+          "sha256": "95c87716c5be0e92d327d50f835b3690c6109c7432872b3b32b274d2c4bdb269"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-08.png",
+          "sha256": "1bef4a7559e757c768b42f4774b302c6992fa8a3746d4b5c1508cf6f7caa7e2b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-09.png",
+          "sha256": "ead4fe3ee786fa8c7e39ee162d88f81bc95bbf840ead623d8a4e48c6efbb4729"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-11-30/374/card-10.png",
+          "sha256": "1a5df343b9f774bc74f1c97579417fd2babcbf674f33950b3e650d2ddd65727a"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 1031,
+      "postId": "1xi9ov0",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 751,
+      "postId": "1xac9pz",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Expected ',' or ']' after array element in JSON at position 1383 (line 36 column 10)"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-11-30",
+    "assets": [
+      {
+        "asset": "1402-card-00.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-00.png",
+        "sha256": "12f60d9c426c02e8f063881cce3b7610200c90317f8ea96d8cab447de48bd0b5"
+      },
+      {
+        "asset": "1402-card-01.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-01.png",
+        "sha256": "57bab8d1e4a1f230e010d85512d5ee45e4c135730c588d35bd4943cf0a9f48d5"
+      },
+      {
+        "asset": "1402-card-02.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-02.png",
+        "sha256": "4b519f8f06332b30ba02972f652871fb82e753f74565f37490637e658fc44a05"
+      },
+      {
+        "asset": "1402-card-03.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-03.png",
+        "sha256": "3a3b75d3381cf22ff0b5d1f5a80248b3f1a2cd88b9a953a28fc4cbcd5bd2eb30"
+      },
+      {
+        "asset": "1402-card-04.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-04.png",
+        "sha256": "d328c2cb791f8cbe42c7564558beeff9fc84600bbb8815cc3fde2220f2f9c7d6"
+      },
+      {
+        "asset": "1402-card-05.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-05.png",
+        "sha256": "9d7c546783b78522c8447448cc4af3f30122cb13aff41ad7f970e9a1ffb5f332"
+      },
+      {
+        "asset": "1402-card-06.png",
+        "path": "data/reddit-life-cards/2026-11-30/1402/card-06.png",
+        "sha256": "696f6d94c662640e1a82375c4f6e8832e5913219b2185a13436255d805d24706"
+      },
+      {
+        "asset": "1170-card-00.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-00.png",
+        "sha256": "bf5cb7bb8537e3eb57e27de3c275cc1664bc97e8fb32975a3324db47bde8d666"
+      },
+      {
+        "asset": "1170-card-01.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-01.png",
+        "sha256": "e3c7c46803f833116501d0daabcfe31fdb4bad2e27e099154436d5e5f890ab8a"
+      },
+      {
+        "asset": "1170-card-02.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-02.png",
+        "sha256": "add5e2dc2ce30043a4575c8459695fed182b3c00fa460e5e920785ac6da2a09e"
+      },
+      {
+        "asset": "1170-card-03.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-03.png",
+        "sha256": "3d3b6644b3345a7e5ff0a57939b499693e734f59e45a9c63475b2235bcb9abb7"
+      },
+      {
+        "asset": "1170-card-04.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-04.png",
+        "sha256": "93440b5d4badcc124ca60411fcca1c7f61f6e34386fcf5dd7c071417792c15f1"
+      },
+      {
+        "asset": "1170-card-05.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-05.png",
+        "sha256": "4ee7f9f9992042975e58676fa195b8ec841b7f24312695b16bef2bb3663ec77a"
+      },
+      {
+        "asset": "1170-card-06.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-06.png",
+        "sha256": "1ec9d37cc75922b151bd598999df6a8108768e01f392ea3c86f13b60ec60db9c"
+      },
+      {
+        "asset": "1170-card-07.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-07.png",
+        "sha256": "f24119aaf0b228f9e1a874135946e367bc2c6fe6490b04582cf663026a9a9e87"
+      },
+      {
+        "asset": "1170-card-08.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-08.png",
+        "sha256": "0aa729051f80be007f54da60297470462c4eed64465ec0e065f96df3768f961f"
+      },
+      {
+        "asset": "1170-card-09.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-09.png",
+        "sha256": "f40a6dbeaf5f1ee03941b676559748153dc192dc239c6adaaab40d37ac129d3d"
+      },
+      {
+        "asset": "1170-card-10.png",
+        "path": "data/reddit-life-cards/2026-11-30/1170/card-10.png",
+        "sha256": "806c9a57ac9807af186a96c0752d11b7d9e72bff89080777dfcec874308725fb"
+      },
+      {
+        "asset": "374-card-00.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-00.png",
+        "sha256": "f3777d7fc07e79f8e21ad1283f29a89d9dd03d7f90c9feaaebfef48a2c5fbe97"
+      },
+      {
+        "asset": "374-card-01.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-01.png",
+        "sha256": "f36ea7c3017690ae901155b0f15f195758805008f3cdaaab3528dbc63a9b7db9"
+      },
+      {
+        "asset": "374-card-02.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-02.png",
+        "sha256": "637b781c5d00858c9b75f6f938819108c2a9e552381400d69a8a3ce829bb3c33"
+      },
+      {
+        "asset": "374-card-03.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-03.png",
+        "sha256": "8c1081c40202ed776cc689a3af0bfa8eeaa1a3bc1e9a18883ad56e6c6cd89ffb"
+      },
+      {
+        "asset": "374-card-04.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-04.png",
+        "sha256": "e920cb1891eabccfa5298c2842276689c0d760e6f3d697325c6f9f68ba7f3c1a"
+      },
+      {
+        "asset": "374-card-05.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-05.png",
+        "sha256": "d590a1f9924dca960877ce5ba0255501b3605ae4deb23093fc526edd3d93a93f"
+      },
+      {
+        "asset": "374-card-06.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-06.png",
+        "sha256": "fecb630913c5f21f244abd0882191b55672193cfb8e03c067a04c0f149d05778"
+      },
+      {
+        "asset": "374-card-07.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-07.png",
+        "sha256": "95c87716c5be0e92d327d50f835b3690c6109c7432872b3b32b274d2c4bdb269"
+      },
+      {
+        "asset": "374-card-08.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-08.png",
+        "sha256": "1bef4a7559e757c768b42f4774b302c6992fa8a3746d4b5c1508cf6f7caa7e2b"
+      },
+      {
+        "asset": "374-card-09.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-09.png",
+        "sha256": "ead4fe3ee786fa8c7e39ee162d88f81bc95bbf840ead623d8a4e48c6efbb4729"
+      },
+      {
+        "asset": "374-card-10.png",
+        "path": "data/reddit-life-cards/2026-11-30/374/card-10.png",
+        "sha256": "1a5df343b9f774bc74f1c97579417fd2babcbf674f33950b3e650d2ddd65727a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 6,
+  "archiveDate": "2026-12-03",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "177a99047b6b07a5a768d5b4d6d21d13de9d987e",
+    "workflowRun": "47107897162",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-12-03-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-12-03/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 3,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 3,
+        "score": 88,
+        "reason": "具备极强的长尾价值和大众可读性，回答中关于年轻与中年身体精力落差、出行时代变迁及对未来心态转变的具体生活对比，极易引发中国普通读者的强烈共鸣与分享欲。"
+      },
+      {
+        "rank": 1,
+        "score": 52,
+        "reason": "虽具长尾趣味性且不触及扣分项，但代表回答高度集中于欧美摔角手与老牌影星，且多数笑点依赖英文谐音梗与特定圈层背景，中国普通读者认知门槛高、共鸣较弱。"
+      },
+      {
+        "rank": 2,
+        "score": 25,
+        "reason": "触及地区依赖与对立争议扣分项，问题与回答高度依赖美国各州地方法规、政治党派、宗教及族群冲突，离开美国背景无法成立，中国普通读者难以共鸣。"
+      }
+    ]
+  },
+  "posts": []
+}

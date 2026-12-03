@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-03",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "e499006abd6701c41060ef2c2496c200b2379ca24ee6ddc215a9c16cca9c2643",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "身心健康",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "有人靠4%复利吞掉全球货币，也有人只想用来治病、遇真爱和每天多吃一块曲奇。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "人性观察",
+        "反常识",
+        "离谱见闻"
+      ],
+      "summary": "触控屏、强制联网、订阅制和偷工减料，把原本耐用的简单工具变成了昂贵的麻烦。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

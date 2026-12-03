@@ -10,32 +10,212 @@
   "gap": 17,
   "complete": false,
   "model": "gemini-4-hydrogen",
-  "items": [],
+  "items": [
+    {
+      "id": 349,
+      "postId": "1x001fn",
+      "contentSha256": "66ad964e2c59b5632d879e16d6b629d4c38c63c7a9e4d90163b04252205fac5c",
+      "question": "你在现实中经历过距离死亡最近的一刻是什么样的？",
+      "title": "距离死亡最近的一刻",
+      "summary": "死神降临大多极其安静或猝不及防，生死往往只取决于一秒钟的本能与运气",
+      "tags": [
+        "身心健康",
+        "人性观察",
+        "亲身经历",
+        "破防瞬间",
+        "普通人故事"
+      ],
+      "answerCount": 37,
+      "cards": [
+        {
+          "index": 1,
+          "body": "八岁聚会吃烧烤在湖边踏进深水区，水不断往喉咙灌。亲戚们就在两英尺外聊天喝酒，谁也没注意到我正在无声地死去。幸好舅舅偶然瞥见将我捞起。大家继续吃喝像没发生过，原来死神是这么安静降临的。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "吞药片时药卡在喉咙后部，整个气道瞬间被焊死一样严密。当时正打着电话，但嗓子里挤不出任何声音无法求救。大脑瞬间进入木然震惊的求生模式，最后跪地剧烈呕吐，胃里残渣顺带把药冲出才恢复呼吸。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "雨夜开车回家对向半挂卡车水漂失控冲来，大灯填满整个挡风玻璃。情急之下我以六十英里时速一把拐进路沟，离卡车只差几英寸。在沟里瑟瑟发抖坐了二十分钟，接到妈妈电话问为什么还没到家，我当场大哭。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "犬齿裂了两年无痛感，某天开车载孩子时眼前一黑晕死，孩子抢过方向盘才停稳。次日半边身体发麻倒地，检查发现坏牙导致脓毒症并引发轻微中风。拔掉牙后立刻好转，医生说很多人因忽视牙齿感染丧命。",
+          "sourceIndex": 14,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "小时候做开颅手术，中途心脏停跳进行过心肺复苏。我完全没有任何记忆，后来是因为父母在医疗账单里看到了一笔心肺复苏的抢救收费，才意识到我其实在手术台上死过一次。",
+          "sourceIndex": 23,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "战场上一发反坦克火箭弹打进离我脑袋仅一英尺的泥墙。幸好冲击波主要向外穿透，我留下了脑部瘢痕，一只耳朵报废且脸上落疤。合同到期我立刻退伍，这种靠运气掷出二十点满骰的活命机会绝不会有第二次。",
+          "sourceIndex": 20,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "带怀孕两个月妻子徒步雪道，走到中间才发现踩空一步就会坠入悬崖且毫无抓手。妻子脚下一滑，我眼疾手快一把拉住她，脚死死陷进雪堆才稳住身体。全靠一个本能反应才救下了妻子和未出生的女儿。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "产后突发重度先兆子痫，血压飙升到 220/110。护士强行推入致死剂量的降压药，家属围在床边痛哭。后来我昏睡过去，每次被弄醒都是护士在记录我心、肺、肾衰竭的恶化指标，九死一生才捡回一条命。",
+          "sourceIndex": 21,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "帮朋友搭树屋大树突然折断砸落。我从高处摔在石板路上摔断锁骨和手臂，但恰恰是摔在石头上救了我一命——倒塌的大树同时带断了高压电线，直接砸进了旁边的游泳池里。",
+          "sourceIndex": 32,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "开车翻越无护栏的积雪山路时车辆突然侧滑，一侧就是两百英尺深渊。幸好从小在雪地玩过漂移甩尾，全靠肌肉记忆顺着侧滑方向反打方向盘加油门，硬是把车从悬崖边救了回来。",
+          "sourceIndex": 36,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-00.png",
+          "sha256": "772cd553e585fea0e15a47474792cb2decfa94ef9f5db75a872eaa6e595f9b88"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-01.png",
+          "sha256": "0dcbd33a635f8849245e087d340457d3ded4c9692d9c807b5ea65838b6ffa17d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-02.png",
+          "sha256": "744ede3071d818cc9bff459d09e5be50bfd0eb1993c3a6e0b598a688773bea2e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-03.png",
+          "sha256": "7775c5b0800d53ab0c4352b834d8134f1fe66adf949df877b99ab3f8a8486794"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-04.png",
+          "sha256": "82d881e5dcde31f45d9f2f9d40303a586383aa07a467230c28bf943d66b4ac14"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-05.png",
+          "sha256": "7b640e4cb2a674def4d4e912ae3cb861d7311c9ceaed14900e7981bd60ac57cf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-06.png",
+          "sha256": "72368774a116de4f3844aad29c789c744c1b847401f2e80ae3ec9af373b50eed"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-07.png",
+          "sha256": "8c32e7b5f6ec521bf042a4f967110bcfc7c07687b47d3305b11c506f1447f5e0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-08.png",
+          "sha256": "6ea0d943f70acd12d38dcc21196cd7300e8e69b1124034d23e533be5bf67c46c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-09.png",
+          "sha256": "87236109d39358a71cf02aca7ca6259092acb0170e7f27905df9c9aac8c134e9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/349/card-10.png",
+          "sha256": "2dc14821c575a6ee8687d5faa83636055ab264177c09b48da84a7a8a8ed496c1"
+        }
+      ]
+    }
+  ],
   "failures": [
     {
       "id": 1031,
       "postId": "1xi9ov0",
-      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video card 1 body is 105 characters, at most 100 are allowed: George Carlin 谈论人类智商的名言最让人难以释怀：“想想普通人的平均水平有多蠢，然后意识到其中有一半的人比那还要蠢。”最绝的地方在于，每个人读到这句话时，都会下意识认定自己肯定是属于更聪明的那一半。"
     },
     {
       "id": 751,
       "postId": "1xac9pz",
-      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
     },
     {
       "id": 345,
       "postId": "1wzbwcb",
-      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
-    },
-    {
-      "id": 349,
-      "postId": "1x001fn",
-      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
     },
     {
       "id": 350,
       "postId": "1wzu0cn",
-      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
     }
-  ]
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-03",
+    "assets": [
+      {
+        "asset": "349-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-00.png",
+        "sha256": "772cd553e585fea0e15a47474792cb2decfa94ef9f5db75a872eaa6e595f9b88"
+      },
+      {
+        "asset": "349-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-01.png",
+        "sha256": "0dcbd33a635f8849245e087d340457d3ded4c9692d9c807b5ea65838b6ffa17d"
+      },
+      {
+        "asset": "349-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-02.png",
+        "sha256": "744ede3071d818cc9bff459d09e5be50bfd0eb1993c3a6e0b598a688773bea2e"
+      },
+      {
+        "asset": "349-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-03.png",
+        "sha256": "7775c5b0800d53ab0c4352b834d8134f1fe66adf949df877b99ab3f8a8486794"
+      },
+      {
+        "asset": "349-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-04.png",
+        "sha256": "82d881e5dcde31f45d9f2f9d40303a586383aa07a467230c28bf943d66b4ac14"
+      },
+      {
+        "asset": "349-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-05.png",
+        "sha256": "7b640e4cb2a674def4d4e912ae3cb861d7311c9ceaed14900e7981bd60ac57cf"
+      },
+      {
+        "asset": "349-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-06.png",
+        "sha256": "72368774a116de4f3844aad29c789c744c1b847401f2e80ae3ec9af373b50eed"
+      },
+      {
+        "asset": "349-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-07.png",
+        "sha256": "8c32e7b5f6ec521bf042a4f967110bcfc7c07687b47d3305b11c506f1447f5e0"
+      },
+      {
+        "asset": "349-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-08.png",
+        "sha256": "6ea0d943f70acd12d38dcc21196cd7300e8e69b1124034d23e533be5bf67c46c"
+      },
+      {
+        "asset": "349-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-09.png",
+        "sha256": "87236109d39358a71cf02aca7ca6259092acb0170e7f27905df9c9aac8c134e9"
+      },
+      {
+        "asset": "349-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-03/349/card-10.png",
+        "sha256": "2dc14821c575a6ee8687d5faa83636055ab264177c09b48da84a7a8a8ed496c1"
+      }
+    ]
+  }
 }

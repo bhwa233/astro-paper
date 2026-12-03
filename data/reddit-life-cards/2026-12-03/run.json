@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-03",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 3,
+    "wechat_channels": 7,
+    "wechat_mp": 74
+  },
+  "gap": 17,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [],
+  "failures": [
+    {
+      "id": 1031,
+      "postId": "1xi9ov0",
+      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+    },
+    {
+      "id": 751,
+      "postId": "1xac9pz",
+      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+    },
+    {
+      "id": 345,
+      "postId": "1wzbwcb",
+      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+    },
+    {
+      "id": 349,
+      "postId": "1x001fn",
+      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+    },
+    {
+      "id": 350,
+      "postId": "1wzu0cn",
+      "error": "Credential PODCAST_GOOGLE_GEMINI_API_KEY is missing in this runtime"
+    }
+  ]
+}

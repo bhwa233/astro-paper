@@ -3,9 +3,9 @@
   "archiveDate": "2026-12-03",
   "target": 20,
   "readyBefore": {
-    "douyin": 3,
-    "wechat_channels": 7,
-    "wechat_mp": 74
+    "douyin": 4,
+    "wechat_channels": 8,
+    "wechat_mp": 75
   },
   "gap": 17,
   "complete": false,
@@ -134,27 +134,387 @@
           "sha256": "2dc14821c575a6ee8687d5faa83636055ab264177c09b48da84a7a8a8ed496c1"
         }
       ]
+    },
+    {
+      "id": 751,
+      "postId": "1xac9pz",
+      "contentSha256": "c521b4c85ef939bbfb64d86991b5b38e265f6671c5e84643dd0ced401f3671c0",
+      "question": "你在动物身上见过的最让人后背发凉的聪明瞬间是什么？",
+      "title": "动物聪明起来真让人发怵",
+      "summary": "它们不仅会耍心眼、记仇报复和叠工具，还能敏锐感知疾病危机甚至喊出拒绝的词。",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "细思极恐",
+        "意想不到",
+        "亲身经历"
+      ],
+      "answerCount": 34,
+      "cards": [
+        {
+          "index": 1,
+          "body": "在治安极差的街区，胆小的杜宾犬平时听到动静就躲。某天有人猛烈敲门，它却直挺挺站在门前死死盯着。我伸手去拧门锁时，它突然冲上来用嘴死死咬住我的手不让开门，全程一声不吭，直到敲门声彻底停止。",
+          "sourceIndex": 15,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "我家路由器插在带开关的排插上，有天猫恰好压灭开关断了全家网络，所有人瞬间慌张冲进房间。猫敏锐建立了因果联系，从此把电源开关当成召唤仆人的铃铛，想找人时就精准按灭，蹲在桌上看着我们冲进来。",
+          "sourceIndex": 16,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "动物园大猩猩展区有处供儿童垫脚的小台阶。一只年长大猩猩经常背对玻璃坐在台阶旁，耐心等几个小孩聚拢过来，再猛然转身双手狠拍玻璃，把孩子们吓得尖叫大哭。确认吓跑后，它心满意足地转过身，静静等下一批。",
+          "sourceIndex": 34,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "以前公司停车场常年聚集上万只乌鸦，有个同事故意开车冲散它们。乌鸦没记住人，却死死记住了那辆车。第二天车刚开进停车场，无数乌鸦就围攻上去拉满鸟屎，其他车安然无恙，他只好换开妻子的车上班。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "我家狗想坐我占着的沙发位置，抱怨无效后便走到门边，按响示意“想出门上厕所”的门铃。等我起身去开门时，它突然百米冲刺奔回沙发霸占空位，随即翻出肚皮疯狂摇尾巴，露出一副做错事又心虚的表情。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "某天早晨醒来，发现猫在地上抓了一只真老鼠，并特意把它自己的毛绒玩具老鼠叼过来摆在旁边，两只老鼠的摆放姿势完全镜像一致。它显然非常清楚毛绒玩具在现实世界中对应的实体究竟是什么。",
+          "sourceIndex": 32,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "家里混血小猎犬有惊人的生理直觉。大狗患有查不出病因的隐疾，它总在发病前三四十分钟低吼报警；后来家里迎来有重度医疗需求的新生儿，未受训的它同样在每次婴儿异常前，用另一种独特呜咽声示警。",
+          "sourceIndex": 33,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "我买过一匹脾气暴躁、动不动甩飞我的马。后来我确诊淋巴瘤，术后去马厩看它，它闻了闻我立刻不安起来，连最爱的零食都不吃。整个化疗康复期它温顺无比，直到我完全康复那天，才重新把我甩下马背。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "狗看到高处墙上有只大虫子，下方椅子不够高。它看了一圈，叼来一个大披萨盒放椅子上，端详后又叼来第二个叠在上面，跳上去成功拍掉了虫子。这种工具堆叠逻辑，通常只在类人猿身上见到。",
+          "sourceIndex": 21,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "强行给我家极聪明的猫喂药片时，逼到绝境的猫突然从喉咙里极其清晰、惊恐地喊出了一声字正腔圆的“No”。它这辈子从未发出过这种音调，之后也只在极度抗拒某事时才会使用，显然听懂并模仿了人类的否定词。",
+          "sourceIndex": 20,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-00.png",
+          "sha256": "4fe9041316b7d4ab62a216663a8bf88f5662457736e7f063a2713baaf288ff09"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-01.png",
+          "sha256": "c2fc889bfb3c77c8d5011707e6a8932e982be97f28ed5a5ea233bdc6e45b4373"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-02.png",
+          "sha256": "52eea482239193d61d03b365333b6f9ab609bf8a0cefe0bca9ab93d009354d9a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-03.png",
+          "sha256": "d5d9e2e54060b575e79568be7a77098dd6cc0cbbb2446d8cdfd5c51a0700de2a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-04.png",
+          "sha256": "739d213af0c62965afd6fa56f089a0a9e71ad58f135fa3e52e3ff2ced77c792e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-05.png",
+          "sha256": "3fec725bb3abd080e91aa14235c0c0c45838332d818fc7d9053a5ebcf34efe85"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-06.png",
+          "sha256": "bd2461c7db9cbdd6c581df8dbd14e8498cd2db31366c41124a59c8a4cbf5628c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-07.png",
+          "sha256": "597504782b8a9aedbd3bdd9a9eeb8a532ccedfdb614016df7293c05fdd5f1edd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-08.png",
+          "sha256": "4d161229477d3960b2ec1e64c78e67b3c63663c1b37dffc1bce589dd5c2878d2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-09.png",
+          "sha256": "33b1f3bcfad256aee4d3c65b2596d118dd75bb0886b1f77f9a723db910fa9846"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/751/card-10.png",
+          "sha256": "70444c36a6d30951c9a45cd1623084730c6e5e4a546db18ff50cf512e2125d1f"
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "postId": "1wzu0cn",
+      "contentSha256": "22135d0cf37363029401bf472545e47e88f8cd36ebdcf14c622965526ffe3fcc",
+      "question": "在亲密关系里，你吃过什么苦才痛定思痛明白了一个道理？",
+      "title": "在感情里吃过亏才看清的残酷真相",
+      "summary": "光靠爱意与包容既治不好对方也撑不起长久，越早立住底线才不会用当下委屈给过去买单。",
+      "tags": [
+        "婚姻情感",
+        "人性观察",
+        "相处之道",
+        "避坑指南"
+      ],
+      "answerCount": 24,
+      "cards": [
+        {
+          "index": 1,
+          "body": "有矛盾不找伴侣谈却向关系外的人倾诉，往往是致命一击。谈了九年恋爱，女方临近分手时遇事不跟我沟通，反倒向男性朋友大倒苦水；等我提出必须关起门来内部解决时，她直接离开了我，转头就和那个男性朋友在一起了。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "只要你纵容对方轻慢、不尊重你一次，这种不尊重就永远不会停止。越早建立边界越好；如果刚开始对方就在试探甚至践踏你的底线，那就趁早看清现实抽身离开，千万别觉得以后能慢慢纠正。",
+          "sourceIndex": 3,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "在感情里陷得更深、爱得更多的那个人往往最被动，因为这份深情很容易被对方当成操控和拿捏你的筹码。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "当伴侣开口评价他们自己时，一定要认真听，并相信他们说的话。你不可能把任何人改造为你期望的模样，要么全盘接受，要么尽早放手。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "嘴上说一句对不起，和心里真正感到愧疚，中间隔着十万八千里。",
+          "sourceIndex": 19,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "有些人只有在需要你的时候才会表现出爱意。他们习惯了用完就扔，一旦你用同样的冷漠回击，他们反而会震惊，随后又会为了享受那种重新把你追到手的快感而折返回来。",
+          "sourceIndex": 11,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "付出更多爱和耐心，根本治不好对方的人格障碍或依恋障碍，尤其是在对方完全没有自律去改变的时候。就算对方承认自己有心理问题，但如果不肯接受专业治疗、不肯规范行为，你倾注再多包容和安全感也纯粹是徒劳无功。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "光靠爱意根本支撑不起一段长久的关系。两个人能走到底，需要共同的付出、契合的价值观，以及生活里实打实的相处默契。就算你掏心掏肺去爱甚至和对方结了婚，对方也可能根本没有以你需要的方式去爱你的能力。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "情绪的激烈程度与关系的质量或能维持多久毫无关系。热恋时的冲动并不能等同于未来的稳定。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "尊重彼此过去的温存，但不要活在回忆里。如果留在这段关系里的唯一理由只是过去曾经快乐过，而眼下的每一天都让你感受不到尊重和安全感，那就该清醒过来了；爱不能靠吃老本活着，别用当下的委屈给昨天的回忆买单。",
+          "sourceIndex": 12,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-00.png",
+          "sha256": "d82c39fe21655f3dfc9dea27305652f8f909e883e84b0497acf72278bc0b66a5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-01.png",
+          "sha256": "fc4d1179b22ad981d86af3901b095619d84152efe71b210cdfa27ce145355259"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-02.png",
+          "sha256": "c044b799526476d3f8eb3643ae37a41a5347144cab2ea7882a95454058fc4943"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-03.png",
+          "sha256": "0b344145e4b4fa23fa3a566b044e00297d93ce1ddbb1c724b87f4fef43227ac9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-04.png",
+          "sha256": "53a8976215fa00ca1cb2df5baa9623d93d3fe6fe16747ad3caa9afba739f71ef"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-05.png",
+          "sha256": "80688653b729e03130859d70920bf308a607e8e205288567c78a4937557034fb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-06.png",
+          "sha256": "04ad1aba3400c573cff0b20b636d88ad0423dd4f1091a50a04d9fc503ff78154"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-07.png",
+          "sha256": "3de2f168f14c16f4a61a6f7668668fe87e7d8b1f9ddd7da6cae4a5238e4ac5f6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-08.png",
+          "sha256": "7cfb35890555ab77524d854a408371734ff65d6281eacaf5e6adb33f265ceeef"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-09.png",
+          "sha256": "307628abc0d2d22f407a1604860c8ba54222d1f1e6d3b34b98af65a5412ff713"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/350/card-10.png",
+          "sha256": "a2740ea05ceaf273c250eed3f484736b82f16fd237ed0dc298becd7b3f6401f8"
+        }
+      ]
+    },
+    {
+      "id": 315,
+      "postId": "1wys3kk",
+      "contentSha256": "3bda99e03daee2fd1d71ba7458713f94e60c28e2ab292e7cb54cbd08d1f7475e",
+      "question": "年过四十才发现：以前嘲笑的老年人习惯，如今怎么一件比一件爽？",
+      "title": "以前越嫌弃，四十岁后越上头的老人习惯",
+      "summary": "人到中年并非力不从心，而是主动抛开面子和折腾，彻底倒向松紧腰、早睡和宅家的极致舒适。",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "中年人生",
+        "亲身经历"
+      ],
+      "answerCount": 30,
+      "cards": [
+        {
+          "index": 1,
+          "body": "带松紧腰带的裤子简直是人类之光。去他的金属排扣和一切勒肚子的紧绷裤管，宽松舒适的松紧腰牛仔裤才是服装的终极形态；不论是加绒慢跑裤还是带弹力的休闲裤，只要穿过一次就再也穿不回硬邦邦的常规长裤了。",
+          "sourceIndex": 9,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "相比出门社交聚会，更享受周末窝在沙发上喝酒看电视。再也不想去酒吧喝得烂醉惹麻烦，甚至原定参加的派对因故取消时，心里不仅毫无遗憾，反而会暗自狂喜。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "收到实用生活礼物会欣喜若狂，一双好羊毛袜、厨师机配件或昂贵吸尘器都能让人激动半天。年轻时完全无法理解这些，直到收到慢炖锅手舞足蹈那一刻，才惊觉自己彻底变成了当年的老妈。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "早睡早起的感觉太美妙了。晚上九点多入睡，凌晨三四点起床，趁全世界还没醒、毫无外界干扰时一口气处理完积压事情，或迎着日出在空无一人的超市悠闲买齐东西。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "关节彻底成了精准天气预报仪。以前以为阴雨前身痛是长辈编的都市传说，自己受了旧伤才懂：下雨前髋腰隐隐作痛，膝盖发酸预示两三天后有大风暴，手腕难受则代表几小时后下毛毛雨。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "端着茶或咖啡坐在大窗户前，静静观察社区街坊的来来往往。从这扇窗户望出去，不仅能看尽邻里百态，有时甚至能围观到不少极其荒诞离谱的八卦大戏。",
+          "sourceIndex": 11,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "下午四点半或者餐馆刚开门的时候就跑去吃晚饭，避开所有排队人潮，吃完早早回家瘫着。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "出门总觉得兜里揣点现金才踏实。结果去秋季玉米迷宫玩时被告知根本不收现金；和年轻十多岁的朋友一起聚餐分摊账单时，一掏出现金甚至能把对方惊得目瞪口呆，很多年轻人甚至连支票都没见过。",
+          "sourceIndex": 29,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "心态发生了奇妙的反转：年轻时总担心自己老了之后腿脚不灵便、没法到处跑四处折腾；直到真的上了年纪才恍然大悟，根本不是身体不听使唤，而是自己打心底里完全不想折腾了。",
+          "sourceIndex": 28,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "年轻时嘲笑过的每一件老派事情，现在自己都在乐此不疲地干，这个清单长得根本列不完。回过头看，发现自己曾经自以为是的地方几乎错得一塌糊涂，这种彻底被打脸的经历反而让人学会了谦卑。",
+          "sourceIndex": 30,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-00.png",
+          "sha256": "b5ce0e48c91d57d854ed13ae466f2396f57a820643d1ea571abd38bf70a6291e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-01.png",
+          "sha256": "e3e23e47b9084f4886993dcbad64d80a56b8b5a3b9e6ae7c8c281f88cfb886bc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-02.png",
+          "sha256": "92d8d727badfa7bd562f3667901fe14fa1163ceda5ff7be6ae7fd2a5d6a6bf78"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-03.png",
+          "sha256": "0b87ab45090f49e555ce3bf449f796274903489d3122f1b5deaa693c4b79c4bd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-04.png",
+          "sha256": "ae7b89db63f43303279d8a2e018c8d4f159ec94df4f08f1aa7eaa644b1fd43a7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-05.png",
+          "sha256": "14f490d05651d8bec261b9e503d898d36d7930893a34237e5e70e5148dcb4c0f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-06.png",
+          "sha256": "3974cda02bf76c2878b78219c0f3383efdd63575a95b600978a70fd63911d050"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-07.png",
+          "sha256": "1c61b704a1b1a643583e945cf089513202699d3641fce8f37fd914f7bfef58a2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-08.png",
+          "sha256": "daa385d3607b6a70b5774dd23ea9e0acb7e27a7dffa7b863ce09a241c8e05ab5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-09.png",
+          "sha256": "d8b4230835f07117ed3ad76c892b4c07e1b40c5d75e99d98df621a66fa3cf4e0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/315/card-10.png",
+          "sha256": "8690f333422800887f0f15333e774bd8c15936a52d47ac0fc70c64a43c95a0df"
+        }
+      ]
     }
   ],
   "failures": [
     {
       "id": 1031,
       "postId": "1xi9ov0",
-      "error": "Reddit life cards failed after 2 attempts: Reddit life video card 1 body is 105 characters, at most 100 are allowed: George Carlin 谈论人类智商的名言最让人难以释怀：“想想普通人的平均水平有多蠢，然后意识到其中有一半的人比那还要蠢。”最绝的地方在于，每个人读到这句话时，都会下意识认定自己肯定是属于更聪明的那一半。"
-    },
-    {
-      "id": 751,
-      "postId": "1xac9pz",
       "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
     },
     {
       "id": 345,
       "postId": "1wzbwcb",
-      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
-    },
-    {
-      "id": 350,
-      "postId": "1wzu0cn",
       "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
     }
   ],
@@ -215,6 +575,171 @@
         "asset": "349-card-10.png",
         "path": "data/reddit-life-cards/2026-12-03/349/card-10.png",
         "sha256": "2dc14821c575a6ee8687d5faa83636055ab264177c09b48da84a7a8a8ed496c1"
+      },
+      {
+        "asset": "751-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-00.png",
+        "sha256": "4fe9041316b7d4ab62a216663a8bf88f5662457736e7f063a2713baaf288ff09"
+      },
+      {
+        "asset": "751-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-01.png",
+        "sha256": "c2fc889bfb3c77c8d5011707e6a8932e982be97f28ed5a5ea233bdc6e45b4373"
+      },
+      {
+        "asset": "751-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-02.png",
+        "sha256": "52eea482239193d61d03b365333b6f9ab609bf8a0cefe0bca9ab93d009354d9a"
+      },
+      {
+        "asset": "751-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-03.png",
+        "sha256": "d5d9e2e54060b575e79568be7a77098dd6cc0cbbb2446d8cdfd5c51a0700de2a"
+      },
+      {
+        "asset": "751-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-04.png",
+        "sha256": "739d213af0c62965afd6fa56f089a0a9e71ad58f135fa3e52e3ff2ced77c792e"
+      },
+      {
+        "asset": "751-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-05.png",
+        "sha256": "3fec725bb3abd080e91aa14235c0c0c45838332d818fc7d9053a5ebcf34efe85"
+      },
+      {
+        "asset": "751-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-06.png",
+        "sha256": "bd2461c7db9cbdd6c581df8dbd14e8498cd2db31366c41124a59c8a4cbf5628c"
+      },
+      {
+        "asset": "751-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-07.png",
+        "sha256": "597504782b8a9aedbd3bdd9a9eeb8a532ccedfdb614016df7293c05fdd5f1edd"
+      },
+      {
+        "asset": "751-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-08.png",
+        "sha256": "4d161229477d3960b2ec1e64c78e67b3c63663c1b37dffc1bce589dd5c2878d2"
+      },
+      {
+        "asset": "751-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-09.png",
+        "sha256": "33b1f3bcfad256aee4d3c65b2596d118dd75bb0886b1f77f9a723db910fa9846"
+      },
+      {
+        "asset": "751-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-03/751/card-10.png",
+        "sha256": "70444c36a6d30951c9a45cd1623084730c6e5e4a546db18ff50cf512e2125d1f"
+      },
+      {
+        "asset": "350-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-00.png",
+        "sha256": "d82c39fe21655f3dfc9dea27305652f8f909e883e84b0497acf72278bc0b66a5"
+      },
+      {
+        "asset": "350-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-01.png",
+        "sha256": "fc4d1179b22ad981d86af3901b095619d84152efe71b210cdfa27ce145355259"
+      },
+      {
+        "asset": "350-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-02.png",
+        "sha256": "c044b799526476d3f8eb3643ae37a41a5347144cab2ea7882a95454058fc4943"
+      },
+      {
+        "asset": "350-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-03.png",
+        "sha256": "0b344145e4b4fa23fa3a566b044e00297d93ce1ddbb1c724b87f4fef43227ac9"
+      },
+      {
+        "asset": "350-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-04.png",
+        "sha256": "53a8976215fa00ca1cb2df5baa9623d93d3fe6fe16747ad3caa9afba739f71ef"
+      },
+      {
+        "asset": "350-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-05.png",
+        "sha256": "80688653b729e03130859d70920bf308a607e8e205288567c78a4937557034fb"
+      },
+      {
+        "asset": "350-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-06.png",
+        "sha256": "04ad1aba3400c573cff0b20b636d88ad0423dd4f1091a50a04d9fc503ff78154"
+      },
+      {
+        "asset": "350-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-07.png",
+        "sha256": "3de2f168f14c16f4a61a6f7668668fe87e7d8b1f9ddd7da6cae4a5238e4ac5f6"
+      },
+      {
+        "asset": "350-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-08.png",
+        "sha256": "7cfb35890555ab77524d854a408371734ff65d6281eacaf5e6adb33f265ceeef"
+      },
+      {
+        "asset": "350-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-09.png",
+        "sha256": "307628abc0d2d22f407a1604860c8ba54222d1f1e6d3b34b98af65a5412ff713"
+      },
+      {
+        "asset": "350-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-03/350/card-10.png",
+        "sha256": "a2740ea05ceaf273c250eed3f484736b82f16fd237ed0dc298becd7b3f6401f8"
+      },
+      {
+        "asset": "315-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-00.png",
+        "sha256": "b5ce0e48c91d57d854ed13ae466f2396f57a820643d1ea571abd38bf70a6291e"
+      },
+      {
+        "asset": "315-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-01.png",
+        "sha256": "e3e23e47b9084f4886993dcbad64d80a56b8b5a3b9e6ae7c8c281f88cfb886bc"
+      },
+      {
+        "asset": "315-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-02.png",
+        "sha256": "92d8d727badfa7bd562f3667901fe14fa1163ceda5ff7be6ae7fd2a5d6a6bf78"
+      },
+      {
+        "asset": "315-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-03.png",
+        "sha256": "0b87ab45090f49e555ce3bf449f796274903489d3122f1b5deaa693c4b79c4bd"
+      },
+      {
+        "asset": "315-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-04.png",
+        "sha256": "ae7b89db63f43303279d8a2e018c8d4f159ec94df4f08f1aa7eaa644b1fd43a7"
+      },
+      {
+        "asset": "315-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-05.png",
+        "sha256": "14f490d05651d8bec261b9e503d898d36d7930893a34237e5e70e5148dcb4c0f"
+      },
+      {
+        "asset": "315-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-06.png",
+        "sha256": "3974cda02bf76c2878b78219c0f3383efdd63575a95b600978a70fd63911d050"
+      },
+      {
+        "asset": "315-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-07.png",
+        "sha256": "1c61b704a1b1a643583e945cf089513202699d3641fce8f37fd914f7bfef58a2"
+      },
+      {
+        "asset": "315-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-08.png",
+        "sha256": "daa385d3607b6a70b5774dd23ea9e0acb7e27a7dffa7b863ce09a241c8e05ab5"
+      },
+      {
+        "asset": "315-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-09.png",
+        "sha256": "d8b4230835f07117ed3ad76c892b4c07e1b40c5d75e99d98df621a66fa3cf4e0"
+      },
+      {
+        "asset": "315-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-03/315/card-10.png",
+        "sha256": "8690f333422800887f0f15333e774bd8c15936a52d47ac0fc70c64a43c95a0df"
       }
     ]
   }

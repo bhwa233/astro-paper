@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "archiveDate": "2026-12-04",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "034e86d8e89ecb112b5223827fabe5f8cfc03387",
+    "workflowRun": "47405905634",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-12-04-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-12-04/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 1,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 1,
+        "score": 74,
+        "reason": "天降横财的假设兼具长尾价值与大众好奇心，梦里暴富还债却被闹钟叫醒的桥段极易引发共鸣，且包含银行误汇后靠利息获利的真实趣闻，但部分回答为社区内部吐槽与美式影视梗，综合值得收录。"
+      }
+    ]
+  },
+  "posts": []
+}

@@ -4,10 +4,10 @@
   "target": 20,
   "readyBefore": {
     "douyin": 4,
-    "wechat_channels": 8,
-    "wechat_mp": 75
+    "wechat_channels": 4,
+    "wechat_mp": 4
   },
-  "gap": 17,
+  "gap": 20,
   "complete": false,
   "model": "gemini-4-hydrogen",
   "items": [
@@ -504,18 +504,265 @@
           "sha256": "8690f333422800887f0f15333e774bd8c15936a52d47ac0fc70c64a43c95a0df"
         }
       ]
+    },
+    {
+      "id": 1031,
+      "postId": "1xi9ov0",
+      "contentSha256": "e89d0683e31f4b3412c9747bc38ddfc7cf2aa0c00ed0ea886bc3a194440b2f54",
+      "question": "单口喜剧演员说过的哪句台词，让你至今念念不忘？",
+      "title": "那些让人瞬间清醒的喜剧金句",
+      "summary": null,
+      "tags": [],
+      "answerCount": 23,
+      "cards": [
+        {
+          "index": 1,
+          "body": "这是一个巨大的俱乐部，而你根本不在里面。棋盘早就被倾斜了，整场游戏从一开始就是被操纵的，这句揭示体制本质的话随着时间推移反而越来越真实。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "想想普通人的平均水平有多蠢，然后意识到其中有一半的人比那还要蠢。最绝的地方在于，每个人读到这句话时，都会下意识认定自己肯定是属于更聪明的那一半。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "你知道老板付你最低工资意味着什么吗？他其实是在对你说：‘嘿，如果我能少付你一点，我绝对会少付，但那么做违法。’这不是笑话，这只是赤裸裸的事实陈述。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "宗教成功让人们相信天上住着一个隐形人，如果你不听话，他就让你在烈火中永远痛苦。但他全能、全知、至善至美，却莫名其妙搞不定个人财务！",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "自动扶梯永远不会坏，它坏了也只会变成楼梯，告示牌应该写‘给您带来方便，深表歉意’。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "别因为自己一个人窝在廉价折叠沙发床上就觉得人生失败，世上唯一比这更糟的，是跟你讨厌的人躺在同一张昂贵的大床上，到那时你只会无比怀念当初那张单身折叠沙发床。",
+          "sourceIndex": 22,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "小时候大人们总对我说，小孩子是未来。后来我长大了，大家却突然改口说下一代才是未来。我一眼就能认出这是庞氏骗局。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "我出生的时候，医生把我举起来打了几巴掌，旁边的护士也趁机补了几拳。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "要不是因为我的马，我那一年绝对不会去读大学。",
+          "sourceIndex": 16,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "地球好得很，倒大霉的是人类！环保运动从一开始就搞错了宣传口号，“拯救我们自己”显然比“拯救地球”对自私的人类有用得多。",
+          "sourceIndex": 3,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-00.png",
+          "sha256": "2df7e6dce4f22b5650995156f768edde0395106988b41e022469024c1b1f21f0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-01.png",
+          "sha256": "0b17d8ebcea28181515947ae95bdf549fbd9568d8ff977456baa23427e5e677f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-02.png",
+          "sha256": "cea81ba76c364c6215740238bed75313d8e8eeceb70c06bd780c2b419ea4bada"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-03.png",
+          "sha256": "290bea1ed3b4d12d05385a8978d6364e5d463ec95d6cd85ba141174fa392fe4e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-04.png",
+          "sha256": "332b0b0654fb94ba781d8b9da892cc0f37e9e03779e5babf8e0d7a22fbb5a873"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-05.png",
+          "sha256": "7a9705f72811ee1c64b9def42d1bc5601d8147fdbd3f330b3f6a609a37a7d9c8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-06.png",
+          "sha256": "2da85b12721e3b88c477c86c72fa0c9173246a32a53a521173bffed8fdbd28c4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-07.png",
+          "sha256": "30ca59150f2bd8a276c12135c1531ce16f800abc1c2088e1293bad001ddd0ea6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-08.png",
+          "sha256": "41da5e6e720398a5a6d24db2a8b3a836803b2c53ea9bf28492c0a3d27cd7e405"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-09.png",
+          "sha256": "b3fc0238b92bfd445b9d38b80d460737f9b35f463510dea42283bbd2aebfd7e0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/1031/card-10.png",
+          "sha256": "9016191b6db1e6921a30e94b6558bbc589dd0ceee75104d9fd4de4d48f35e976"
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "postId": "1wxeb1e",
+      "contentSha256": "5908f98a65e9908ffbae3c98650f1dd0a143678384bc756e68aa6db11a5704ac",
+      "question": "如果明天醒来发现自己回到 2016 年且过去十年只是一场梦，你会做的第一件事是什么？",
+      "title": "回到2016发现十年是梦后的第一反应",
+      "summary": "比起发财幻想，更多人急着救亲人、止损错付，也有人因失去孩子和重回牢狱而崩溃。",
+      "tags": [
+        "人性观察",
+        "家庭关系",
+        "破防瞬间",
+        "后悔清单",
+        "意想不到"
+      ],
+      "answerCount": 28,
+      "cards": [
+        {
+          "index": 1,
+          "body": "彻底抓狂，因为2016年我正好在监狱服刑，重来一遍简直是人生灾难。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "立刻拉着父亲去医院做全面检查，看看能不能改变他的命运。当年他只是因为腰痛去医院，结果查出晚期胰腺癌，短短23天后就离开了人世；如果有机会重来，一定要抢在一切恶化前带他去筛查。",
+          "sourceIndex": 1,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "必须打破发财幻想：题目明确说了过去十年只是「梦境」，而不是带着先知记忆穿越。梦里股票暴涨，现实走向根本不可能一样；要是梦见自己的脚是奶酪做的，难道第二天也要去调整财务投资组合？",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "陷入巨大悲痛。过去十年若只是一场梦，意味着3岁大宝和刚满8个月的二宝全都不复存在；即便能再见到已离世的祖父母，可想到用重来换取抹杀骨肉就痛彻心扉，哪怕现实再破烂也绝不愿倒退回去。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "把所有事情安排妥当，在那个男人两次纵火企图杀害我之前彻底将他甩掉，绝不再忍受过去十年的折磨。",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "卖掉大部分东西提前一年半搬去纽约。2015年买下到处是隐患的烂房，死撑到2017年底房没了、积蓄全搭进去，后来甚至无家可归，2018年因肺栓塞险些丧命；早点止损就不会经历这趟磨难。",
+          "sourceIndex": 17,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "当年才13岁，醒来第一件事肯定是崩溃哀嚎居然要把高中重新再读一遍；不过带着二十多岁的心智和生活阅历回到高中，降维打击的感觉或许也挺爽。",
+          "sourceIndex": 23,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "立刻重新预约当年因为无聊琐事被自己随手取消的乳房X光检查。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "立刻飞奔着去把现在的伴侣找回来，因为少和他在一起哪怕一分一秒都会想念得发狂。",
+          "sourceIndex": 28,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "先下床去撒个尿，穿好衣服，然后照常吃早饭。",
+          "sourceIndex": 27,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-00.png",
+          "sha256": "65730bbf7c288a5bb29c7ee83fb9911e2aed3ae63dbb7bd0338810e0c07185e6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-01.png",
+          "sha256": "053ac6f21252f2e0d00dbcbdc6a2576766e7ce1493c51908701b043d8b9cbf1a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-02.png",
+          "sha256": "0cea3e4de6f5273b80f7df5fad68b734af4400a143eca02abf6f5fb2336363d0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-03.png",
+          "sha256": "0d1e955f85e9f0fc68a32015673188813ea9b2ad024f78457c1f3d1bdcad1476"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-04.png",
+          "sha256": "4d3e2ea3866c1f26e77f2cef35ed993e48a95b67e657cf4afc0faeed9aea6c27"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-05.png",
+          "sha256": "0ba0117aed27c041818eedd1da64501d24b23a87a3fb9d494dadf4021d9f0e73"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-06.png",
+          "sha256": "1290d83963c880bf91594b3a24c324ea5755d905461125955c77d3ce21afd17e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-07.png",
+          "sha256": "065c9e8d92114001229ed4330249192a086d161c4bade5e6aa985d6debf07e4e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-08.png",
+          "sha256": "429b16913b8590c02f7f277c84088caa76ef40843a6304a405ec552b89eb2bcf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-09.png",
+          "sha256": "a7baec29dc0d3b8a8de55c39430c9649c8acf70e01b9605f630195ada2e5a6d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-03/295/card-10.png",
+          "sha256": "f0741f5c0e4330dbc0f156299574d94ede9ba605cafdd465467289b4089deab2"
+        }
+      ]
     }
   ],
   "failures": [
     {
-      "id": 1031,
-      "postId": "1xi9ov0",
-      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
-    },
-    {
       "id": 345,
       "postId": "1wzbwcb",
-      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 281,
+      "postId": "1wwswwl",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 266,
+      "postId": "1wvxfho",
+      "error": "AI request failed: The operation was aborted due to timeout"
     }
   ],
   "release": {
@@ -740,6 +987,116 @@
         "asset": "315-card-10.png",
         "path": "data/reddit-life-cards/2026-12-03/315/card-10.png",
         "sha256": "8690f333422800887f0f15333e774bd8c15936a52d47ac0fc70c64a43c95a0df"
+      },
+      {
+        "asset": "1031-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-00.png",
+        "sha256": "2df7e6dce4f22b5650995156f768edde0395106988b41e022469024c1b1f21f0"
+      },
+      {
+        "asset": "1031-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-01.png",
+        "sha256": "0b17d8ebcea28181515947ae95bdf549fbd9568d8ff977456baa23427e5e677f"
+      },
+      {
+        "asset": "1031-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-02.png",
+        "sha256": "cea81ba76c364c6215740238bed75313d8e8eeceb70c06bd780c2b419ea4bada"
+      },
+      {
+        "asset": "1031-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-03.png",
+        "sha256": "290bea1ed3b4d12d05385a8978d6364e5d463ec95d6cd85ba141174fa392fe4e"
+      },
+      {
+        "asset": "1031-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-04.png",
+        "sha256": "332b0b0654fb94ba781d8b9da892cc0f37e9e03779e5babf8e0d7a22fbb5a873"
+      },
+      {
+        "asset": "1031-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-05.png",
+        "sha256": "7a9705f72811ee1c64b9def42d1bc5601d8147fdbd3f330b3f6a609a37a7d9c8"
+      },
+      {
+        "asset": "1031-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-06.png",
+        "sha256": "2da85b12721e3b88c477c86c72fa0c9173246a32a53a521173bffed8fdbd28c4"
+      },
+      {
+        "asset": "1031-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-07.png",
+        "sha256": "30ca59150f2bd8a276c12135c1531ce16f800abc1c2088e1293bad001ddd0ea6"
+      },
+      {
+        "asset": "1031-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-08.png",
+        "sha256": "41da5e6e720398a5a6d24db2a8b3a836803b2c53ea9bf28492c0a3d27cd7e405"
+      },
+      {
+        "asset": "1031-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-09.png",
+        "sha256": "b3fc0238b92bfd445b9d38b80d460737f9b35f463510dea42283bbd2aebfd7e0"
+      },
+      {
+        "asset": "1031-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-03/1031/card-10.png",
+        "sha256": "9016191b6db1e6921a30e94b6558bbc589dd0ceee75104d9fd4de4d48f35e976"
+      },
+      {
+        "asset": "295-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-00.png",
+        "sha256": "65730bbf7c288a5bb29c7ee83fb9911e2aed3ae63dbb7bd0338810e0c07185e6"
+      },
+      {
+        "asset": "295-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-01.png",
+        "sha256": "053ac6f21252f2e0d00dbcbdc6a2576766e7ce1493c51908701b043d8b9cbf1a"
+      },
+      {
+        "asset": "295-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-02.png",
+        "sha256": "0cea3e4de6f5273b80f7df5fad68b734af4400a143eca02abf6f5fb2336363d0"
+      },
+      {
+        "asset": "295-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-03.png",
+        "sha256": "0d1e955f85e9f0fc68a32015673188813ea9b2ad024f78457c1f3d1bdcad1476"
+      },
+      {
+        "asset": "295-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-04.png",
+        "sha256": "4d3e2ea3866c1f26e77f2cef35ed993e48a95b67e657cf4afc0faeed9aea6c27"
+      },
+      {
+        "asset": "295-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-05.png",
+        "sha256": "0ba0117aed27c041818eedd1da64501d24b23a87a3fb9d494dadf4021d9f0e73"
+      },
+      {
+        "asset": "295-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-06.png",
+        "sha256": "1290d83963c880bf91594b3a24c324ea5755d905461125955c77d3ce21afd17e"
+      },
+      {
+        "asset": "295-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-07.png",
+        "sha256": "065c9e8d92114001229ed4330249192a086d161c4bade5e6aa985d6debf07e4e"
+      },
+      {
+        "asset": "295-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-08.png",
+        "sha256": "429b16913b8590c02f7f277c84088caa76ef40843a6304a405ec552b89eb2bcf"
+      },
+      {
+        "asset": "295-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-09.png",
+        "sha256": "a7baec29dc0d3b8a8de55c39430c9649c8acf70e01b9605f630195ada2e5a6d6"
+      },
+      {
+        "asset": "295-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-03/295/card-10.png",
+        "sha256": "f0741f5c0e4330dbc0f156299574d94ede9ba605cafdd465467289b4089deab2"
       }
     ]
   }

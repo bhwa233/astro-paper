@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-04",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 6,
+    "wechat_channels": 6,
+    "wechat_mp": 6
+  },
+  "gap": 14,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 345,
+      "postId": "1wzbwcb",
+      "contentSha256": "97bf384baea08c379d1fca22b97292bf47724829537b495d8b3cfb782036f53d",
+      "question": "随着年龄增长，你逐渐不再做的事情有哪些？",
+      "title": "年龄越大，越懒得硬撑的十件事",
+      "summary": "成熟不是变得冷漠，而是把精力从争论、讨好和无效社交中抽离，留给身体与真正重要的事。",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "身心健康",
+        "中年人生",
+        "相处之道"
+      ],
+      "answerCount": 18,
+      "cards": [
+        {
+          "index": 1,
+          "body": "彻底放弃与人争论。以前觉得交锋有趣，如今回头看九成以上的争吵只会让人血压飙升，换不来任何进展。在网上更是奉行“最多回三条”原则：首条亮明观点，后续只补两次，纯粹抬杠就果断止损，不浪费精力。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "不想去的时候不再勉强答应，更不再费尽心思编借口。一句“我今天去不了”或“今晚只想待在家里”就够了。一旦意识到世界不会因为你拒绝一次邀请就崩塌，整个人能少掉大半的社交焦虑。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "不再去没有固定座位的演唱会。中年人的腰和膝盖实在经不起折腾，无论如何都不可能再去内场人挤人，只为了抢前排而硬生生站上四个小时。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "不再试图让所有人喜欢自己，也不再向已经认定讨厌我的人自证清白。小时候总觉得被排挤就是天塌了，长大后才明白，真正合得来的人从来不需要你削足适履去改变本质。",
+          "sourceIndex": 4,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "闹钟响后不再按小睡按钮。强行赖床只会把睡眠切得稀碎，醒来反而比直接起床更头昏脑涨。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "放弃去拯救别人的糟糕现状或充当和事佬。以前总有人把糟心事带到工位上倾诉，听得人身心俱疲，后来发现他们根本不想解决问题，纯粹只是想找人抱怨罢了。收起过剩的同理心，一切就迎刃而解。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "几乎放下了电子游戏。以前觉得这辈子都不可能戒掉游戏，但现在它的优先级已经降到极低，平时根本抽不出大块时间，大概只有等《侠盗猎车手6》发售时才会破例挤出时间玩一玩。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "戒酒或大幅减少饮酒。酒精既昂贵又伤身，喝完后的宿醉焦虑更让人难以承受。以前年轻时喝酒纯粹图新鲜刺激，如今看清它对身体的消耗，连偶尔小酌的兴致也几乎烟消云散。",
+          "sourceIndex": 10,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "失去了以往那些天马行空的白日梦。年少时脑海里总会上演波澜壮阔的冒险故事，如今能想象出的极限，顶多也就是梦见自己中了彩票大奖。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "不再对事情抱有盲目的最高期待。学会调低预期，生活中反而能少掉许多不必要的失落与沮丧。",
+          "sourceIndex": 18,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-00.png",
+          "sha256": "2e53451b238084714af4f1a0fe674bffe09d3745d291f11e1ef4678fe83e3291"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-01.png",
+          "sha256": "5f805840e1baf5b74abff337176b1cc2f819fb2649d4b01076bfb57a743c6119"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-02.png",
+          "sha256": "464cc1f5df989317792b07f58706ff1a4cc95be157c130f12b2bf16bcbbbd589"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-03.png",
+          "sha256": "cbf31200098bab842ff43b10c0869ce66bb7975c3d12848394cdaa83e331f41d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-04.png",
+          "sha256": "a8c2bb044efc08f7add42743ced79b624733fa864cfea14e94a85f2fd9f8c9e7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-05.png",
+          "sha256": "1b75c8debcc49a7cbae1dabee0f3e4cf276b61445d8908a541f08881d292adbb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-06.png",
+          "sha256": "73ba0ac2773d0fc74a39d9d208014ac3607272b22d769f39c9e4504e46da4a3e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-07.png",
+          "sha256": "fa8f1e81a91ccb058f72992b42315983fc9ef458a7566246085c281d274090d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-08.png",
+          "sha256": "ce94eb05d3a1b4143596d98b438fc1fad9eb793bc1faf2a9b0c2e94bae06cb6d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-09.png",
+          "sha256": "aa4885a5780a6dc6491c765f0b4163d9a6ed53721d0530eb86c6f9d306870cc3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-04/345/card-10.png",
+          "sha256": "2a2f5ec13cb70b6510b4191f35f8bcda44f4aaed1328ed769cfb74751334f657"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 281,
+      "postId": "1wwswwl",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 266,
+      "postId": "1wvxfho",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 211,
+      "postId": "1wv75at",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 166,
+      "postId": "1wtlhp5",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-04",
+    "assets": [
+      {
+        "asset": "345-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-00.png",
+        "sha256": "2e53451b238084714af4f1a0fe674bffe09d3745d291f11e1ef4678fe83e3291"
+      },
+      {
+        "asset": "345-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-01.png",
+        "sha256": "5f805840e1baf5b74abff337176b1cc2f819fb2649d4b01076bfb57a743c6119"
+      },
+      {
+        "asset": "345-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-02.png",
+        "sha256": "464cc1f5df989317792b07f58706ff1a4cc95be157c130f12b2bf16bcbbbd589"
+      },
+      {
+        "asset": "345-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-03.png",
+        "sha256": "cbf31200098bab842ff43b10c0869ce66bb7975c3d12848394cdaa83e331f41d"
+      },
+      {
+        "asset": "345-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-04.png",
+        "sha256": "a8c2bb044efc08f7add42743ced79b624733fa864cfea14e94a85f2fd9f8c9e7"
+      },
+      {
+        "asset": "345-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-05.png",
+        "sha256": "1b75c8debcc49a7cbae1dabee0f3e4cf276b61445d8908a541f08881d292adbb"
+      },
+      {
+        "asset": "345-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-06.png",
+        "sha256": "73ba0ac2773d0fc74a39d9d208014ac3607272b22d769f39c9e4504e46da4a3e"
+      },
+      {
+        "asset": "345-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-07.png",
+        "sha256": "fa8f1e81a91ccb058f72992b42315983fc9ef458a7566246085c281d274090d6"
+      },
+      {
+        "asset": "345-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-08.png",
+        "sha256": "ce94eb05d3a1b4143596d98b438fc1fad9eb793bc1faf2a9b0c2e94bae06cb6d"
+      },
+      {
+        "asset": "345-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-09.png",
+        "sha256": "aa4885a5780a6dc6491c765f0b4163d9a6ed53721d0530eb86c6f9d306870cc3"
+      },
+      {
+        "asset": "345-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-04/345/card-10.png",
+        "sha256": "2a2f5ec13cb70b6510b4191f35f8bcda44f4aaed1328ed769cfb74751334f657"
+      }
+    ]
+  }
+}

@@ -1,0 +1,913 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-05",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 7,
+    "wechat_channels": 7,
+    "wechat_mp": 7
+  },
+  "gap": 13,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 281,
+      "postId": "1wwswwl",
+      "contentSha256": "fe8a59dcd34e22b382200b4a3424057de316d19b163a0b9cc37fc0dc73c4f39e",
+      "question": "自家的猫有哪些让你不得不彻底接受的离奇怪癖？",
+      "title": "为了迁就猫的怪癖人类能有多卑微",
+      "summary": "从抱猫全屋导览才肯吃饭到倒退着滑进卧室，铲屎官最终都在猫主子的强迫症里学会了彻底妥协。",
+      "tags": [
+        "家庭关系",
+        "人性观察",
+        "离谱见闻",
+        "相处之道"
+      ],
+      "answerCount": 32,
+      "cards": [
+        {
+          "index": 1,
+          "body": "每天早晨吃湿粮前有一套不可违背的朝拜仪式：放饭的人必须先把它抱起来，在整个公寓里走一圈并进行全程口头导览解说，猫在怀里震天响地打呼噜，五分钟游览完毕把它轻轻放在湿粮盘前，它才肯心满意足地下嘴。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "关灯走向卧室时绝对不能背对着家里的埃及猫，否则人类的双腿就会被它视作野生瞪羚遭到致命扑杀，除非主人一路面朝它倒退着滑进卧室关门。",
+          "sourceIndex": 29,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "喝水对容器极度挑剔：有的猫只肯喝大号红色塑料杯里的水；有的非咖啡马克杯不喝；还有的只喝塑料量杯里的水，且杯把手必须严格朝右，水还必须静置“陈化”整整一天才肯下嘴。",
+          "sourceIndex": 10,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "只要主人外放手机视频哪怕声音极小，或者吹口哨，猫就会露出一脸遭受人格侮辱的表情愤然离场，甚至试图一巴掌打飞手机，俨然是家里铁面无私的公共噪音纠察员。",
+          "sourceIndex": 25,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "曾经流浪饥饿的小猫养成了独特的以物易物机制：它经常从幼儿手里偷走炸鸡块并藏进书房，主人为了避免强行夺食诱发护食应激，拿肉泥零食跟它交换，结果误打误撞让它掌握了“偷鸡块能换取顶级零食”的黑市财富密码。",
+          "sourceIndex": 28,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "猫砂盆里只用来小便，大便必须整齐地拉在盆外的地板上。换猫砂种类、换更大的砂盆、挪位置、看兽医、甚至调整风水都没用；兽医诊断只是单纯脾气怪，主人最终只能认命，把每天在地板上手动捡便便当成固定日常。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "极度痴迷男主人穿了一天的工作皮靴，睡觉时非要把整张脸和脑袋深埋进靴筒最深处，对家里其他人的鞋子却不屑一顾。",
+          "sourceIndex": 19,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "天热时摸透了便携式空调面板的开关，一到饭点还没开饭，就跑过去一脚踩在按键上开关空调；只要主人从沙发上起身查看，它就当面再踩一次发出哔哔声催促，把空调当成了传菜呼叫铃。",
+          "sourceIndex": 18,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "绝不主动走过来求摸，每次都趴在距离主人一臂之遥的地方扯着嗓子凄厉呼唤；主人过去摸了三十秒停手，它就立刻起身挪开半米重新趴下，用看罪犯一样的眼神盯着人继续叫，直到人再次挪过去伺候。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "家里十三岁的缅因猫突然把下楼梯的技能忘得一干二净，上楼轻轻松松，下楼坚决不挪步，试图推它还会惊慌炸毛；由于食盆和猫门都在一楼，每天早晚两顿饭必须由主人像轿夫一样恭恭敬敬把它从二楼抱下来。",
+          "sourceIndex": 27,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-00.png",
+          "sha256": "a2d21ab81c91a69d9cc783aac37796aea21603ec09ee7c694d84f17aef7fd7e4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-01.png",
+          "sha256": "0f682e9e0b1590b0553cbd4da237e26934c47bc39a728a340fa4fa0028958510"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-02.png",
+          "sha256": "d8bbb5924e153f9e86a434e8b775f2b2e9bc1e3d93956c3ef29bc176c6176ce5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-03.png",
+          "sha256": "cbc61415805bd6c5a57d7b5f45d3998bc76139fbf53d90f076c5927da6174aa4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-04.png",
+          "sha256": "3efee77c96430c231d83da7456994ebc960ff054922ca0e916b033ea875b72e3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-05.png",
+          "sha256": "60440a5e013aee9cab6f124151f1dda39a320851f9b715252c85c915990d9015"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-06.png",
+          "sha256": "27b7224c5dd5a7fd988df36f140357234f10c7a20a8a529b3412cd30dbab00e1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-07.png",
+          "sha256": "4c754748cec0f9307728f371419d885824035649f34a67ccdf194c4ca9c87d75"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-08.png",
+          "sha256": "fffd15a642b5e8ae94fd33e1e6cac04b2f6dbaa17de13b296ee5f0e349b02d81"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-09.png",
+          "sha256": "a93e13c2abc2f03db1588431262f6ba805b7bd5a33299f0d02f452a491068240"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/281/card-10.png",
+          "sha256": "3640c45a599be242edc9b4200e8acf6479ce95451ef44a098cee1286d72de994"
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "postId": "1wvxfho",
+      "contentSha256": "6fa4a30d85d098285c77cf0d7f1c5cf06fa216e9c83d3abb554096b678b2d8db",
+      "question": "有哪些东西曾经极好，一旦被大众涌入发现就彻底被毁了？",
+      "title": "从秘密宝藏到彻底变味，只差一次爆火",
+      "summary": "投机客抬价、打卡客挤占与无底线破坏，让原本小众的美好迅速变味，而抱怨者往往也在其中。",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "人性观察",
+        "亲身经历"
+      ],
+      "answerCount": 14,
+      "cards": [
+        {
+          "index": 1,
+          "body": "早期 Airbnb 实惠独特，甚至能吃到房东自家母鸡下的蛋。如今被房产投资客攻占，不仅比酒店贵、收两百美元清洁费，还要求房客自己倒垃圾扫全屋，房东只给小孩二十块钱糊弄了事，彻底毁了最初的体验。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "牛胸肉和裙肉曾是廉价边角料，小时候屠夫会免费送，十五年前买裙肉一磅不到 5 美元。自从颗粒熏烤炉普及、谁都能轻松烤好，它们全成了溢价招牌，如今超市里裙肉已涨到每磅 23.99 美元。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "曾经的徒步秘境和野营地被发掘后迅速遭殃。小时候去州立公园花 7 美元就能随到随选营位，如今不提前半年抢预订根本没戏；隐秘徒步点堆满垃圾和涂鸦，高山湖泊也多到必须发许可证限流。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "宝可梦卡牌在极短时间内被彻底搞臭。带女儿排队买卡整整排了 90 分钟，队伍里 95% 都是盯着转手套利的成年黄牛和投机客，加上官方故意搞饥饿营销，卡牌彻底沦为金融投机品，普通玩家根本没法纯粹玩游戏。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "早期的 Facebook 是个很好的社交圈子，直到它取消了必须拥有大学 .edu 邮箱的注册门槛，随后妈妈和七大姑八大姨的全套好友申请就蜂拥而至了。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "社区街角安静的小咖啡店一旦在网上爆火成打卡点，厄运就降临了：队伍排到街上，价格从 5 美元涨到 8 至 9 美元，结账还得面对强制小费提示，而咖啡品质为了应付客流反而下降。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "信息获取门槛降低本是好事，却催生出一群“我在短视频上看过，你这么做全错了”的人。他们只看了一条十几秒到三十秒的速成指南，就自以为掌握了真理，跑去纠正受过系统训练的专业人士。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "疫情期间许多人贷款买越野车冲向荒野，却毫无底线：30 英里外的偏僻小径竟能遇到路怒和凌晨 3 点开枪，荒野里丢满纸尿裤和废弃帐篷。护林人员无力清理，最终只能拉起铁丝网彻底封路。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "以前无主仓储单元拍卖只有十来个熟络的竞拍者，价格合理，大家还会低价把同行要找的东西让给对方。被搬上电视真人秀后，现场涌入上百号人疯狂溢价哄抬普通库房，老玩家只能彻底退出。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "每次讨论“什么东西被人发现后毁了”，最滑稽的其实是人们普遍缺乏自知之明：大家都在抱怨“别人也喜欢我喜欢的东西，所以把这事毁了，但我自己可绝不是破坏者的一部分”。",
+          "sourceIndex": 14,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-00.png",
+          "sha256": "55f58d0107e3a7efa692d1cb582a0f38a095a2846a49b6b0b8b4d8465d109ea3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-01.png",
+          "sha256": "958886f878d7aade8cb2159dc4843d7ca64c715e82faccaf9c0d90cc347888a7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-02.png",
+          "sha256": "60ca614687bbd616ab986a5efac1a0d27775b9ef899d5a63d7fef6aac5e5deb5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-03.png",
+          "sha256": "071943cc2799f14b2150e2f68ad089bff1295ef1da962dd4d5115c45ebbdef8f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-04.png",
+          "sha256": "e26e30b05811bd892900a925ee615984e892746f5e7dc65d514b38253a33d0d0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-05.png",
+          "sha256": "f1a6c21a62050fb10ff2d9dc8e1e24d2b7b5bf849a9cc8ae5dd1228b0dc51f30"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-06.png",
+          "sha256": "4330afb17d88179806beeecb340a3de780be9047eda73d1b69537e004efa9cf6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-07.png",
+          "sha256": "670ff37d6491e00870e511e591b9506b5a60184068ebae9ea58e0edaa5715932"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-08.png",
+          "sha256": "6041940c52a6adc9f23319c55f5b4aba728302e837e557961f8c0bf106341ca5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-09.png",
+          "sha256": "4997dd73dfb0fb371a37a9acf566cb3484692d2f8e7127a1246df6819dcff349"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/266/card-10.png",
+          "sha256": "cff903ba33b60034bbf7354959eab4c5b2307a6b6661718c97c200654ceff48e"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "postId": "1wv75at",
+      "contentSha256": "4bbc4e674ddbea67662de5ee8ceb39179ec814e5924fac696c33d4213d94ce9f",
+      "question": "哪种食物你纯粹因为口感而坚决咽不下去？",
+      "title": "光凭口感就能让人反胃的食物",
+      "summary": "黏滑、粉渣、像嚼橡胶或绒毛的质地最容易让人反胃，而比这更可怕的是咬下去时的预期错位。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "亲身经历",
+        "高赞问答"
+      ],
+      "answerCount": 24,
+      "cards": [
+        {
+          "index": 1,
+          "body": "生蚝吸入口中的滑腻黏稠感，简直就跟一大口浓痰没有任何分别。即使周围的人把它捧为珍馐，那种冰凉、带有海水腥味又软塌塌滑进食道的触感，仍是迈不过去的心理难关。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "鲜桃表皮上密密麻麻的绒毛，咬下去就像把一只毛茸茸的活小老鼠塞进了嘴里，那种细细刺刺的触感让人汗毛直立。哪怕桃肉再甜，只要不提前把那层毛皮彻底削掉，就根本无法下咽。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "无论在高档餐厅被怎样精心烹制，炸鱿鱼圈咬起来永远像是在嘴里嚼一团橡皮筋或自行车内胎；法式蜗牛则精准复刻了铅笔橡皮擦的韧劲，嚼半天都烂不开，纯粹只是蘸蒜香黄油酱汁的橡胶载体。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "喝带有果肉纤维的橙汁，就像有人把碎头发倒进了杯子里。果汁本该顺滑，吞咽时却突然有一绺湿漉漉的纤维黏在喉咙或舌根，和洗澡时嘴里钻进脱落头发的噩梦毫无二致。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "煮豆子和豌豆表面伪装成坚挺的颗粒，咬破外皮后里面却是一坨干涩粉碎的泥状物，咬破整颗豆子的瞬间就像在嘴里挤爆一颗痘痘。尤其是罐头豌豆，罐装加工剥夺了原本新鲜脆嫩的爆汁爽脆感，只剩下一团死气沉沉的粉沙浆。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "肉块上黏滑如橡胶的肥肉让人反胃。虽然常说风味全在脂肪里，但吞下胶状肥油就像在嚼解压泥。除非煸透煎到焦脆，否则根本咽不下去，连牛排都宁愿选西冷，培根也必须烤脆才能入口。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "嚼椰蓉就像在嘴里嚼草叶或剪碎的指甲片，塑料般的质地在牙齿摩擦时还会发出吱吱声。很多人喜欢椰子水和椰奶的顺滑，但撒在甜点上的干燥椰蓉，完全靠磨牙颗粒感毁了一切。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "任何漂浮着固体碎屑的饮品都让人抗拒。口渴的时候只想畅快吞咽，用吸管突然吸进一颗黏糊弹牙的波霸珍珠只会让人惊恐后退；喝饮料还要被迫在嘴里不断进行咀嚼运动，完全违背了解渴的初衷。",
+          "sourceIndex": 10,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "凉拌番茄或番茄酱都没问题，但菜里温热软烂的炖番茄块实在恶心。微波炉把汉堡里的番茄片捂得滚烫软塌，夹在面包里完全毁了食欲；整颗圣女果在齿间爆开，更像在咬爆一颗眼球。",
+          "sourceIndex": 19,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "比单一糟糕质地更可怕的是“预期的错位”：以为咬下脆苹果，嘴里却是黏烂果肉；或者把酥脆巧克力豆和粘牙彩虹糖混在一碗里，抓一把塞进嘴时，大脑完全无法处理这种感官混乱。",
+          "sourceIndex": 16,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-00.png",
+          "sha256": "85babfd02d3034c9137371bd6582a9a1578046b640c32ba9e4586cf94d302918"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-01.png",
+          "sha256": "296c4abb166471c2ee25b8b90c1485fa88dd93e04dccbfecb392f7ca538f0a37"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-02.png",
+          "sha256": "2243358c880e2fb730b2bbcbcdafda7ce59b4f7df5985922384317c81b957f0c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-03.png",
+          "sha256": "4aa8912feeee628d8807d431e7c84f490eb96aae54543903ebaded4f3cf48acc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-04.png",
+          "sha256": "1f3e93eb1703e168f53617baf46daebaa16b27f06490376e454331511ff5bddc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-05.png",
+          "sha256": "66d26c3e6775c7354ad521d18ad4f34ca8c052b00dac8b70064707c064f96fa7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-06.png",
+          "sha256": "55b445434f96d22d8136776209d27c23e3bc208b535d5ef2b983067b5c837250"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-07.png",
+          "sha256": "3a0f108927413f0e5ea670c1a3d1e35c28ff0aa56a2689792a27d3a680f41115"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-08.png",
+          "sha256": "08fb6c235b369773da6b90395a785d28db40a0ea233d516a4c2a3f9863517e46"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-09.png",
+          "sha256": "4e68bbecf2a2b0ddcae8ff6d2b79fa0e65c14c0383eb1fd91b677d29fab9302c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/211/card-10.png",
+          "sha256": "e49068697c174808a0e521fed9b261a519e60a32d8181f9ad4e7b95b9bf95f7e"
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "postId": "1wtlhp5",
+      "contentSha256": "ff73e468560a6645cf129f501cea2b7960b863019bacb3d2266aab5ce0fa16d4",
+      "question": "大脑停不下来、根本睡不着时，究竟什么办法真能管用？",
+      "title": "脑子停不下来时真管用的入睡法",
+      "summary": "用随机联想、心算或身体扫描打断胡思乱想，再拿走手机并避开长期吃苯海拉明，比硬躺更管用。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "生活妙招",
+        "健康常识",
+        "避坑指南"
+      ],
+      "answerCount": 24,
+      "cards": [
+        {
+          "index": 1,
+          "body": "退伍老兵传授的随时随地入睡法：做引导式身体放松。从脚趾开始，沿着脚掌、小腿、臀部、胃部及常被忽略的面部和牙关逐个肌群感受并放松，同时配合缓慢笃定的鼻吸嘴呼，往往很快就能入睡。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "认知重组：先想一个单词并按顺序为每个字母联想新词，再在脑海里拼出荒诞画面，如由“HORSE”联想到房子、食人魔、机器人、沙拉和老鹰；思绪跑偏就拉回词语，通常拼不到第二个字母就能睡着。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "模仿快速眼动期的眼球转动：闭上眼睛让眼球自然内陷放松，然后像做梦时那样缓慢地来回转动眼球，同时固定构思一个相同的虚构故事，几乎每晚都能在 5 分钟内入睡。",
+          "sourceIndex": 18,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "承认母亲当年说得对：把该死的手机彻底拿开。只要手机在手边就忍不住在深夜报复性刷手机，最管用的办法就是把它扔到另一个房间，当自己困得懒得下床去拿时，自然就断了看屏幕的念头。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "依靠剧烈的肉体消耗。每隔一天去一次健身房，把自己练到筋疲力尽、彻底爬不起来为止；或者去上一堂巴西柔术课，保证沾床就倒，只要别在对练被锁时中途睡着就行。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "假装自己正睡在一艘以近光速冲向未知星系的星际飞船上。这种心理暗示能让人产生一种奇妙的隔绝感，仿佛现实生活中的所有压力、烦恼与世俗责任都被瞬间屏蔽在遥远的光年之外。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "找“勉强吸引注意力但不会引起强烈好奇心”的催眠视听，比如割草坪、翻新地毯的解压视频，《造物小百科》，或语调平缓的播客。既能盖过脑海里的杂音，又不会因想知道后续而舍不得睡。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "脑内高难度数学题：在脑子里强行做复杂的口算或心算难题，强大的计算负荷会把所有导致失眠的琐事杂念强行挤出脑海。",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "助眠补充剂方案：有人依靠褪黑素搭配白噪音或雨声；也有人推崇甘氨酸镁搭配 L-茶氨酸，认为它温和有效且第二天醒来大脑毫无宿醉昏沉感；还有人用柠檬酸镁配合粉红噪音。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "健康警示：切勿长期每日服用苯海拉明助眠。这类老一代抗组胺药具有抗胆碱能效应，长期滥用可能增加罹患痴呆等认知障碍的风险；而现代抗组胺药难以穿透血脑屏障，往往没有镇静效果。",
+          "sourceIndex": 15,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-00.png",
+          "sha256": "afdb53971fed43dc067f1417b24575d00df923b176b607679ab8066d48fee6ea"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-01.png",
+          "sha256": "eba81788887356e61b5f5a1836d78108f90b3ef653234dfd9cd1b5e78953e50b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-02.png",
+          "sha256": "0253ed74acb265197acd5549d11608cacaea475e5a9da2718af175b211ace1db"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-03.png",
+          "sha256": "7393055803b3d6de0192883625d3fc8d605f1898410fba4e91ceaf2d3ff11284"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-04.png",
+          "sha256": "3a5117c3a0c0975aa71cf7c9d7561680ff37f3b5ec88dac490223d50d453e050"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-05.png",
+          "sha256": "1a0528fe6d766b7ea0ebb2766df8b92efd34001260b72c39c21c44f9c1c64c2f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-06.png",
+          "sha256": "6fcf50eda353a65300850ec65272dfff3c49b53c4afe936c962b270def67d3d9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-07.png",
+          "sha256": "8a162e6771600dba7f5d37f1c2746acaa409410896557f8d708af0e262a15c72"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-08.png",
+          "sha256": "f46c280a6e82ff8b7353cfa48d6e8a838f34c5f1d007a2b061ed18c4d697183b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-09.png",
+          "sha256": "92df0d9b2393da9b876d61aded57c34c7da0872a9b253a807a58923d28e20b18"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/166/card-10.png",
+          "sha256": "9956215a349cdeedf2a45d4d06222bba69586c3fe4241a01056bfac5f90a045a"
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "postId": "1wtzhy0",
+      "contentSha256": "fe9152ccd056d29733418f1e967fef824057abb3fb0ad4d1b2e976e46b02c9f7",
+      "question": "早上到底怎么才能爬出被窝？网友分享各自的离谱绝招与现实动力",
+      "title": "早起有多难？有人靠猫咬，有人靠夜班",
+      "summary": "真正能把人拽出被窝的，往往不是自律鸡汤，而是憋尿、账单、猫咬和戒掉贪睡键。",
+      "tags": [
+        "身心健康",
+        "职场生存",
+        "人性观察",
+        "生活妙招",
+        "离谱见闻"
+      ],
+      "answerCount": 27,
+      "cards": [
+        {
+          "index": 1,
+          "body": "最直接的生理驱力就是憋尿，膀胱快炸了自然不得不起来；不过现实点说，主要还是孩子要上学、大人要上班。也有人是两岁大的孩子一脚结结实实踹在脸上，瞬间就彻底清醒了。",
+          "sourceIndex": 3,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "支撑我起来的纯粹是在这种糟糕经济环境里活下去的意志力，只要想到不工作就会没饭吃、交不起账单甚至流落街头，不得不立刻下床。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "每天固定提前一小时设闹钟，把闹钟和治疗药物 Elvanse 放在一起，醒来先把药吞下去，等一个小时后再起时药效刚好发挥作用。",
+          "sourceIndex": 18,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "家里的猫会为了早饭发起连环攻击，开饭稍晚一点就会一直狂叫，或者轻声喵叫着用爪子拍人，再不奏效就直接上嘴咬胳肢窝。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "永远不要按贪睡键，强迫自己听到第一声闹钟就立刻起；贪睡是恶性循环的开端，不仅破坏整段深睡眠让人更累，还会打乱身体对闹钟的神经反射。",
+          "sourceIndex": 23,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "醒来的瞬间立刻把双腿甩下床并在床沿坐直，身体一旦产生大幅位移，大脑就会收到开启一天的信号；或者让伴侣在被窝里放个臭屁，为了活命必须立刻冲出房间呼吸新鲜空气。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "当了20年海军陆战队队员，以前要是不准时出勤，面临的就是降职甚至法律追责，多年形成肌肉记忆后，如今不需要任何闹钟也能在清晨5点准时爬起来，虽然家里人对此苦不堪言。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "在手机上设置社交媒体应用拦截器禁止晨间刷屏，并在冰箱上放一个倒计时一小时的实体计时器；看着时间一分一秒减少，计时器一响就必须换鞋出门，这是唯一能让自己不拖延的办法。",
+          "sourceIndex": 22,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "长年患有慢性背痛，平躺时间越长腰背就越疼，早点爬起来反而没那么难受，短睡眠成了被迫起床的唯一办法。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "作为上夜班的护士，早晨正好是工作结束扑向大床准备睡觉的美妙时刻，根本不用考虑起床的问题。",
+          "sourceIndex": 26,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-00.png",
+          "sha256": "14bcb5e6604252c46df700517a7d4f3cafa03d7cadd1609131e02cc627a731e5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-01.png",
+          "sha256": "4c557214a3afa7a8ab8bb7bc05d7030667ca90286dfe5c45ebba40dadcc1ae5e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-02.png",
+          "sha256": "94d22500a4b99c7c957f29cfcf19c89177424191fcc700d0100c7ad35b76c6e3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-03.png",
+          "sha256": "bb87a7c635c4ad133399d5a5c117f82f09395020afb93c3c7f244b94099bd6cb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-04.png",
+          "sha256": "6b0fa0de8c0faf0ff3204ea136001358412c994e07f3cc7428132b74790a781c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-05.png",
+          "sha256": "8a4dcc7360fce5e942a0aba5551e890b1c7d6875639f696815586d7de95a1feb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-06.png",
+          "sha256": "40aab7adcc8a50d0fcf8a3a5a7fbbbc65370b8cf70f0a62d42b8faa46a9fc4ea"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-07.png",
+          "sha256": "e3838e54c5567d8f6330bdaa427eb99eef519ea12a23d7ec1c559f031b364bd6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-08.png",
+          "sha256": "9bad0584dc42134f92f3b082e48223ff2be066c0ef3ff7edd739815b1fa7c577"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-09.png",
+          "sha256": "45dc2a3e18b88c20ddb58308c1e13aa0ae223c322109e3a676170768c9bc2d7f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-05/170/card-10.png",
+          "sha256": "3cfa070a6b5dd709dbfa0ce9bf843a1cd75883ba75f8504569e2772ea54de073"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-05",
+    "assets": [
+      {
+        "asset": "281-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-00.png",
+        "sha256": "a2d21ab81c91a69d9cc783aac37796aea21603ec09ee7c694d84f17aef7fd7e4"
+      },
+      {
+        "asset": "281-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-01.png",
+        "sha256": "0f682e9e0b1590b0553cbd4da237e26934c47bc39a728a340fa4fa0028958510"
+      },
+      {
+        "asset": "281-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-02.png",
+        "sha256": "d8bbb5924e153f9e86a434e8b775f2b2e9bc1e3d93956c3ef29bc176c6176ce5"
+      },
+      {
+        "asset": "281-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-03.png",
+        "sha256": "cbc61415805bd6c5a57d7b5f45d3998bc76139fbf53d90f076c5927da6174aa4"
+      },
+      {
+        "asset": "281-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-04.png",
+        "sha256": "3efee77c96430c231d83da7456994ebc960ff054922ca0e916b033ea875b72e3"
+      },
+      {
+        "asset": "281-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-05.png",
+        "sha256": "60440a5e013aee9cab6f124151f1dda39a320851f9b715252c85c915990d9015"
+      },
+      {
+        "asset": "281-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-06.png",
+        "sha256": "27b7224c5dd5a7fd988df36f140357234f10c7a20a8a529b3412cd30dbab00e1"
+      },
+      {
+        "asset": "281-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-07.png",
+        "sha256": "4c754748cec0f9307728f371419d885824035649f34a67ccdf194c4ca9c87d75"
+      },
+      {
+        "asset": "281-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-08.png",
+        "sha256": "fffd15a642b5e8ae94fd33e1e6cac04b2f6dbaa17de13b296ee5f0e349b02d81"
+      },
+      {
+        "asset": "281-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-09.png",
+        "sha256": "a93e13c2abc2f03db1588431262f6ba805b7bd5a33299f0d02f452a491068240"
+      },
+      {
+        "asset": "281-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-05/281/card-10.png",
+        "sha256": "3640c45a599be242edc9b4200e8acf6479ce95451ef44a098cee1286d72de994"
+      },
+      {
+        "asset": "266-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-00.png",
+        "sha256": "55f58d0107e3a7efa692d1cb582a0f38a095a2846a49b6b0b8b4d8465d109ea3"
+      },
+      {
+        "asset": "266-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-01.png",
+        "sha256": "958886f878d7aade8cb2159dc4843d7ca64c715e82faccaf9c0d90cc347888a7"
+      },
+      {
+        "asset": "266-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-02.png",
+        "sha256": "60ca614687bbd616ab986a5efac1a0d27775b9ef899d5a63d7fef6aac5e5deb5"
+      },
+      {
+        "asset": "266-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-03.png",
+        "sha256": "071943cc2799f14b2150e2f68ad089bff1295ef1da962dd4d5115c45ebbdef8f"
+      },
+      {
+        "asset": "266-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-04.png",
+        "sha256": "e26e30b05811bd892900a925ee615984e892746f5e7dc65d514b38253a33d0d0"
+      },
+      {
+        "asset": "266-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-05.png",
+        "sha256": "f1a6c21a62050fb10ff2d9dc8e1e24d2b7b5bf849a9cc8ae5dd1228b0dc51f30"
+      },
+      {
+        "asset": "266-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-06.png",
+        "sha256": "4330afb17d88179806beeecb340a3de780be9047eda73d1b69537e004efa9cf6"
+      },
+      {
+        "asset": "266-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-07.png",
+        "sha256": "670ff37d6491e00870e511e591b9506b5a60184068ebae9ea58e0edaa5715932"
+      },
+      {
+        "asset": "266-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-08.png",
+        "sha256": "6041940c52a6adc9f23319c55f5b4aba728302e837e557961f8c0bf106341ca5"
+      },
+      {
+        "asset": "266-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-09.png",
+        "sha256": "4997dd73dfb0fb371a37a9acf566cb3484692d2f8e7127a1246df6819dcff349"
+      },
+      {
+        "asset": "266-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-05/266/card-10.png",
+        "sha256": "cff903ba33b60034bbf7354959eab4c5b2307a6b6661718c97c200654ceff48e"
+      },
+      {
+        "asset": "211-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-00.png",
+        "sha256": "85babfd02d3034c9137371bd6582a9a1578046b640c32ba9e4586cf94d302918"
+      },
+      {
+        "asset": "211-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-01.png",
+        "sha256": "296c4abb166471c2ee25b8b90c1485fa88dd93e04dccbfecb392f7ca538f0a37"
+      },
+      {
+        "asset": "211-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-02.png",
+        "sha256": "2243358c880e2fb730b2bbcbcdafda7ce59b4f7df5985922384317c81b957f0c"
+      },
+      {
+        "asset": "211-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-03.png",
+        "sha256": "4aa8912feeee628d8807d431e7c84f490eb96aae54543903ebaded4f3cf48acc"
+      },
+      {
+        "asset": "211-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-04.png",
+        "sha256": "1f3e93eb1703e168f53617baf46daebaa16b27f06490376e454331511ff5bddc"
+      },
+      {
+        "asset": "211-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-05.png",
+        "sha256": "66d26c3e6775c7354ad521d18ad4f34ca8c052b00dac8b70064707c064f96fa7"
+      },
+      {
+        "asset": "211-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-06.png",
+        "sha256": "55b445434f96d22d8136776209d27c23e3bc208b535d5ef2b983067b5c837250"
+      },
+      {
+        "asset": "211-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-07.png",
+        "sha256": "3a0f108927413f0e5ea670c1a3d1e35c28ff0aa56a2689792a27d3a680f41115"
+      },
+      {
+        "asset": "211-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-08.png",
+        "sha256": "08fb6c235b369773da6b90395a785d28db40a0ea233d516a4c2a3f9863517e46"
+      },
+      {
+        "asset": "211-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-09.png",
+        "sha256": "4e68bbecf2a2b0ddcae8ff6d2b79fa0e65c14c0383eb1fd91b677d29fab9302c"
+      },
+      {
+        "asset": "211-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-05/211/card-10.png",
+        "sha256": "e49068697c174808a0e521fed9b261a519e60a32d8181f9ad4e7b95b9bf95f7e"
+      },
+      {
+        "asset": "166-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-00.png",
+        "sha256": "afdb53971fed43dc067f1417b24575d00df923b176b607679ab8066d48fee6ea"
+      },
+      {
+        "asset": "166-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-01.png",
+        "sha256": "eba81788887356e61b5f5a1836d78108f90b3ef653234dfd9cd1b5e78953e50b"
+      },
+      {
+        "asset": "166-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-02.png",
+        "sha256": "0253ed74acb265197acd5549d11608cacaea475e5a9da2718af175b211ace1db"
+      },
+      {
+        "asset": "166-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-03.png",
+        "sha256": "7393055803b3d6de0192883625d3fc8d605f1898410fba4e91ceaf2d3ff11284"
+      },
+      {
+        "asset": "166-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-04.png",
+        "sha256": "3a5117c3a0c0975aa71cf7c9d7561680ff37f3b5ec88dac490223d50d453e050"
+      },
+      {
+        "asset": "166-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-05.png",
+        "sha256": "1a0528fe6d766b7ea0ebb2766df8b92efd34001260b72c39c21c44f9c1c64c2f"
+      },
+      {
+        "asset": "166-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-06.png",
+        "sha256": "6fcf50eda353a65300850ec65272dfff3c49b53c4afe936c962b270def67d3d9"
+      },
+      {
+        "asset": "166-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-07.png",
+        "sha256": "8a162e6771600dba7f5d37f1c2746acaa409410896557f8d708af0e262a15c72"
+      },
+      {
+        "asset": "166-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-08.png",
+        "sha256": "f46c280a6e82ff8b7353cfa48d6e8a838f34c5f1d007a2b061ed18c4d697183b"
+      },
+      {
+        "asset": "166-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-09.png",
+        "sha256": "92df0d9b2393da9b876d61aded57c34c7da0872a9b253a807a58923d28e20b18"
+      },
+      {
+        "asset": "166-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-05/166/card-10.png",
+        "sha256": "9956215a349cdeedf2a45d4d06222bba69586c3fe4241a01056bfac5f90a045a"
+      },
+      {
+        "asset": "170-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-00.png",
+        "sha256": "14bcb5e6604252c46df700517a7d4f3cafa03d7cadd1609131e02cc627a731e5"
+      },
+      {
+        "asset": "170-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-01.png",
+        "sha256": "4c557214a3afa7a8ab8bb7bc05d7030667ca90286dfe5c45ebba40dadcc1ae5e"
+      },
+      {
+        "asset": "170-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-02.png",
+        "sha256": "94d22500a4b99c7c957f29cfcf19c89177424191fcc700d0100c7ad35b76c6e3"
+      },
+      {
+        "asset": "170-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-03.png",
+        "sha256": "bb87a7c635c4ad133399d5a5c117f82f09395020afb93c3c7f244b94099bd6cb"
+      },
+      {
+        "asset": "170-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-04.png",
+        "sha256": "6b0fa0de8c0faf0ff3204ea136001358412c994e07f3cc7428132b74790a781c"
+      },
+      {
+        "asset": "170-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-05.png",
+        "sha256": "8a4dcc7360fce5e942a0aba5551e890b1c7d6875639f696815586d7de95a1feb"
+      },
+      {
+        "asset": "170-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-06.png",
+        "sha256": "40aab7adcc8a50d0fcf8a3a5a7fbbbc65370b8cf70f0a62d42b8faa46a9fc4ea"
+      },
+      {
+        "asset": "170-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-07.png",
+        "sha256": "e3838e54c5567d8f6330bdaa427eb99eef519ea12a23d7ec1c559f031b364bd6"
+      },
+      {
+        "asset": "170-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-08.png",
+        "sha256": "9bad0584dc42134f92f3b082e48223ff2be066c0ef3ff7edd739815b1fa7c577"
+      },
+      {
+        "asset": "170-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-09.png",
+        "sha256": "45dc2a3e18b88c20ddb58308c1e13aa0ae223c322109e3a676170768c9bc2d7f"
+      },
+      {
+        "asset": "170-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-05/170/card-10.png",
+        "sha256": "3cfa070a6b5dd709dbfa0ce9bf843a1cd75883ba75f8504569e2772ea54de073"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-05",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "d61684d8fd79407b2db0a1ce942d695a5dd7398618df20b3a425316fe13f7109",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "冷知识",
+        "反常识",
+        "从业者爆料"
+      ],
+      "summary": "动物能精准识别人类善意与挑衅，露齿笑和捶胸会被当成攻击，慢眨眼和母爱却能跨越物种。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "职场生存",
+        "身心健康",
+        "年轻人困境",
+        "灵魂拷问"
+      ],
+      "summary": "潜力不再值钱、身体修复力骤降、友谊需提前预约，奔三意味着彻底独自掌舵人生并兑现成果。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

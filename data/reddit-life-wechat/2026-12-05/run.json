@@ -1,0 +1,37 @@
+{
+  "version": 6,
+  "archiveDate": "2026-12-05",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "ee9c99c21005c777dc124917c3d36ad3fe9b8fd9",
+    "workflowRun": "47555916383",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-12-05-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-12-05/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 3,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 2,
+        "score": 88,
+        "reason": "话题直击大众日常解压痛点且无地区与专业门槛，回答兼具黑色幽默与“烟酒只是暂时喂养瘾头或推迟压力”的深刻洞察，极易引发中国读者共鸣与转发。"
+      },
+      {
+        "rank": 3,
+        "score": 35,
+        "reason": "触及地区依赖扣分项：帖子与回答高度围绕加拿大本土食品、超市及地方品牌展开，虽有个别善待员工的趣闻，但核心内容离开加拿大本地消费语境后对普通中国读者缺乏关联与共鸣。"
+      },
+      {
+        "rank": 1,
+        "score": 28,
+        "reason": "触及地区依赖、短期失效与对立争议扣分项，围绕英国新法热点展开且依赖英美澳新当地法律与医疗制度，同时涉及禁令与个人自由的立场争论。"
+      }
+    ]
+  },
+  "posts": []
+}

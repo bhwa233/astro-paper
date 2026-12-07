@@ -31,7 +31,7 @@ const Cover: React.FC<{ question: string; total: number }> = ({ question, total 
         <div style={{ marginTop: 18, width: 64, height: 6, background: THEME.accent }} />
       </div>
 
-      <div style={{ flexGrow: 1, display: "flex", alignItems: "center", padding: "36px 0" }}>
+      <div style={{ flexGrow: 1, display: "flex", alignItems: "flex-start", padding: "72px 0 36px" }}>
         <div
           style={{
             width: INNER_WIDTH,
@@ -80,9 +80,9 @@ const Answer: React.FC<{ question: string; body: string; index: number; total: n
         <div style={{ marginTop: 22, width: "100%", height: 2, background: DIVIDER_COLOR }} />
       </div>
 
-      {/* 横向 flex 居中时正文盒必须带 `minWidth: 0`，避免不可断长英文串把盒子撑出卡片；
+      {/* 横向 flex 容器下正文盒必须带 `minWidth: 0`，避免不可断长英文串把盒子撑出卡片；
           `fitFontSize` 已为这种串压字号，`overflowWrap` 兜住连最小字号都塞不下的情况。 */}
-      <div style={{ flexGrow: 1, display: "flex", alignItems: "center", padding: "32px 0" }}>
+      <div style={{ flexGrow: 1, display: "flex", alignItems: "flex-start", padding: "48px 0 32px" }}>
         <div style={{ width: "100%", minWidth: 0, fontSize, lineHeight: 1.52, color: BODY_COLOR, overflowWrap: "anywhere" }}>{body}</div>
       </div>
 

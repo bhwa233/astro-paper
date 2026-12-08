@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-07",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 0,
+    "wechat_channels": 0,
+    "wechat_mp": 0
+  },
+  "gap": 20,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [],
+  "failures": [
+    {
+      "id": 119,
+      "postId": "1wsipd8",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 1980,
+      "postId": "1y8u2ex",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 1701,
+      "postId": "1y0wua3",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 1656,
+      "postId": "1y09f7r",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    },
+    {
+      "id": 1075,
+      "postId": "1xj33ff",
+      "error": "AI request failed: The operation was aborted due to timeout"
+    }
+  ]
+}

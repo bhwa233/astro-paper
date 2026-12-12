@@ -128,6 +128,14 @@
       "epubSha256": "c91eaf66ae9ea7adedce6d6271fd2fcc08c6146459d98b92e28d5124298ed753",
       "archivedAt": "2026-12-05",
       "postPath": "src/content/posts/zh-cn/经济学人-2026-12-05.md"
+    },
+    {
+      "key": "economist:2026-12-12:8f04bbad1fb1c9627c2f74a23e4f4c75381fb77c95a5fed6cb1b0c33beec92a3",
+      "issueDate": "2026-12-12",
+      "sourceCommit": "28b69610e0b317ccbea534a576c3fd3b6f06278a",
+      "epubSha256": "8f04bbad1fb1c9627c2f74a23e4f4c75381fb77c95a5fed6cb1b0c33beec92a3",
+      "archivedAt": "2026-12-13",
+      "postPath": "src/content/posts/zh-cn/经济学人-2026-12-12.md"
     }
   ]
 }

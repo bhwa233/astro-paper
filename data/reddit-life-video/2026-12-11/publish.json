@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-11",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "eb762ee941f392f4faf8bfe7e2765fea3980b70e0efefbb5eeb239d7e2a6b8bf",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "身心健康",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "有人想靠每小时4%的复利让全球经济崩盘，更多人却只想用来换健康、快乐与真爱",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "人性观察",
+        "避坑指南",
+        "破防瞬间"
+      ],
+      "summary": "从汽车触控屏到家电强行联网，所谓升级往往是以便利之名增加故障点与付费门槛",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

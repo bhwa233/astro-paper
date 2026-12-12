@@ -136,6 +136,14 @@
       "epubSha256": "b751d4ce9f943cccf815132a2f34e37b5068f357a6208a7af66b9704c916b77f",
       "archivedAt": "2026-12-05",
       "postPath": "src/content/posts/zh-cn/纽约客-2026-11-30.md"
+    },
+    {
+      "key": "new-yorker:2026-12-07:847225ac9fb8996f729cb76ec5a89b3b1672fd56fb9aec9549cc69e904d9e32a",
+      "issueDate": "2026-12-07",
+      "sourceCommit": "9235276119347367fd42beba54a82cd16d0cd0a1",
+      "epubSha256": "847225ac9fb8996f729cb76ec5a89b3b1672fd56fb9aec9549cc69e904d9e32a",
+      "archivedAt": "2026-12-13",
+      "postPath": "src/content/posts/zh-cn/纽约客-2026-12-07.md"
     }
   ]
 }

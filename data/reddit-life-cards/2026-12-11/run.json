@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-11",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 0,
+    "wechat_channels": 0,
+    "wechat_mp": 0
+  },
+  "gap": 20,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 119,
+      "postId": "1wsipd8",
+      "contentSha256": "e48f5e00bc1dac53ef9fcf358787d411a55c4ce95313996f9f4a4c8db1f5a178",
+      "question": "如果任何现实工作都能月入一万美元，你会选什么？",
+      "title": "月入一万美元不限职业，有人却只想开叉车",
+      "summary": "去掉薪资焦虑后，多数人放弃光鲜头衔，转而选择低内耗、治愈感强或离家最近的工作。",
+      "tags": [
+        "职场生存",
+        "人性观察",
+        "灵魂拷问",
+        "反常识",
+        "普通人故事"
+      ],
+      "answerCount": 35,
+      "cards": [
+        {
+          "index": 1,
+          "body": "叉车司机。我现在在大公司做高薪市场营销，资历深、上手快，但心里总想去开叉车，把托盘货物从A点规整地运到B点卸下。唯一的要求是纯开叉车，不承担任何九成靠手搬、一成靠叉车的仓库体力杂活。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "白天时段的酒店调酒师。白天客人很少，节奏舒缓，可以坐下来轻松陪几位客人聊天；在常规模式下因为小费少这是个差班，但在有固定高薪的前提下这就是天堂。",
+          "sourceIndex": 27,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "高尔夫球场草坪管理员。大学做过兼职，每天听有声书修剪出笔直草坪，比看心理医生还治愈。有中彩票的朋友特意去干这份杂工，就图天天免费打球；唯一权衡是常年暴晒要小心皮肤癌，三四十岁后体力也吃不消。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "老虎驯养师。这是干过最棒的职业，但当年一年只有三万美元薪水，现实生活实在难以为继。",
+          "sourceIndex": 32,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "二手书店店员。最好是在那种有一只猫闲逛的安静旧书店里，整理书架、和读者聊聊天，按自己的节奏排班，反正一个月无论如何也买不完一万美元的书。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "只要是税后收入，立刻毫不犹豫地回高中教物理。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "专为猫咪服务的兽医技术员。热爱宠物护理但实在不想再耗费力气去按压狂躁的大狗，就喜欢猫，哪怕遇上脾气暴躁的猫也愿意伺候，这份工作唯一的硬伤就是现实中的薪酬太低。",
+          "sourceIndex": 23,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "独立游戏开发者。全职做开发和设计耗尽了心力，下班回家根本不想再碰电脑；如果有一万美金托底，就能心无旁骛地做自己想做的银河恶魔城游戏、等距视角冒险游戏，或是类似《蔚蓝》那样的精准平台跳跃游戏。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "继续做现在的50岁信息技术项目经理。本来到手就差不多这个数，工作轻车熟路，也不投入个人情感。绝不会把热爱变成职业，因为一旦变成工作就得和人打交道，而人往往是最难应付的。",
+          "sourceIndex": 25,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "离家最近的任何一份工作。对任何类型的职业或所谓的梦想工作都没有执念，既然无论做什么都不可能真正享受上班，那就挑通勤最近、折腾最少的。",
+          "sourceIndex": 35,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-00.png",
+          "sha256": "d3e130d839e9db4f2840a7894b405ab9537e82790a0aa19be26e782a779c11f5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-01.png",
+          "sha256": "d15469bb2c264bbf19e90ff5a306197936e09fa4eb8f2a498d2c3d7b3a750526"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-02.png",
+          "sha256": "17c499cc07d1b57d91277f08e4e137fe8f634bf432058747e270323e99cae45a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-03.png",
+          "sha256": "eeeae9ea15d399cb74291577dc1e2913924786408553629f3a71d291e211f128"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-04.png",
+          "sha256": "37d8817e8a432b4c1b09f1de60f100e392dd2fb7e55e521c1befacd82173fc49"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-05.png",
+          "sha256": "440dc06f5a3ca4ea80333b2697c72302eb00bc62edd67b82885f80939af8cd76"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-06.png",
+          "sha256": "bebcb625e13979c9ccfa38af195ad800128983e1986f9a48a290a8e56f95008e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-07.png",
+          "sha256": "ad231861f4f48764091a21ef2f3f7f9159f34d2b6eb31cbc1d4217c77bd01da4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-08.png",
+          "sha256": "0c5c195689b345d23013c12dff4dcdb836a2cf2007031fb01a3178b2f16e2f3c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-09.png",
+          "sha256": "fe0da00410394de570496e600d9f03d19624750f3f8f5f8de0bb41caa74dd2c5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/119/card-10.png",
+          "sha256": "2f89df207c4228fc641eadafea49a10c7e5c987673d1f3ab0cd0298a30a0dd3d"
+        }
+      ]
+    },
+    {
+      "id": 2280,
+      "postId": "1yiamis",
+      "contentSha256": "cbf9b254765a016fff997d9e5be1673dee85f134ad25fbaacb453519494c051c",
+      "question": "小时候被逼着吃、长大后发誓再也不碰的食物有哪些？",
+      "title": "童年被硬塞的食物，长大后彻底拉黑",
+      "summary": "牛奶、动物肝脏和干柴猪排最常被拉黑，背后多是长辈硬塞、黑暗厨艺或未确诊过敏",
+      "tags": [
+        "家庭关系",
+        "身心健康",
+        "亲身经历",
+        "离谱见闻"
+      ],
+      "answerCount": 75,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我十几岁在 KFC 打工时，店里每次都要拌一大桶凉拌卷心菜。自从我整条胳膊齐肘伸进桶里搅过那玩意儿之后，我再也没吃过一口。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "小时候每顿饭都必须喝完一大杯牛奶，不喝完不许下桌。我其实一直乳糖不耐受，喝完经常疼得在地上打滚哭，却被骂“矫情装肚子痛”。直到三十多岁才正式确诊，那段经历让我这辈子都对牛奶彻底倒了胃口。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "我继母知道我爱吃意面罐头和汉堡，于是把意面罐头直接拌进了汉堡肉饼里，吃起来简直像在嚼长满蛆的汉堡。其实把肉饼掰成小肉丸拌进意面里明明会很好吃，真不知道她为什么要舍近求远。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "杏仁和其他树坚果。小时候大人总把它们当“健康零食”逼我吃，长大后我才明白自己其实一直对坚果过敏——难怪我从小体弱多病，还查不出是什么怪病。",
+          "sourceIndex": 53,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "任何樱桃味的食物。人工樱桃香精永远让我想起止咳糖浆。八十年代青春期时我和朋友偷喝了一整瓶止咳药水，没致幻反而在街上吐了四个街区的粉红色呕吐物，从此对樱桃味彻底绝望。",
+          "sourceIndex": 40,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "动物肝脏。我外婆发誓说吃了能让我变强壮，结果只把我逼成了一个趁人不注意把肝块藏进餐巾纸里的“小小魔术师”。我已经有三十年没碰过它了。",
+          "sourceIndex": 66,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "我爸经常喝得醉醺醺站不稳时去烤肉，导致我们老吃到外焦里生的肉，甚至鸡肉也是生的！偏偏家里还不准浪费粮食，必须全吃掉。直到今天，我对哪怕火候刚好的五分熟肉类都有心理阴影。",
+          "sourceIndex": 32,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "家里条件不错，但每次祖父母生日或农历新年，长辈都会点一大碗鱼翅汤。就算明确说不想喝也必须喝完，否则就会被数落不识货。鱼翅汤稳居我“绝对不吃清单”第一名，第二名是燕窝汤。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "小扁豆。学前班有位代课老师逼着我吃，还让我喝牛奶冲下去，味道恶心透顶，我直接吐进了垃圾桶。好在助教老师站在我这边才让她停手。从那以后我再也没吃过小扁豆。",
+          "sourceIndex": 70,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "我成年后自己从没买过一块猪排，以后也不打算买。以前我妈烤去骨猪排，烤得太久太干，刀切下去甚至能掉出肉末粉。",
+          "sourceIndex": 41,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-00.png",
+          "sha256": "032e539624b0fc7d6e65b57c44f62c94bd1bb2079ae057b31294ac935988a165"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-01.png",
+          "sha256": "20e592846a8fce5c4e2c1877aa9381945130a573e4fa5accdb7bbb919d3daf03"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-02.png",
+          "sha256": "0e5b635fcb61a6a765d402d1d56bcc4d16fae92a9834510c67c7bb010552fb6a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-03.png",
+          "sha256": "1eb1536bb3e549795fcd91027997148ba67ed20a6b6ad6c8f9970acd74990483"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-04.png",
+          "sha256": "28252a76e768417e86dc0ab11938ec03812a07ac1778537c34885006418bb452"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-05.png",
+          "sha256": "b36daaf5605a72accd5bdb9d38a7503e735af7c0b764bd530a36fbeb59437d04"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-06.png",
+          "sha256": "953aac311573ee3eb36bf5d2aaef4877d83294eb80ab8be08194fe41d3841131"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-07.png",
+          "sha256": "e78deabc61c1313c95f43685097dd8cf2c8ec6658e1a0056b457674bf8e09bb8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-08.png",
+          "sha256": "1bc0c309a43769e88f4ab44bd435ff3f964c61c2f8e1dcc2ed2c3af0a74887d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-09.png",
+          "sha256": "bde2a5c5d5900585009a0517c8a39af41b6e2fce4f0668f48869c34c64cb2b45"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/2280/card-10.png",
+          "sha256": "c53b7f1eedf8c84b14f0e9486e1a51f28693c467f8ad48878b0afae84dbfbcf7"
+        }
+      ]
+    },
+    {
+      "id": 1980,
+      "postId": "1y8u2ex",
+      "contentSha256": "a12f38fac8761f580849e497f4c37aebf13ce97b03593f0f26e720f6fa0e0e65",
+      "question": "千禧一代正悄悄在哪些技术上掉队？",
+      "title": "千禧一代正主动掉队的技术",
+      "summary": "与其说是学不会，他们更像是主动拒绝车载大屏、强制应用、电视广告和空洞的 AI 工具。",
+      "tags": [
+        "社会变迁",
+        "认知思维",
+        "反常识",
+        "中年人生"
+      ],
+      "answerCount": 11,
+      "cards": [
+        {
+          "index": 1,
+          "body": "汽车内饰全面换装触控屏极其反人类。颠簸路上盲操平板极具安全隐患，把音量、空调、双闪等物理按键藏进二级菜单，完全背离驾驶安全。如今甚至出现开车看手机违法、盯着中控大屏找空调却合法的荒谬对比。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "越来越多人对人工智能产生抵触。用 AI 写邮件、做演示文稿，常把两句话扩成一整页空洞废话，还得别人返工。有客服一线人员拒绝使用，因为客户需要真人沟通，直接照搬大模型回复还可能泄露敏感数据。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "现代生活的应用泛滥令人抓狂。停车、坐公交甚至买份快餐，都要先下载专属 App、注册账号并设置双重验证。商家砍掉网页版、用二维码强推客户端，只为绕过浏览器限制收集数据并推送弹窗。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "智能电视系统的臃肿与监控倾向让人难以忍受。新买的屏幕不仅自带漫长开机延迟和卡顿，还充斥着无法关闭的系统广告和推广。很多人的解决办法是彻底拔掉网线，只把它当纯显示器，外接小型电脑或无广告电视盒子。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "坚决不下载 TikTok，连别人发来的链接也懒得点开。和 Z 世代共事时，明确表示内容不转到 Instagram 就看不懂梗，年轻同事甚至会录屏发过来。与其说学不会，不如说是主动远离有毒的算法设计。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "本地存储的踏实感正在被强制推广的「云端」侵蚀。越来越多人厌烦网页版办公软件的自动同步，也不愿每月为巨头云盘付费。与其把数据放在随时可能被锁的远程服务器上，自己在家组装网络附属存储反而更有掌控感。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "手机打字体验正在肉眼可见地变差，很多人发现手指越来越容易按错。其实不少智能手机为了预测输入，会在后台根据算法动态微调按键判定区域，加上过于自作聪明的自动更正，让原本简单的键入变得极易失误。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "寻找新音乐的方式已被算法推荐定型。过去习惯去小型垂直音乐站看深度乐评、翻论坛找乐队，如今主流平台全被同质化算法锁死，短视频平台也演变成十几秒专辑封面配五秒高潮副歌的快餐模板，很难再产生情感联结。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "对两年一换的旗舰手机彻底脱敏。如今硬件更新往往只是镜头多进一点光，系统却硬塞进用不上的 AI 助理。与其为无关痛痒的微调买单，更多人选择把老手机用上四五年，只要小巧、能单手操作、电池撑得住就行。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "千禧一代处于奇特的「逆向甜甜圈」处境。他们完整经历过互联网与硬件从毛坯到成熟的过渡，既懂命令行、文件目录和驱动排错，也懂图形界面；反倒是只在封闭移动生态里长大的年轻一代和长辈，更容易陷入技术脱节。",
+          "sourceIndex": 11,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-00.png",
+          "sha256": "8f09de05dabc945d3cd809bea1a4f17c507d5e297dbad9b62c39a968c63f8254"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-01.png",
+          "sha256": "02ebabcc991dacd995bc853a6e5d33c04e6e35040e2df0f4775354d366ef694c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-02.png",
+          "sha256": "4e073710448f28157418c4c2ba4dcb726b759db8b76f2f4805cd19ec533bfa87"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-03.png",
+          "sha256": "6523d3b7c67c3592cb038fdaeebcffb20747b9e90e0f84037519052b96e2b4bb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-04.png",
+          "sha256": "73c62b27c1152f22f96b4991d9236a8705dd55410ae743a727b2d7802ff9cf6a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-05.png",
+          "sha256": "9ec3ea533ad9d52a813750b408c6f341f5d0f2d0fbf80e776cf34f62904adaf5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-06.png",
+          "sha256": "0d755415d655a4ce6fad35abc54319ffd549a618a45be60dd9010b9c2c0ac408"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-07.png",
+          "sha256": "bdebea8dcbdaf491d53b1ac2d0640d5dde68906657b86c47204b96d35066d556"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-08.png",
+          "sha256": "d2154bf4fbba706f9044bca9106d0e276b5e56ec0ff56037778ebc2352715201"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-09.png",
+          "sha256": "b1bfd1c90fd1ee96df1afd164cab079fa47f80f602fdb16a399f9cb5c34663de"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1980/card-10.png",
+          "sha256": "a5dc2907f57d6b32f45acdbb4eb54c109c9ee9a5515e80f935d0d4736cc8d953"
+        }
+      ]
+    },
+    {
+      "id": 1701,
+      "postId": "1y0wua3",
+      "contentSha256": "0f5282d470fb85a0d3ab387d97540fd0576f92c8476d0a6102c560f557fde44d",
+      "question": "如果按努力程度发工资，你们办公室谁会成为首富？",
+      "title": "要是按拼命程度发薪，这几类人早暴富了",
+      "summary": "真正撑起公司运转的往往是保洁、秘书和技术救火员，而薪资却常常和付出倒挂。",
+      "tags": [
+        "职场生存",
+        "人性观察",
+        "普通人故事",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "answerCount": 60,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我认识一位同级的项目经理，他特别擅长把自己的工作「演」得很辛苦。要是我们都按「看起来有多努力」来发工资，他早就是他妈的亿万富翁了。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "保洁员。她每天早上七点前干完的活，比我们到午饭前干的还要多，而且从来不装出一副很忙的样子。",
+          "sourceIndex": 1,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "在律师事务所里，真正撑起全局的永远是管理合伙人的秘书。我待过超过一千名员工的大律所，要是管理合伙人的秘书辞职，整家律所都能直接瘫痪。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "是我。我今天一个人搬了一万五千多磅的货物，平均每周搬六万磅，这实打实是一整辆半挂卡车的货量，根本没人单靠自己能接近这个数字。",
+          "sourceIndex": 26,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "戴维，我们信息技术平台的头号救火专家。没轮到值班出事也找他，他解决问题比我读完文档还快，还搭建了大量自动化流程，没有他团队早惨了，可他工资却比我还低。",
+          "sourceIndex": 19,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "教育项目助理。他们每天都在被一群难搞的小屁孩打、扇巴掌、大吼大叫、朝脸上打喷嚏，同时还得保持微笑、温和待人。有些时候，他们甚至可能是这些孩子生命里唯一一个持续释放善意的大人。",
+          "sourceIndex": 35,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "我的一位同事每天受经理和其他人使唤，别人总把额外破事塞给他，他却从未抱怨。他在公司干了超过十五年，可公司却通知他，下次裁员他可能在名单里。",
+          "sourceIndex": 32,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "暑期实习生。他们简直把这份工作当成了《饥饿游戏》来打。其实也没说错，因为我们公司的实习生名额一年比一年少，最后能转正的全职名额也越来越少。",
+          "sourceIndex": 42,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "那个在问题发生之前就提前堵住漏洞的人——他们最出色的工作成果，恰恰就是那场别人永远不用去面对的突发危机。",
+          "sourceIndex": 51,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "老实说，要么是老板，要么是我们的部分客户。我在一家运动与康复诊所工作，那里有很多创伤性脑损伤和类似伤情的患者，正在一点一点重新学习怎么走路。",
+          "sourceIndex": 47,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-00.png",
+          "sha256": "34831d42ce13ff893a541ab77da9978ae0a32cfdde8338834c6b296c4c246245"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-01.png",
+          "sha256": "15a6901a7b2ea3b29677fd286843e1ea51d7c7e6e2dcc9f2b343558153de1664"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-02.png",
+          "sha256": "de4a20cacfd2d9fa05545284d3e7afbb3c5ad9c197f61d3931edd75aaaa5d8e8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-03.png",
+          "sha256": "54c5ca5e6c5eb95853f442c155a338fe2bf2172c67bf15f6036fc13bcc24844f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-04.png",
+          "sha256": "4f38486738b66902c0e2326e108fad674aeae697c4e7b6f5075157d8e9f3da41"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-05.png",
+          "sha256": "7e8125a57aaddc6daabecb1419bd4da923fd9c08d5b6021ddd1c4a07efb0b2ac"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-06.png",
+          "sha256": "a5f40a928c89efde46967abd196b7475d5ab944ef58e4fd42366f71b6ff459ae"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-07.png",
+          "sha256": "dd06efca04cad96eee5b72fff8f94d56f930d69675d9612332dcd3aef2381e09"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-08.png",
+          "sha256": "2f2705c6eedf4182a83f517734e4e10ef4ead0864ea9d648178fa520a1af6560"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-09.png",
+          "sha256": "dc647e4735296be48e6191ee06599aea279c049914bc13f6920641030de7c85a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1701/card-10.png",
+          "sha256": "e88b58e8d2aa5b3d6227826f3dc1e99b8ba5244a2fecd492ec65b97962481bf1"
+        }
+      ]
+    },
+    {
+      "id": 1656,
+      "postId": "1y09f7r",
+      "contentSha256": "0d3128cb76f13c5405a60092669ffb63f744a0f9747e2da686a4cb02a8e3bed9",
+      "question": "娶了那个“文静内向的女孩”，婚后生活究竟是怎样的体验？",
+      "title": "娶了“文静内向”的姑娘，关上门后什么样",
+      "summary": "文静只是对外的面具，关起门来有人幽默多才、令人惊艳，也有人藏着怨恨、控制欲或重度疲惫。",
+      "tags": [
+        "婚姻情感",
+        "人性观察",
+        "亲身经历",
+        "相处之道",
+        "反常识"
+      ],
+      "answerCount": 20,
+      "cards": [
+        {
+          "index": 1,
+          "body": "高中时大家都叫她“图书管理员”，可恋爱后她加入我的乐队并全美巡演，后来还导演音乐剧、写戏，拿下音乐硕士并成为受爱戴的教师。结婚39年，她依然让我惊艳。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "别被外表骗了，大家眼里的好好邻居回到家后吐槽起别人来嘴下毫不留情，而且幽默感十足，只不过这些刻薄又好笑的话只有我一个人能听到。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "我们两个都是内向型人格，可以并排坐上几个小时一言不发却感到无比舒适。外人常常误以为她的沉默是不友好，甚至有朋友担心她讨厌自己，我只能向对方解释：只要她没有直接起身离开，就说明她完全不介意你。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "我反过来娶了一个安静的男人。在社交场合，即便有人对着他拥有博士学位的专业领域夸夸其谈且漏洞百出，他也从不当面打断或炫耀，因为他觉得在喝酒聚会的场合纠正对方毫无意义。这种分寸感和低调的修养极其迷人。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "也有让人痛苦的经历：结婚后才发现她实际上是个隐蔽型自恋者，外表看似柔弱无害，私底下却是控制狂和情绪虐待者，把人折磨成过去的影子，外人却还以为你娶了个温柔贤惠的妻子。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "我的妻子一直都很安静，结婚后几乎没有家庭狗血剧，生活极度平稳。唯一让人遗憾的是，她极少主动表达自己的情绪、偏好或内心所想。虽然少了一些深度共鸣，但相比上一段充满波折的婚姻，我更珍惜现在的稳定与宁静。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "我和我的文静女孩在一起十三年，一直以为她是灵魂伴侣，直到最后半年她突然疏离，才发现她心底积攒了极深怨恨。感情破裂后我与外向的人交往，才体会到沟通透明有多轻松。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "她完全吸收了我的幽默感，私底下能讲出一堆非常重口味的荤段子。",
+          "sourceIndex": 9,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "她是典型的文静姑娘，从不主动找话题，问她在想什么她真的回答“什么都没想”。加上她患有重度注意力缺陷多动障碍，我不得不包揽两个人甚至两个孩子的所有生活琐事。我在家办公几乎没有社交圈，日子过得身心俱疲。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "外人眼里她是平静港湾，但在我身边极具保护欲，谁敢威胁我和孩子她都会拼命反击。可惜她48岁查出巨大脑瘤，术后一周突发大面积中风未能康复，进手术室前她平静说自己准备好了，那一幕令我至今心碎。",
+          "sourceIndex": 3,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-00.png",
+          "sha256": "df606834d639818cf482eb83b899bfa5c5f15e760dcd1e98d78fd03b59d39630"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-01.png",
+          "sha256": "f9d9ee9c49194dce76b052a2c555024e89f9e41d6dcaba4f4130cc9cddc11659"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-02.png",
+          "sha256": "a846f44b5e375b17cd8330290ac8620451ee8d33b7dce08ce4e47cf49d54d31a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-03.png",
+          "sha256": "60a7d4fadf0c8070a17e82256b84320ff5d411369c7e28f623397f6f532ec193"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-04.png",
+          "sha256": "0333460887e4ecf6dbd0ab1d520c866c74198ef15dcba6e301a81d281589afa3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-05.png",
+          "sha256": "8430231a9f911618cde3902c5deb296c4c2cb17dd9a4bcf17d5fdbd6d815ba1a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-06.png",
+          "sha256": "3a59ec1e010e226a13ea7828ed8888513a8a69a25a451fb59db36d787efb2651"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-07.png",
+          "sha256": "ed31596b25f44fa04b75ad248dcac06e5e5deccca61e540bb976c0687a7d6f9f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-08.png",
+          "sha256": "32c6467307c876eab35a08038ed182606cfb5eb9b7a2abed9426775fcbc81945"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-09.png",
+          "sha256": "f3baae29976461ab5b51a9053f413f9bc2b6b1ad5503a34aa7fbe62141aef49b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-11/1656/card-10.png",
+          "sha256": "e74a64e542847399b5d34f517917de3656f05d17ba6616434a8150468a053f18"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-11",
+    "assets": [
+      {
+        "asset": "119-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-00.png",
+        "sha256": "d3e130d839e9db4f2840a7894b405ab9537e82790a0aa19be26e782a779c11f5"
+      },
+      {
+        "asset": "119-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-01.png",
+        "sha256": "d15469bb2c264bbf19e90ff5a306197936e09fa4eb8f2a498d2c3d7b3a750526"
+      },
+      {
+        "asset": "119-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-02.png",
+        "sha256": "17c499cc07d1b57d91277f08e4e137fe8f634bf432058747e270323e99cae45a"
+      },
+      {
+        "asset": "119-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-03.png",
+        "sha256": "eeeae9ea15d399cb74291577dc1e2913924786408553629f3a71d291e211f128"
+      },
+      {
+        "asset": "119-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-04.png",
+        "sha256": "37d8817e8a432b4c1b09f1de60f100e392dd2fb7e55e521c1befacd82173fc49"
+      },
+      {
+        "asset": "119-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-05.png",
+        "sha256": "440dc06f5a3ca4ea80333b2697c72302eb00bc62edd67b82885f80939af8cd76"
+      },
+      {
+        "asset": "119-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-06.png",
+        "sha256": "bebcb625e13979c9ccfa38af195ad800128983e1986f9a48a290a8e56f95008e"
+      },
+      {
+        "asset": "119-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-07.png",
+        "sha256": "ad231861f4f48764091a21ef2f3f7f9159f34d2b6eb31cbc1d4217c77bd01da4"
+      },
+      {
+        "asset": "119-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-08.png",
+        "sha256": "0c5c195689b345d23013c12dff4dcdb836a2cf2007031fb01a3178b2f16e2f3c"
+      },
+      {
+        "asset": "119-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-09.png",
+        "sha256": "fe0da00410394de570496e600d9f03d19624750f3f8f5f8de0bb41caa74dd2c5"
+      },
+      {
+        "asset": "119-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-11/119/card-10.png",
+        "sha256": "2f89df207c4228fc641eadafea49a10c7e5c987673d1f3ab0cd0298a30a0dd3d"
+      },
+      {
+        "asset": "2280-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-00.png",
+        "sha256": "032e539624b0fc7d6e65b57c44f62c94bd1bb2079ae057b31294ac935988a165"
+      },
+      {
+        "asset": "2280-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-01.png",
+        "sha256": "20e592846a8fce5c4e2c1877aa9381945130a573e4fa5accdb7bbb919d3daf03"
+      },
+      {
+        "asset": "2280-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-02.png",
+        "sha256": "0e5b635fcb61a6a765d402d1d56bcc4d16fae92a9834510c67c7bb010552fb6a"
+      },
+      {
+        "asset": "2280-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-03.png",
+        "sha256": "1eb1536bb3e549795fcd91027997148ba67ed20a6b6ad6c8f9970acd74990483"
+      },
+      {
+        "asset": "2280-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-04.png",
+        "sha256": "28252a76e768417e86dc0ab11938ec03812a07ac1778537c34885006418bb452"
+      },
+      {
+        "asset": "2280-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-05.png",
+        "sha256": "b36daaf5605a72accd5bdb9d38a7503e735af7c0b764bd530a36fbeb59437d04"
+      },
+      {
+        "asset": "2280-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-06.png",
+        "sha256": "953aac311573ee3eb36bf5d2aaef4877d83294eb80ab8be08194fe41d3841131"
+      },
+      {
+        "asset": "2280-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-07.png",
+        "sha256": "e78deabc61c1313c95f43685097dd8cf2c8ec6658e1a0056b457674bf8e09bb8"
+      },
+      {
+        "asset": "2280-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-08.png",
+        "sha256": "1bc0c309a43769e88f4ab44bd435ff3f964c61c2f8e1dcc2ed2c3af0a74887d6"
+      },
+      {
+        "asset": "2280-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-09.png",
+        "sha256": "bde2a5c5d5900585009a0517c8a39af41b6e2fce4f0668f48869c34c64cb2b45"
+      },
+      {
+        "asset": "2280-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-11/2280/card-10.png",
+        "sha256": "c53b7f1eedf8c84b14f0e9486e1a51f28693c467f8ad48878b0afae84dbfbcf7"
+      },
+      {
+        "asset": "1980-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-00.png",
+        "sha256": "8f09de05dabc945d3cd809bea1a4f17c507d5e297dbad9b62c39a968c63f8254"
+      },
+      {
+        "asset": "1980-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-01.png",
+        "sha256": "02ebabcc991dacd995bc853a6e5d33c04e6e35040e2df0f4775354d366ef694c"
+      },
+      {
+        "asset": "1980-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-02.png",
+        "sha256": "4e073710448f28157418c4c2ba4dcb726b759db8b76f2f4805cd19ec533bfa87"
+      },
+      {
+        "asset": "1980-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-03.png",
+        "sha256": "6523d3b7c67c3592cb038fdaeebcffb20747b9e90e0f84037519052b96e2b4bb"
+      },
+      {
+        "asset": "1980-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-04.png",
+        "sha256": "73c62b27c1152f22f96b4991d9236a8705dd55410ae743a727b2d7802ff9cf6a"
+      },
+      {
+        "asset": "1980-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-05.png",
+        "sha256": "9ec3ea533ad9d52a813750b408c6f341f5d0f2d0fbf80e776cf34f62904adaf5"
+      },
+      {
+        "asset": "1980-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-06.png",
+        "sha256": "0d755415d655a4ce6fad35abc54319ffd549a618a45be60dd9010b9c2c0ac408"
+      },
+      {
+        "asset": "1980-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-07.png",
+        "sha256": "bdebea8dcbdaf491d53b1ac2d0640d5dde68906657b86c47204b96d35066d556"
+      },
+      {
+        "asset": "1980-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-08.png",
+        "sha256": "d2154bf4fbba706f9044bca9106d0e276b5e56ec0ff56037778ebc2352715201"
+      },
+      {
+        "asset": "1980-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-09.png",
+        "sha256": "b1bfd1c90fd1ee96df1afd164cab079fa47f80f602fdb16a399f9cb5c34663de"
+      },
+      {
+        "asset": "1980-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-11/1980/card-10.png",
+        "sha256": "a5dc2907f57d6b32f45acdbb4eb54c109c9ee9a5515e80f935d0d4736cc8d953"
+      },
+      {
+        "asset": "1701-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-00.png",
+        "sha256": "34831d42ce13ff893a541ab77da9978ae0a32cfdde8338834c6b296c4c246245"
+      },
+      {
+        "asset": "1701-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-01.png",
+        "sha256": "15a6901a7b2ea3b29677fd286843e1ea51d7c7e6e2dcc9f2b343558153de1664"
+      },
+      {
+        "asset": "1701-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-02.png",
+        "sha256": "de4a20cacfd2d9fa05545284d3e7afbb3c5ad9c197f61d3931edd75aaaa5d8e8"
+      },
+      {
+        "asset": "1701-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-03.png",
+        "sha256": "54c5ca5e6c5eb95853f442c155a338fe2bf2172c67bf15f6036fc13bcc24844f"
+      },
+      {
+        "asset": "1701-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-04.png",
+        "sha256": "4f38486738b66902c0e2326e108fad674aeae697c4e7b6f5075157d8e9f3da41"
+      },
+      {
+        "asset": "1701-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-05.png",
+        "sha256": "7e8125a57aaddc6daabecb1419bd4da923fd9c08d5b6021ddd1c4a07efb0b2ac"
+      },
+      {
+        "asset": "1701-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-06.png",
+        "sha256": "a5f40a928c89efde46967abd196b7475d5ab944ef58e4fd42366f71b6ff459ae"
+      },
+      {
+        "asset": "1701-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-07.png",
+        "sha256": "dd06efca04cad96eee5b72fff8f94d56f930d69675d9612332dcd3aef2381e09"
+      },
+      {
+        "asset": "1701-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-08.png",
+        "sha256": "2f2705c6eedf4182a83f517734e4e10ef4ead0864ea9d648178fa520a1af6560"
+      },
+      {
+        "asset": "1701-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-09.png",
+        "sha256": "dc647e4735296be48e6191ee06599aea279c049914bc13f6920641030de7c85a"
+      },
+      {
+        "asset": "1701-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-11/1701/card-10.png",
+        "sha256": "e88b58e8d2aa5b3d6227826f3dc1e99b8ba5244a2fecd492ec65b97962481bf1"
+      },
+      {
+        "asset": "1656-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-00.png",
+        "sha256": "df606834d639818cf482eb83b899bfa5c5f15e760dcd1e98d78fd03b59d39630"
+      },
+      {
+        "asset": "1656-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-01.png",
+        "sha256": "f9d9ee9c49194dce76b052a2c555024e89f9e41d6dcaba4f4130cc9cddc11659"
+      },
+      {
+        "asset": "1656-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-02.png",
+        "sha256": "a846f44b5e375b17cd8330290ac8620451ee8d33b7dce08ce4e47cf49d54d31a"
+      },
+      {
+        "asset": "1656-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-03.png",
+        "sha256": "60a7d4fadf0c8070a17e82256b84320ff5d411369c7e28f623397f6f532ec193"
+      },
+      {
+        "asset": "1656-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-04.png",
+        "sha256": "0333460887e4ecf6dbd0ab1d520c866c74198ef15dcba6e301a81d281589afa3"
+      },
+      {
+        "asset": "1656-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-05.png",
+        "sha256": "8430231a9f911618cde3902c5deb296c4c2cb17dd9a4bcf17d5fdbd6d815ba1a"
+      },
+      {
+        "asset": "1656-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-06.png",
+        "sha256": "3a59ec1e010e226a13ea7828ed8888513a8a69a25a451fb59db36d787efb2651"
+      },
+      {
+        "asset": "1656-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-07.png",
+        "sha256": "ed31596b25f44fa04b75ad248dcac06e5e5deccca61e540bb976c0687a7d6f9f"
+      },
+      {
+        "asset": "1656-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-08.png",
+        "sha256": "32c6467307c876eab35a08038ed182606cfb5eb9b7a2abed9426775fcbc81945"
+      },
+      {
+        "asset": "1656-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-09.png",
+        "sha256": "f3baae29976461ab5b51a9053f413f9bc2b6b1ad5503a34aa7fbe62141aef49b"
+      },
+      {
+        "asset": "1656-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-11/1656/card-10.png",
+        "sha256": "e74a64e542847399b5d34f517917de3656f05d17ba6616434a8150468a053f18"
+      }
+    ]
+  }
+}

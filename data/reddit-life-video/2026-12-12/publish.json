@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-12",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "2b0482e74655101791fa9e44663e3a512123c8300cb7aa8bcf81288afe0dc966",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "从业者爆料",
+        "冷知识",
+        "反常识"
+      ],
+      "summary": "露齿笑和捶胸在动物眼里都是挑衅，而慢眨眼、陪跑或突发倒地都会瞬间触发它们的本能反应。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "职场生存",
+        "身心健康",
+        "年轻人困境",
+        "灵魂拷问"
+      ],
+      "summary": "潜力的保质期在三十岁前结束，身体、友情、父母衰老和无解的难题都会逼你独自掌舵。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

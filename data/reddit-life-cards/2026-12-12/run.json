@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-12",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 5,
+    "wechat_channels": 5,
+    "wechat_mp": 5
+  },
+  "gap": 15,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 1075,
+      "postId": "1xj33ff",
+      "contentSha256": "bfbf63b823103544cbf231001284c52d1bb98da5ce3555247f8728bda7d91c5c",
+      "question": "如何才能更频繁地拉出“一根成形、一擦即净”的完美便便？",
+      "title": "如何拉出“一擦即净”的完美便便",
+      "summary": "关键在于兼顾两种纤维与车前子壳，排查不耐受食物并调整姿态，但别盲目追求干硬。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "健康常识",
+        "生活妙招",
+        "冷知识"
+      ],
+      "answerCount": 10,
+      "cards": [
+        {
+          "index": 1,
+          "body": "吃够蔬果喝足水仍黏糊糊，关键要兼顾可溶性与不可溶性纤维：前者软化顺滑，后者增加体积塑形。立竿见影的神器是车前子壳，能让便便柔软却成形干净。早上一颗胶囊配益生菌或膳食补充剂，就能带来彻底掏空的通畅感。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "找出不耐受食物往往比拼命补纤维更见效。巧克力是头号元凶，哪怕一小块也会让排便像胶水一样难清理，榛子酱和花生酱也是重灾区。轻微乳糖不耐受常被忽视，限制奶制品并避开高油炸食物后，排便质感会明显改善。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "追求一整根干硬的便便本身可能是个误区。胃肠病学医生提醒，便便原本就该偏软，硬邦邦的柱状物反倒可能是身体脱水的迹象；甚至有直肠科医生建议便便太稀的患者少喝点水。不必非得执着于拉出完美的“木桩”。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "成人每天建议摄入约35克膳食纤维，单靠吃果蔬很难达标，相当于每天啃八个苹果。但也有人午餐常年吃胡萝卜、西芹和鸡蛋，每天喝近一升水，排便却依然黏软，说明盲目灌水和啃菜并不适合所有人。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "车前子壳粉直接用水冲服口感极其折磨，像在生吞泥浆，很多人坚持不下去。直接买胶囊版虽然开销稍大，但体验好得多。每天下午或睡前喝一杯冲剂或吞几粒胶囊，第二天排便就会像时钟一样精准且干净利落。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "生活习惯和姿势同样重要。前一天大量体力活动、稍微推迟排便、采用深蹲姿势及远离压力，都能显著提升顺畅度。还有人戒酒后排便直接进入“神仙境界”，只要每天控制在只喝一杯咖啡，肠道就会极其规律听话。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "不少小众偏方在特定人群中很管用：高脂肪大餐后嚼三四颗核桃，便便成形度会大幅改善；每餐服一点甲壳素能显著节省手纸；还有人每天一杯羽衣甘蓝、西兰花、香蕉和橙子打成的蔬果昔，从此告别排便残留。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "彻底告别擦纸焦虑的终极解法其实是买一个智能马桶盖。只要擦第一下发现手纸不是纯白的，就继续用水冲洗。这样最后拿纸擦的那一下纯粹是为了吸干水分，根本不需要用纸巾把脏东西在皮肤上反复涂抹。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "擦屁股有个无法破解的逻辑悖论：你永远需要擦第二次，才能确信第一遍其实只用擦一次；甚至往往擦了第二次，才发现第一遍本来不用擦。不过只要心足够大、对自己够信任，每次排便都能强行变成“只擦一次”。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "一擦即净的便便在坊间有不少花名，如“幽灵大便”“干净大逃脱”或“特氟龙便便”。有网友达成过连续四天的战绩，引来众人调侃：连续四天做到这种事，已经不是单纯的肠道蠕动，而是一种罕见的自然奇观。",
+          "sourceIndex": 6,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-00.png",
+          "sha256": "2c4374ec3890b2576abe78edb27ac1b621e8c8ea96e5493bb01afa66f197e36f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-01.png",
+          "sha256": "f5659df8e714ca1d174902ad690c696765d0f6b993cecfe7f0e1c372dea50224"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-02.png",
+          "sha256": "07e1a2d09ba7d530e8ad213536f3cf289aa57e8764d2736e69b131b85fe11d5b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-03.png",
+          "sha256": "3b7572f4dbf8d9e2ccd9e43aebe5dc777d0c448081a0df63404b4343e7d8a84c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-04.png",
+          "sha256": "9fd14e4e48add472bdfba87ac5c7a361011720a846b5a75cec438d8b4227a62d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-05.png",
+          "sha256": "5435fd6709ddfb411085d3a2ba5dbed6078b156369d5667adefc6ec2eac704a7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-06.png",
+          "sha256": "be85be8619c11bce5b4004e8927b60b8b5f1b481514a564a8185af478b879f87"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-07.png",
+          "sha256": "9285bd20bb703bc947583accfe3e07ef297e605436c83b4bb051a9056cf4d981"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-08.png",
+          "sha256": "b673eecb4ff7cc215824a655f1e06d923b66efb8259599c840bea3018a6f70e6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-09.png",
+          "sha256": "7cdd51b1b461c8a66af96784644239f88317ed1ff4950c53571a243716a36732"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/1075/card-10.png",
+          "sha256": "d2360f7a716978753ff3ec5b93d1343c7e9061e1f2d2f9db3fc1f8e4140b2e4b"
+        }
+      ]
+    },
+    {
+      "id": 741,
+      "postId": "1x9ijpi",
+      "contentSha256": "7412469e5adb7785514ae2d4757c942d187ada0a37be454de3e08bca0be9aa5a",
+      "question": "你的另一半现在正在干什么？",
+      "title": "此刻另一半在干嘛：从女仆装到骨灰盒",
+      "summary": "从产房阵痛、夜班值守到天人永隔，看似随口一问的日常，照出了伴侣间最真实的悲欢与陪伴。",
+      "tags": [
+        "婚姻情感",
+        "家庭关系",
+        "普通人故事",
+        "破防瞬间",
+        "意想不到"
+      ],
+      "answerCount": 30,
+      "cards": [
+        {
+          "index": 1,
+          "body": "八月份突遭变故意外离世后，他现在就静静待在我茶几上一个漂亮的木质骨灰盒里。有些日子这种痛苦真的难以承受。也有其他人倾诉相似遭遇：即便骨灰就在眼前大脑仍无法接受，或已经离开六年日子依然艰难。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "正在和隔壁邻居史蒂夫搞在一起，所以我猜我大概已经没有另一半了。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "正在穿着他的小女仆装给我做晚饭。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "正在对着家里的狗汪汪叫，因为那只狗正对着电视机里的其他狗狂吠。狗大概觉得家里终于有人出来帮自己撑腰、一起对抗电视里的找茬团伙了。",
+          "sourceIndex": 10,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "妻子正在做她永远在做的事：坐在我的沙发上刷手机，电视开着当背景音，但根本没在认真看。不少已婚网友自嘲「我怀疑你跟我娶了同一个人」，甚至有人开始担忧伴侣对社交媒体的严重沉迷。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "坐在头等舱往前飞，而我苦哈哈地挤在经济舱里，不过好歹换来了一个亲亲。",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "另一位准爸爸则表示自己的妻子正在产房里剧烈阵痛。作为男人，他在整个孕期尤其是最后几周和当下，从未感到自己如此没用，除了时不时探个头问一句「呃……需要我给你倒杯水或者拿点别的吗？」，什么忙也帮不上。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "他正和两个孩子一起在床上睡得人事不醒。原本是让他去负责把孩子哄睡，结果每次都是连他自己一起哄睡过去。",
+          "sourceIndex": 11,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "刚上完本周第一个夜班的前一个半小时，估计正在盯着他操作的生产设备。他上的是倒班制的一整夜十二小时班，闲下来时会发短信报个平安，我们也会趁着工休聊上几句。",
+          "sourceIndex": 28,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "正在和我打跨国长途视频电话。刚下班回到家的他头发还扎着、穿着工装，一边跟我连线一边在电脑上看短视频；稍后我们打算一起打打《守望先锋》或者追追无脑动漫，异地恋的周日总是格外温馨。",
+          "sourceIndex": 24,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-00.png",
+          "sha256": "97e5f940711a580a0d5047504bc0a67bd3deffd3183907cecb09c48091a6afff"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-01.png",
+          "sha256": "890ea9d827c01e59207d18a3f459d7e0ac21dc194b5c440fff57e20edc62fdb2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-02.png",
+          "sha256": "a584096a5afe0b4182520cc2a11beb2f1784041b490c61f6e806ace50a6c8267"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-03.png",
+          "sha256": "e24ac4b6e1bb8f7086b33b591ad3fd7b64dae4834a8926db050ada525cf90642"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-04.png",
+          "sha256": "a764319c0bed1ae10f843be17167eeab3fe417a2cd61efbfdbab16c1e7ae39a2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-05.png",
+          "sha256": "38d6d3fe633dfcec4dc915df0528e95d5c63e3f81b293e3bc3a0b7dabd7eda30"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-06.png",
+          "sha256": "6e1870e80fb0e7c3a49b02791d72361d83c03047d2e016be6a51dcafab27f2bc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-07.png",
+          "sha256": "06feedd1523de5b53fc17d4df3929a0010502a508669b03f4c60109cb39de034"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-08.png",
+          "sha256": "28140c94857f08a14a1d6be9a5a2eaf4da70d4f79c73499cddac17b7198abccb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-09.png",
+          "sha256": "215f1d02eeea8867a3ec1b803b0ce6e9d3c93d1d78dbe7c0ba176f392b918a45"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/741/card-10.png",
+          "sha256": "9d1db81788351403dea8aea869bec46359cbeb91ecd9f1e49062ea5ceb70e260"
+        }
+      ]
+    },
+    {
+      "id": 702,
+      "postId": "1x8slow",
+      "contentSha256": "c2d7685854b9dcd0c4a142987a5c9defdbe980abf9e6cf621400ce3fc0ffad6a",
+      "question": "为什么只是去洗个澡，却总觉得像一项无比繁重的苦差事？",
+      "title": "明明很舒服，为什么总抗拒洗澡？",
+      "summary": "真正让人抗拒的不是洗澡本身，而是大脑对状态切换的本能防御，以及耗时近两小时的连带琐事。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "人性观察",
+        "生活妙招"
+      ],
+      "answerCount": 5,
+      "cards": [
+        {
+          "index": 1,
+          "body": "洗澡前千般抗拒，站进热水里又不想出来，直到挨冻关水，脑海里只记住收尾的湿冷狼狈，下次依旧抗拒。大脑本能抗拒剧烈的状态切换，从温暖被窝踏入湿冷浴室或离开热水，都会触发心理防御。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "真正的难点不是洗澡，而是连带微任务。洗身子只要十几分钟，但加上两次洗头、护发、刮毛、涂润肤乳，以及一两个小时的吹干造型和化妆挑衣服，整套流程近两小时，有人干脆一周只洗两次澡。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "洗澡需调动大量执行功能：打断手头事、忍受寒冷脱衣、按部就班洗护、擦干挑衣服再吹头。若对此极度厌恶并拖延到底线，可能与注意缺陷多动障碍或抑郁症带来的执行困难有关，建议咨询医生。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "有人既没有抑郁症也没有注意缺陷多动障碍，只是因为洗澡是无法分心的无聊真空期，只能困在格子里胡思乱想。买来防水音箱放音乐或播客把浴室变成舞池，或换可调节花洒找回掌控感，抗拒就会消失。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "还有人调侃原帖里的用词，直言在浴室里“跳来跳去”本来就很滑、很危险，除非是只兔子，否则单脚跳着洗澡当然会是一件费力又可怕的苦差事。",
+          "sourceIndex": 5,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-12/702/card-00.png",
+          "sha256": "872f02776be190f24633eb53a47f07ac7c5f2297845a7f69d83b04fc1d9967e1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/702/card-01.png",
+          "sha256": "daebbc8580e8d6f8a806d55bea65a3b73537d4a48d60201161214e1849407590"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/702/card-02.png",
+          "sha256": "d9a3d01a67781edaa02aa6c53ee42a3c8aa6584f56ba1a04e659decc1c47c55c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/702/card-03.png",
+          "sha256": "e1103f7a71d2f608dd5dd15fa26e281a39310e5c5a2b87aa790394c8187702d2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/702/card-04.png",
+          "sha256": "1941e53297bcdf33524ad82e87015ed94bb1153a3284f9559356e8e9ed5366d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/702/card-05.png",
+          "sha256": "40be7c9e7374ebce9d9bba292fdc2c399fc1a31b0086ea867f8f3a98a5d9f316"
+        }
+      ]
+    },
+    {
+      "id": 547,
+      "postId": "1x5nhcy",
+      "contentSha256": "5a12dcc6d738223e772db4d9114537cbff85ac397cfdb7d1967704a919dc59a2",
+      "question": "谁的死亡对世界历史影响最大？从萨拉热窝的走错路到改变文明进程的英年早逝",
+      "title": "改写世界史的十场意外与早逝",
+      "summary": "从一次走错弯到英年早逝，少数关键人物的离世与群体凋零，彻底改写了战争、版图乃至科技进程。",
+      "tags": [
+        "社会变迁",
+        "人性观察",
+        "认知思维",
+        "冷知识",
+        "意想不到"
+      ],
+      "answerCount": 13,
+      "cards": [
+        {
+          "index": 1,
+          "body": "弗朗茨·斐迪南大公。司机在萨拉热窝拐错弯，把车停在暗杀失败后正坐路边吃三明治的刺客普林西普面前。这场走错路直接引爆一战，进而引发二战、冷战乃至互联网诞生。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "美洲原住民因天花等传染病大规模死亡。数以千万计未被记下姓名的原住民凋零，不仅导致美洲文明断崖式崩溃，大片农田废弃后森林重新生长、吸收大量二氧化碳，甚至间接引发了全球性气候小冰期。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "窝阔台汗。蒙古铁骑横扫欧洲、大败波兰等联军之际，他疑似酗酒猝死，统帅们为争夺大汗继承权全线撤军，中世纪欧洲幸免于难。不过也有学者认为受限于后勤与地形，后撤本就是战术必然。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "亨利八世的哥哥亚瑟·都铎。他在15岁时早逝，才让弟弟继位并因离婚与罗马天主教会决裂、创立英国国教。若他活下来，英格兰或仍是天主教国家，甚至可能没有后来的无敌舰队覆灭与美国诞生。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "32岁病逝的数学天才拉马努金、20岁决斗丧命的伽罗瓦，以及41岁自尽的计算机科学之父艾伦·图灵。他们分别在公式感知、群论与计算机领域留下深远影响，若享有正常寿命，人类科技进程或许会提前数十年。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "耶稣。他被钉死在十字架上，使原本屈辱的死刑工具演变为全球数十亿人信仰的最高符号，成为人类信徒最多宗教的核心教义。两千年来的全球政治、文化与哲学无不受其影响，公历纪年也以此为基准。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "乔治四世独女威尔士夏洛特公主。她在1817年难产去世，使英国王位继承顺序彻底洗牌，最终促成维多利亚女王登基。女王庞大的后代通婚全欧王室，直接串联起19至20世纪的欧洲政治格局与战争风云。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "约翰·F·肯尼迪及其弟弟罗伯特·肯尼迪。哥哥遇刺改变了美国陷入越战的节奏与公众心理；若弟弟1968年未遇刺，尼克松大概率不会当选，水门事件不会发生，战后美国的内政外交走向将完全不同。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "亚历山大大帝。他年仅32岁就英年早逝，导致庞大的帝国瞬间四分五裂，部将们为争夺领地展开混战，其中一位将军在埃及建立托勒密王朝，这才有了后来埃及艳后克利奥帕特拉、凯撒与安东尼的传奇。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "现代医学前因缺乏疫苗与卫生恶劣而在5岁前夭折的无名儿童。当时近半人口童年夭折，不知多少本可推动科技飞跃的天才，仅因缺少一剂疫苗或医生没洗手，就在襁褓中失去了改变世界的机会。",
+          "sourceIndex": 6,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-00.png",
+          "sha256": "9809722b961baa2de8859a17f48a87d526ffea5af29967501ef25ff1f9eb8424"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-01.png",
+          "sha256": "45a9a442ab84ed735759f97734cc36565cd00dffb8764e6ba5cce956a26b1bba"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-02.png",
+          "sha256": "657aaf51a016b1f4393f7aa65c8fec8e89fc6e24d95729951eac4cc3f29a81d8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-03.png",
+          "sha256": "b201d2e31a634e434fe1bc4dfcb23b2f72a813a5cd7010960f60a482a42ec77d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-04.png",
+          "sha256": "e79b99b9ea5c0848d8c1d9353aa3698c416ff3b318e61b458fe8a1aad018dc36"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-05.png",
+          "sha256": "3a05c714b653d06d8b48f355d4cc42fba9fb95a8e4550112d964d95254fad233"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-06.png",
+          "sha256": "313d0121961a4db7946b015fcc4c7e8ee9fe6ee06a5c80bc068df1e5baecfe0d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-07.png",
+          "sha256": "3a9cfe00283b3f9adadc3407148091cc549eb40dd00294c402bc49d7dc3cdfcf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-08.png",
+          "sha256": "9e7abb61897e71361787d4c8e2589dc6c6a25d4274eb1afe97d320bd4c967cf6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-09.png",
+          "sha256": "59ae6810e2fd55682ce4446a8a92df3afe1a68065e28b8ad68075fc7349b2027"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/547/card-10.png",
+          "sha256": "8c11ffc2c4c05b377296a00b1c76d0380ec1b2cd98f5f8fd7d84c57a3e1e6657"
+        }
+      ]
+    },
+    {
+      "id": 553,
+      "postId": "1x5ctk9",
+      "contentSha256": "63584e6b1c5aa2e941a04dd6fd29c7ab936c67a1b4808dec0dc8caec012bb1d9",
+      "question": "当门铃毫无预兆地突然响起：现代人为什么宁可趴地装死也不愿开门？",
+      "title": "门铃一响就装死：当代人的门前防御战",
+      "summary": "大家并非单纯害怕，而是厌烦不发消息就登门的推销与安全隐患，靠可视门铃筑起边界。",
+      "tags": [
+        "社会变迁",
+        "人性观察",
+        "普通人故事",
+        "生活妙招"
+      ],
+      "answerCount": 10,
+      "cards": [
+        {
+          "index": 1,
+          "body": "顺势从沙发滑到地板“装死”，甚至匍匐绕过窗户躲避视线。从小大人就教导独自在家绝不给陌生人开门，这已刻进本能；若不幸四目相对，就面无表情盯回去建立心理优势：只要我不尴尬，尴尬的就是对方。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "有人觉得怕门铃是现代病，小时候听到还很兴奋。但反驳者认为这不是害怕，而是纯粹的厌烦：在人人都有手机的时代，真有事早发消息确认了，不打招呼就登门的多半是推销、传教或拉票，平白打断独处或工作毫无收益。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "第一反应是躲起来等对方走。有时窗帘没拉，我就坐在沙发上继续敲电脑，通过监控看门外，哪怕对方转身就能透过窗户看到我也不在乎。通讯这么方便，不提前发消息就来按门铃本身就是打扰；没受邀请，请离开我的地盘。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "戒心源于现实安全隐患：针对老人有假借看屋顶把人引开的“调虎离山”盗窃或强闯；针对年轻人则伪造包裹外卖诱骗开门。曾有独居女生遇半夜敲门想进屋躲避的陌生少年，也有人遇过假装摸猫却试图拧门硬闯的推销员。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "可视门铃成了当代人最重要的物理防火墙。先看一眼监控：若是拿文件夹的推销员或西装革履的传教士，直接无视或通过扬声器让他们走；若是邻居家小孩找孩子玩，或社区里卖饼干筹款的学生，就会爽快开门甚至买上几盒。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "搬进新房第一年往往是门铃重灾区，推销太阳能板、门窗或除虫服务的推销员排着队上门且极其激进。对付他们最管用的不是礼貌解释，而是面无表情指着“谢绝推销”告示，或直接谎称自己是租客做不了主，对方立刻会走。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "家里的狗就是纯天然的“无线门铃”。门铃一响，全家立刻开始大声训狗闭嘴，让它们别做这件刻在基因里几千年的看家工作；不过也有人故意让狗在门后狂吠，好让门外的人以为家里只有狗、知难而退。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "躲门铃闹过不少笑话：有次警察猛敲门近一小时还挨个看窗户，硬着头皮开门才知他们只是打听一位故人的家属；还有点外卖装不在家让放门口，电话报楼门密码时，门禁巨大的开门声顺着听筒当场戳穿了谎言。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "完全忽视敲门也可能错过真正需要帮助的人。有住户曾习惯性装死，直到某天开门发现门外是位满脸泪水、连自己名字都记不得的走失老人，全靠这扇门才联系上警方和家属。用门铃摄像头隔空确认状况是很好的折中办法。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "仍有一部分人坚持直接开门。在他们看来，邻里借工具、送蔬菜点心，或提醒车灯没关、水管漏水都是正常的日常交互，遇到推销直接当面说“不需要”再关门即可，无需把每次敲门都当成如临大敌的危机。",
+          "sourceIndex": 10,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-00.png",
+          "sha256": "c58b01961ba0d44922543bb035580fd00c5d71db969dbcfbab98b897313fb61e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-01.png",
+          "sha256": "4d542a725f45a12ff6e8cf3ba4f3d728d48aa9d881a4bb0b9383e3789d76efed"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-02.png",
+          "sha256": "cae9777a9b3f6884824743d85a227c832340837b8417255d23c8e8fba0facf16"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-03.png",
+          "sha256": "7a8fa8af0a858866e73e8c50cf91a16e14cd69b704528bdba7f4d45851b400a8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-04.png",
+          "sha256": "7ba094876b9a53a3f9d79e2338c0e35c3a79199e6e563f41b28e4ba6053e088a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-05.png",
+          "sha256": "ee82d1614e885e6cd2540ecc0e229d82f997c07900d77bca62463c7339b544d8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-06.png",
+          "sha256": "3025ac3ba9a57697668eaacc717e62d127dad91b15f6fe38d215305b0a2b5371"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-07.png",
+          "sha256": "79747b016242e8924d633af4c3dd711762f5d2a1e41399b9110a6189f6c8789d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-08.png",
+          "sha256": "0f36290e579f384e92ef43aafdc4068c6cc90ec10fe8651e1c26bb40e4254bc0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-09.png",
+          "sha256": "2c38e56fd12b0168c28541f0e2f80b8576cbc184a527a8e0c874b572abbde969"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-12/553/card-10.png",
+          "sha256": "18f4ce6d29dcebeb209a5aeb7549877fc09c832391a33d13696535d1847eac8e"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-12",
+    "assets": [
+      {
+        "asset": "1075-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-00.png",
+        "sha256": "2c4374ec3890b2576abe78edb27ac1b621e8c8ea96e5493bb01afa66f197e36f"
+      },
+      {
+        "asset": "1075-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-01.png",
+        "sha256": "f5659df8e714ca1d174902ad690c696765d0f6b993cecfe7f0e1c372dea50224"
+      },
+      {
+        "asset": "1075-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-02.png",
+        "sha256": "07e1a2d09ba7d530e8ad213536f3cf289aa57e8764d2736e69b131b85fe11d5b"
+      },
+      {
+        "asset": "1075-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-03.png",
+        "sha256": "3b7572f4dbf8d9e2ccd9e43aebe5dc777d0c448081a0df63404b4343e7d8a84c"
+      },
+      {
+        "asset": "1075-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-04.png",
+        "sha256": "9fd14e4e48add472bdfba87ac5c7a361011720a846b5a75cec438d8b4227a62d"
+      },
+      {
+        "asset": "1075-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-05.png",
+        "sha256": "5435fd6709ddfb411085d3a2ba5dbed6078b156369d5667adefc6ec2eac704a7"
+      },
+      {
+        "asset": "1075-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-06.png",
+        "sha256": "be85be8619c11bce5b4004e8927b60b8b5f1b481514a564a8185af478b879f87"
+      },
+      {
+        "asset": "1075-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-07.png",
+        "sha256": "9285bd20bb703bc947583accfe3e07ef297e605436c83b4bb051a9056cf4d981"
+      },
+      {
+        "asset": "1075-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-08.png",
+        "sha256": "b673eecb4ff7cc215824a655f1e06d923b66efb8259599c840bea3018a6f70e6"
+      },
+      {
+        "asset": "1075-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-09.png",
+        "sha256": "7cdd51b1b461c8a66af96784644239f88317ed1ff4950c53571a243716a36732"
+      },
+      {
+        "asset": "1075-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-12/1075/card-10.png",
+        "sha256": "d2360f7a716978753ff3ec5b93d1343c7e9061e1f2d2f9db3fc1f8e4140b2e4b"
+      },
+      {
+        "asset": "741-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-00.png",
+        "sha256": "97e5f940711a580a0d5047504bc0a67bd3deffd3183907cecb09c48091a6afff"
+      },
+      {
+        "asset": "741-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-01.png",
+        "sha256": "890ea9d827c01e59207d18a3f459d7e0ac21dc194b5c440fff57e20edc62fdb2"
+      },
+      {
+        "asset": "741-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-02.png",
+        "sha256": "a584096a5afe0b4182520cc2a11beb2f1784041b490c61f6e806ace50a6c8267"
+      },
+      {
+        "asset": "741-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-03.png",
+        "sha256": "e24ac4b6e1bb8f7086b33b591ad3fd7b64dae4834a8926db050ada525cf90642"
+      },
+      {
+        "asset": "741-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-04.png",
+        "sha256": "a764319c0bed1ae10f843be17167eeab3fe417a2cd61efbfdbab16c1e7ae39a2"
+      },
+      {
+        "asset": "741-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-05.png",
+        "sha256": "38d6d3fe633dfcec4dc915df0528e95d5c63e3f81b293e3bc3a0b7dabd7eda30"
+      },
+      {
+        "asset": "741-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-06.png",
+        "sha256": "6e1870e80fb0e7c3a49b02791d72361d83c03047d2e016be6a51dcafab27f2bc"
+      },
+      {
+        "asset": "741-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-07.png",
+        "sha256": "06feedd1523de5b53fc17d4df3929a0010502a508669b03f4c60109cb39de034"
+      },
+      {
+        "asset": "741-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-08.png",
+        "sha256": "28140c94857f08a14a1d6be9a5a2eaf4da70d4f79c73499cddac17b7198abccb"
+      },
+      {
+        "asset": "741-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-09.png",
+        "sha256": "215f1d02eeea8867a3ec1b803b0ce6e9d3c93d1d78dbe7c0ba176f392b918a45"
+      },
+      {
+        "asset": "741-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-12/741/card-10.png",
+        "sha256": "9d1db81788351403dea8aea869bec46359cbeb91ecd9f1e49062ea5ceb70e260"
+      },
+      {
+        "asset": "702-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-12/702/card-00.png",
+        "sha256": "872f02776be190f24633eb53a47f07ac7c5f2297845a7f69d83b04fc1d9967e1"
+      },
+      {
+        "asset": "702-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-12/702/card-01.png",
+        "sha256": "daebbc8580e8d6f8a806d55bea65a3b73537d4a48d60201161214e1849407590"
+      },
+      {
+        "asset": "702-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-12/702/card-02.png",
+        "sha256": "d9a3d01a67781edaa02aa6c53ee42a3c8aa6584f56ba1a04e659decc1c47c55c"
+      },
+      {
+        "asset": "702-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-12/702/card-03.png",
+        "sha256": "e1103f7a71d2f608dd5dd15fa26e281a39310e5c5a2b87aa790394c8187702d2"
+      },
+      {
+        "asset": "702-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-12/702/card-04.png",
+        "sha256": "1941e53297bcdf33524ad82e87015ed94bb1153a3284f9559356e8e9ed5366d6"
+      },
+      {
+        "asset": "702-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-12/702/card-05.png",
+        "sha256": "40be7c9e7374ebce9d9bba292fdc2c399fc1a31b0086ea867f8f3a98a5d9f316"
+      },
+      {
+        "asset": "547-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-00.png",
+        "sha256": "9809722b961baa2de8859a17f48a87d526ffea5af29967501ef25ff1f9eb8424"
+      },
+      {
+        "asset": "547-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-01.png",
+        "sha256": "45a9a442ab84ed735759f97734cc36565cd00dffb8764e6ba5cce956a26b1bba"
+      },
+      {
+        "asset": "547-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-02.png",
+        "sha256": "657aaf51a016b1f4393f7aa65c8fec8e89fc6e24d95729951eac4cc3f29a81d8"
+      },
+      {
+        "asset": "547-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-03.png",
+        "sha256": "b201d2e31a634e434fe1bc4dfcb23b2f72a813a5cd7010960f60a482a42ec77d"
+      },
+      {
+        "asset": "547-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-04.png",
+        "sha256": "e79b99b9ea5c0848d8c1d9353aa3698c416ff3b318e61b458fe8a1aad018dc36"
+      },
+      {
+        "asset": "547-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-05.png",
+        "sha256": "3a05c714b653d06d8b48f355d4cc42fba9fb95a8e4550112d964d95254fad233"
+      },
+      {
+        "asset": "547-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-06.png",
+        "sha256": "313d0121961a4db7946b015fcc4c7e8ee9fe6ee06a5c80bc068df1e5baecfe0d"
+      },
+      {
+        "asset": "547-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-07.png",
+        "sha256": "3a9cfe00283b3f9adadc3407148091cc549eb40dd00294c402bc49d7dc3cdfcf"
+      },
+      {
+        "asset": "547-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-08.png",
+        "sha256": "9e7abb61897e71361787d4c8e2589dc6c6a25d4274eb1afe97d320bd4c967cf6"
+      },
+      {
+        "asset": "547-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-09.png",
+        "sha256": "59ae6810e2fd55682ce4446a8a92df3afe1a68065e28b8ad68075fc7349b2027"
+      },
+      {
+        "asset": "547-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-12/547/card-10.png",
+        "sha256": "8c11ffc2c4c05b377296a00b1c76d0380ec1b2cd98f5f8fd7d84c57a3e1e6657"
+      },
+      {
+        "asset": "553-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-00.png",
+        "sha256": "c58b01961ba0d44922543bb035580fd00c5d71db969dbcfbab98b897313fb61e"
+      },
+      {
+        "asset": "553-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-01.png",
+        "sha256": "4d542a725f45a12ff6e8cf3ba4f3d728d48aa9d881a4bb0b9383e3789d76efed"
+      },
+      {
+        "asset": "553-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-02.png",
+        "sha256": "cae9777a9b3f6884824743d85a227c832340837b8417255d23c8e8fba0facf16"
+      },
+      {
+        "asset": "553-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-03.png",
+        "sha256": "7a8fa8af0a858866e73e8c50cf91a16e14cd69b704528bdba7f4d45851b400a8"
+      },
+      {
+        "asset": "553-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-04.png",
+        "sha256": "7ba094876b9a53a3f9d79e2338c0e35c3a79199e6e563f41b28e4ba6053e088a"
+      },
+      {
+        "asset": "553-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-05.png",
+        "sha256": "ee82d1614e885e6cd2540ecc0e229d82f997c07900d77bca62463c7339b544d8"
+      },
+      {
+        "asset": "553-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-06.png",
+        "sha256": "3025ac3ba9a57697668eaacc717e62d127dad91b15f6fe38d215305b0a2b5371"
+      },
+      {
+        "asset": "553-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-07.png",
+        "sha256": "79747b016242e8924d633af4c3dd711762f5d2a1e41399b9110a6189f6c8789d"
+      },
+      {
+        "asset": "553-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-08.png",
+        "sha256": "0f36290e579f384e92ef43aafdc4068c6cc90ec10fe8651e1c26bb40e4254bc0"
+      },
+      {
+        "asset": "553-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-09.png",
+        "sha256": "2c38e56fd12b0168c28541f0e2f80b8576cbc184a527a8e0c874b572abbde969"
+      },
+      {
+        "asset": "553-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-12/553/card-10.png",
+        "sha256": "18f4ce6d29dcebeb209a5aeb7549877fc09c832391a33d13696535d1847eac8e"
+      }
+    ]
+  }
+}

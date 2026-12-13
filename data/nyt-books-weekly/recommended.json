@@ -2736,6 +2736,38 @@
       "title": "THE INTRUDER",
       "archivedAt": "2026-12-06",
       "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-06.md"
+    },
+    {
+      "key": "book:9780593852224",
+      "listType": "nonfiction",
+      "bookId": "9780593852224",
+      "title": "COUNTDOWN BATTLE OF THE BULGE",
+      "archivedAt": "2026-12-14",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-14.md"
+    },
+    {
+      "key": "book:9781324124412",
+      "listType": "nonfiction",
+      "bookId": "9781324124412",
+      "title": "REAL WEALTH",
+      "archivedAt": "2026-12-14",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-14.md"
+    },
+    {
+      "key": "book:9781538771259",
+      "listType": "fiction",
+      "bookId": "9781538771259",
+      "title": "VINE OF HEARTS",
+      "archivedAt": "2026-12-14",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-14.md"
+    },
+    {
+      "key": "book:9781250481801",
+      "listType": "fiction",
+      "bookId": "9781250481801",
+      "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
+      "archivedAt": "2026-12-14",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-14.md"
     }
   ]
 }

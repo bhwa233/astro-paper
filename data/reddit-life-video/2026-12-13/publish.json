@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-13",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "6c27d4fd70b7572a5720233fcd6f6695e0f491fae5361a2816ebdf5b2bf8bdfd",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "冷知识",
+        "避坑指南",
+        "离谱见闻"
+      ],
+      "summary": "露齿笑和捶胸在动物眼里都是挑衅，而慢眨眼、发光鞋和人类幼崽却能瞬间吸引它们。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "身心健康",
+        "家庭关系",
+        "年轻人困境",
+        "灵魂拷问"
+      ],
+      "summary": "潜力的保质期结束，身体和友谊开始掉线，你终究要学会独自扛下那些无解的麻烦。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

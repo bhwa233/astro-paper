@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-13",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 0,
+    "wechat_channels": 0,
+    "wechat_mp": 10
+  },
+  "gap": 20,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 493,
+      "postId": "1x44qn5",
+      "contentSha256": "bd0237dc7651a060bcc33841eeb3b1bedc845ad96fdfb4e7c3cfa3c899b7c563",
+      "question": "从触摸屏到硬件订阅：现代汽车上有哪些最愚蠢的反人类设计？",
+      "title": "现代汽车最反人类的十大设计",
+      "summary": "汽车厂商过度追求智能化，这些设计不仅增加使用门槛，更在紧急时刻严重威胁驾驶者的安全。",
+      "tags": [
+        "认知思维",
+        "金钱消费",
+        "社会变迁",
+        "反常识",
+        "意想不到"
+      ],
+      "answerCount": 20,
+      "cards": [
+        {
+          "index": 1,
+          "body": "把空调这类基础功能全塞进触摸屏。开车时盲操实体旋钮不仅简单，更安全。没人想开车时按四次屏幕调温度，甚至有些车连实体静音键都没有，得点进三层菜单操作。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "弹出一个「开车请勿视线离开路面」的警示弹窗，却偏偏需要你伸手按屏幕按钮才能清掉。这弹窗每次启动都跳，反而逼着人在行驶中低头去关。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "粗暴的车道保持辅助。想避开障碍物时，系统直接强行把方向盘往回拽。除非提前打转向灯，否则它就会跟你抢方向盘；甚至感应到树影突然急刹，震飞杯架里的咖啡。",
+          "sourceIndex": 14,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "特斯拉在 2024 款 Model 3 上取消转向灯拨杆，改成方向盘触摸按钮。转弯打方向盘时手指摸不准位置，导致路上经常看到特斯拉往左打灯却往右转，极其危险。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "各种订阅制功能。车上装好了硬件，却把功能锁在付费墙后。比如钥匙自带远程启动，厂家却强制要求每月付 12.99 美元订阅；买车时说没付费墙，一年后突然要求按月付费。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "雪佛兰和通用把倒车灯搞砸了。以前亮灯意味着「正在倒车」，现在变成了「可能在倒车、可能没动」。无数人在停车场等车位，结果发现对方只是在车里打电话，「狼来了」设计。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "自动启停。一停车发动机就熄火，老车能关，新车每次点火都得重关。在走走停停路况下伤涡轮，且在红绿灯熄火后可能无法自启，只能手忙脚乱重打火。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "取消真正的备胎。以前换成非全尺寸已够糟，现在直接塞一罐补胎液。要是压到大坑导致轮胎侧壁爆裂，补胎液毫无用处，只能在路边干等救援。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "整体式 LED 灯具。以前花 5 美元换灯泡能搞定，现在尾灯总成坏了要 1600 美元，换近光灯写着「请联系经销商」。有些厂家把尾灯设计在保险杠，停车场最易撞碎。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "全液晶数字仪表盘常亮导致夜间不开大灯。以前老车不开灯仪表盘全黑，现在仪表盘昼夜都刺眼，很多司机误以为大灯开了，结果雨夜高速上尾灯全黑，像幽灵车一样跑。",
+          "sourceIndex": 19,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-00.png",
+          "sha256": "ff3a47265e7058340798ecc775cc484bc1e3369bce1dc2a41df7128beb09469b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-01.png",
+          "sha256": "69bef0a5b885fe24c584ccfb75173ff950c1ab93af5bd31b6936415b45225807"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-02.png",
+          "sha256": "53b75d0b78ecaa6eb47a5c457c32914826387f51d9d19a4a2c7a8de9aaf0b892"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-03.png",
+          "sha256": "5572a45eb075c7421a61865ec1b5c190676f22d851ff8b004a2717753021686b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-04.png",
+          "sha256": "5674cf8f0f3decf78af1e145f40a064c29aa0138f9b7b14eec6c7156c9450f4b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-05.png",
+          "sha256": "f5bae160df9bc9cec274602761876e4df237694b9e83eaae50a4045664888c21"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-06.png",
+          "sha256": "a8ca7994e0879e11d877b9201aa101d5a58de953f656c0c9ce35558565c551bd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-07.png",
+          "sha256": "268339297b8105485deac8a53d76f5c9f6379cb6c55854e968b6db9a6905c09e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-08.png",
+          "sha256": "a6b9e6104e6da3d39c29d0a876c3d4e858973bc3926ff9b61ba3921cd66ae585"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-09.png",
+          "sha256": "9cf03366d51c2b144ece7399fd8f01ed1794e2c9874725b62c465989dc36415b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/493/card-10.png",
+          "sha256": "62022737f4b199b82622819ca0c0967d10b43e9e05d336d6083c7e880d392a9b"
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "postId": "1x0hznr",
+      "contentSha256": "317803fe9e2177419a0cbfb39bd9bfd74bea723929f020e00a68a5a152eda1c0",
+      "question": "有哪些原本体验极佳的技术，彻底被商业贪婪给毁了？",
+      "title": "商业贪婪如何毁掉曾经的好技术",
+      "summary": "商业巨头通过拆分内容、强制订阅和设置硬件壁垒，将曾经便利的工具变成了需要持续付费且体验糟糕的吸血陷阱。",
+      "tags": [
+        "认知思维",
+        "社会变迁",
+        "金钱消费",
+        "反常识",
+        "避坑指南"
+      ],
+      "answerCount": 12,
+      "cards": [
+        {
+          "index": 1,
+          "body": "谷歌搜索曾干净准确，能直接找到论坛老帖。现在第一页全是赞助商广告和垃圾推广，连顶部的生成式人工智能也常给出一个错得离谱的总结。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "家用打印机本插上就能用。现在必须下载APP并注册。只要机器芯片判定墨盒非原厂或订阅过期，就算打印纯黑白文档，机器也会直接报错罢工。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "当年流媒体是为了省心和无广告，如今片库被版权方拆得支离破碎。为了看几部剧得在四个平台来回倒腾，开销远超有线电视，还被强行塞入插播广告。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "现在的智能电视不管多高端，开机就是铺天盖地的广告。系统还会搜集收视偏好卖给中间商，后台强制推送更新把解码芯片拖得奇慢。最省心用法是断网当纯显示器。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "约会软件核心逻辑本是帮人找到伴侣并卸载。现在资本为了持续盈利，算法被改造成制造焦虑、限制曝光，通过层层付费特权把用户困在平台里持续消费。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "电子游戏从买下光盘即玩，变成了无休止的吸血。厂商引入微交易和强制联网，花全价买到的光盘里往往只有几十兆引导数据，还得联网下载80%的内容。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "几乎所有软件都在逼人按月交钱。当市场饱和后，企业为了维持增长，强行把一次性买断变成了持续吸血的订阅制。如今连打开文档、表格都要被捆绑进扣费循环。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "老式家电结构简单能用三四十年。现在的厂商非要给洗衣机、冰箱加触控屏和物联网芯片，结果主板传感器一受潮，整机就变废铁，维修成本比买新的还贵。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "3.5毫米音频口本是音质稳定、无需配对的开放标准。巨头以防水为借口砍掉它，本质是为了强迫消费者购买昂贵、续航有限且几年后电池就会老化的无线耳机。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "过去普通玩家能随心挑选硬件组装电脑。现在厂商将重心转向高利润的数据中心计算卡，导致消费级显卡价格水涨船高，攒台性能过得去的电脑都得面对夸张溢价。",
+          "sourceIndex": 12,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-00.png",
+          "sha256": "8fabed51952f7053e93a87df25a053689251a6137f7fe9042cc1508c893fecd8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-01.png",
+          "sha256": "09fbd2b45d3198ffafd2ad606ab953caacfe9bf846f3c7df342806f936957b7c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-02.png",
+          "sha256": "4bdae03481974908aade5d9f153c5202dfb654f5a97015b4976c56ca32516977"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-03.png",
+          "sha256": "16dd25f75ef50a75cc2894fd932ceebc066d71aa6e01b377f912361ca04a97fa"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-04.png",
+          "sha256": "97eadc0df921afd33729b4570bb231c357e7369d84af9f1ea4190d08dfccd47b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-05.png",
+          "sha256": "6f1148e6bd5974010041e6c528cc0ca769dbcf5f80c5d67b1e4b261006c9b1bd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-06.png",
+          "sha256": "0e5b65e88e80325e431404eb11cf84a88d440a522b178dedf8fbcd4463917c84"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-07.png",
+          "sha256": "5e71a4b3e429420c435d8a9553065770e52c45436d52cf194363461a945c983d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-08.png",
+          "sha256": "12475af98033f15e0bacefe2b2e0e51a7cc54cb006d81b41af0861eba371d907"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-09.png",
+          "sha256": "3f1644294de052e21793747ed511c344621f74203a35ad97899c0efae1a1e50d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/363/card-10.png",
+          "sha256": "24f3ed74076de8a28c1be8f24c389af74c9a351bbf99c248542b0ab5dca06cf5"
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "postId": "1wum0u8",
+      "contentSha256": "50aa090fd100ab28223fce1398ed6ac933d5f1d077bab8d2177d2f57ae3841c2",
+      "question": "去参加高中同学聚会，最让你意想不到的是什么？",
+      "title": "同学聚会的荒诞真相",
+      "summary": "聚会是残酷的人生浮世绘：风云人物滤镜破碎，被霸凌者逆袭，大家殊途同归，终究都成了普通人。",
+      "tags": [
+        "人性观察",
+        "社会变迁",
+        "离谱见闻",
+        "亲身经历",
+        "普通人故事"
+      ],
+      "answerCount": 25,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我发现自己在几年前就已经「被死亡」了。聚会上设立了未确认逝者纪念墙，我的名字赫然在列，只因我平时不用 Facebook，他们搜不到我，就自作主张觉得我肯定不在人世了。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "当年的校园风云人物现实中滤镜碎了一地。暗恋的男神变成了油腻秃顶大叔，试图搭讪时被我果断拒绝，爽快感无与伦比；当年的班花严重发福，借着醉意暗示当年的老实人：「要是当年嫁给的是你就好了」。",
+          "sourceIndex": 21,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "岁月在外貌上留下了荒诞痕迹：当年嘲笑胖子的瘦子们如今全挺着啤酒肚，留过帅气胡茬的男生大多秃顶，成天吞云吐雾的瘾君子反倒最抗老；女人们则被夸张的医美填充物占据；很多人是父母二十年前的翻版。",
+          "sourceIndex": 16,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "高中整整十二年里，有个公认的失败者，初一前天天被人霸凌，后来大家甚至无视他。结果在聚会上，他成了全场最开心、最自信的人。有人打趣说，这简直是被「霸凌成了成功人士」，回来给当年霸凌者一记耳光。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "走出小镇和留在原地的人，差距大到令人震撼。很多同学毕业后一辈子没离开过老家，整天聚在一起的还是当年的小圈子；对于那些毕业立刻远走高飞的人，哪怕只是顺路路过，在他们眼里都是混得最好的那个。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "大家最后奇迹般地殊途同归，变成了同一类人。高中时所谓的好学生、体育健将、叛逆朋克全不见了，趋同成了普通、顾家的中年人。这很可能是幸存者偏差——只有回归正轨的普通人，才有心思来参加这种聚会。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "毕业三十年聚会像看了一出人生浮世绘：当年的校霸发福，生下的孩子成了书呆子；校队健将结了多次婚；安静的孩子反而成了全场最酷的；那些刻薄姑娘拼命想打扮成青春期女儿的模样。生活果然是最大的嘲讽。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "逝去同学的数量之多令人心碎。二十五年聚会时，大家不仅惊讶于很多人当了律师，更意外的是生命的脆弱——曾经品学兼优、乖巧的女同学，竟因毒瘾孤身死在公寓里。当年的意气风发，最终抵不过命运的荒诞。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "在 1999 年美国得克萨斯州某中学，黑人和白人学生各占一半。结果到了毕业十周年聚会时，大家竟然分别组织了两个彼此独立的聚会，聚会现场被彻底按照种族割裂开来，场面荒诞而现实。",
+          "sourceIndex": 24,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "很多人直到聚会前夕才突然清醒。一开始看筹备消息觉得很期待，可真正到了要买门票订行程的时刻，热度瞬间消失。既没有怀旧的冲动，只剩下一股厌烦。原来真有人热衷于跑回过去找存在感，这着实令人震惊。",
+          "sourceIndex": 25,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-00.png",
+          "sha256": "28d7677e6d7470bef8aa3c0dce6d05a4878be38dee2d0204008a502ef5540da7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-01.png",
+          "sha256": "608fa6257cb222c70b407058c8442ac4340a3b98bdc780b731c650e7c86ee3e4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-02.png",
+          "sha256": "fa5ff95e6500de4d8889007eda9f2f92c1dd93c512efa9cc8db2b99851a2cabc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-03.png",
+          "sha256": "83a39957aefd8a5131c24ee42ef5a2d57f01fe21df3b6215dfca9b58eeafb194"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-04.png",
+          "sha256": "d226cc7a6c88feb8a3684a06326db5ac03cd8e78b87e7b82b9fe683e0121d323"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-05.png",
+          "sha256": "9ce81bea416f325a923e5502b67a45d4c28e4f298831147a49212eb917a681f2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-06.png",
+          "sha256": "026852f21f93abbab4b1c87e33d5da28083b2a3c53917202c515f5541758b4a9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-07.png",
+          "sha256": "024aff7a8c0eea3894a91fa4108524d0d578b17eff9f3e278e956eb53c2973f6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-08.png",
+          "sha256": "3a93616df4ce76b2ad1a48059db727ef68b3cdb8bf2cb21850e666401e30795d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-09.png",
+          "sha256": "855935ae16102234864b38e6be9da31b4873eff9dba0ef6e3074866eb39700eb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/201/card-10.png",
+          "sha256": "a81fad61069f758da932fc77c5ab9b04b0e6500eb9ceaa5513a64d4bee179ba9"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 523,
+      "postId": "1x4nipn",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"Generation ended without output. Gateway recovery is exhausted; this turn has failed (NATIVE_STREAM_RESET: phase=read, rst=2, frames=0, received=0B).\",\"status\":\"INVALID_ARGUMENT\"}}"
+    },
+    {
+      "id": 326,
+      "postId": "1wz5w0c",
+      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"Generation ended without output. Gateway recovery is exhausted; this turn has failed (NATIVE_STREAM_RESET: phase=read, rst=2, frames=0, received=0B).\",\"status\":\"INVALID_ARGUMENT\"}}"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-13",
+    "assets": [
+      {
+        "asset": "493-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-00.png",
+        "sha256": "ff3a47265e7058340798ecc775cc484bc1e3369bce1dc2a41df7128beb09469b"
+      },
+      {
+        "asset": "493-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-01.png",
+        "sha256": "69bef0a5b885fe24c584ccfb75173ff950c1ab93af5bd31b6936415b45225807"
+      },
+      {
+        "asset": "493-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-02.png",
+        "sha256": "53b75d0b78ecaa6eb47a5c457c32914826387f51d9d19a4a2c7a8de9aaf0b892"
+      },
+      {
+        "asset": "493-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-03.png",
+        "sha256": "5572a45eb075c7421a61865ec1b5c190676f22d851ff8b004a2717753021686b"
+      },
+      {
+        "asset": "493-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-04.png",
+        "sha256": "5674cf8f0f3decf78af1e145f40a064c29aa0138f9b7b14eec6c7156c9450f4b"
+      },
+      {
+        "asset": "493-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-05.png",
+        "sha256": "f5bae160df9bc9cec274602761876e4df237694b9e83eaae50a4045664888c21"
+      },
+      {
+        "asset": "493-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-06.png",
+        "sha256": "a8ca7994e0879e11d877b9201aa101d5a58de953f656c0c9ce35558565c551bd"
+      },
+      {
+        "asset": "493-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-07.png",
+        "sha256": "268339297b8105485deac8a53d76f5c9f6379cb6c55854e968b6db9a6905c09e"
+      },
+      {
+        "asset": "493-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-08.png",
+        "sha256": "a6b9e6104e6da3d39c29d0a876c3d4e858973bc3926ff9b61ba3921cd66ae585"
+      },
+      {
+        "asset": "493-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-09.png",
+        "sha256": "9cf03366d51c2b144ece7399fd8f01ed1794e2c9874725b62c465989dc36415b"
+      },
+      {
+        "asset": "493-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/493/card-10.png",
+        "sha256": "62022737f4b199b82622819ca0c0967d10b43e9e05d336d6083c7e880d392a9b"
+      },
+      {
+        "asset": "363-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-00.png",
+        "sha256": "8fabed51952f7053e93a87df25a053689251a6137f7fe9042cc1508c893fecd8"
+      },
+      {
+        "asset": "363-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-01.png",
+        "sha256": "09fbd2b45d3198ffafd2ad606ab953caacfe9bf846f3c7df342806f936957b7c"
+      },
+      {
+        "asset": "363-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-02.png",
+        "sha256": "4bdae03481974908aade5d9f153c5202dfb654f5a97015b4976c56ca32516977"
+      },
+      {
+        "asset": "363-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-03.png",
+        "sha256": "16dd25f75ef50a75cc2894fd932ceebc066d71aa6e01b377f912361ca04a97fa"
+      },
+      {
+        "asset": "363-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-04.png",
+        "sha256": "97eadc0df921afd33729b4570bb231c357e7369d84af9f1ea4190d08dfccd47b"
+      },
+      {
+        "asset": "363-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-05.png",
+        "sha256": "6f1148e6bd5974010041e6c528cc0ca769dbcf5f80c5d67b1e4b261006c9b1bd"
+      },
+      {
+        "asset": "363-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-06.png",
+        "sha256": "0e5b65e88e80325e431404eb11cf84a88d440a522b178dedf8fbcd4463917c84"
+      },
+      {
+        "asset": "363-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-07.png",
+        "sha256": "5e71a4b3e429420c435d8a9553065770e52c45436d52cf194363461a945c983d"
+      },
+      {
+        "asset": "363-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-08.png",
+        "sha256": "12475af98033f15e0bacefe2b2e0e51a7cc54cb006d81b41af0861eba371d907"
+      },
+      {
+        "asset": "363-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-09.png",
+        "sha256": "3f1644294de052e21793747ed511c344621f74203a35ad97899c0efae1a1e50d"
+      },
+      {
+        "asset": "363-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/363/card-10.png",
+        "sha256": "24f3ed74076de8a28c1be8f24c389af74c9a351bbf99c248542b0ab5dca06cf5"
+      },
+      {
+        "asset": "201-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-00.png",
+        "sha256": "28d7677e6d7470bef8aa3c0dce6d05a4878be38dee2d0204008a502ef5540da7"
+      },
+      {
+        "asset": "201-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-01.png",
+        "sha256": "608fa6257cb222c70b407058c8442ac4340a3b98bdc780b731c650e7c86ee3e4"
+      },
+      {
+        "asset": "201-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-02.png",
+        "sha256": "fa5ff95e6500de4d8889007eda9f2f92c1dd93c512efa9cc8db2b99851a2cabc"
+      },
+      {
+        "asset": "201-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-03.png",
+        "sha256": "83a39957aefd8a5131c24ee42ef5a2d57f01fe21df3b6215dfca9b58eeafb194"
+      },
+      {
+        "asset": "201-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-04.png",
+        "sha256": "d226cc7a6c88feb8a3684a06326db5ac03cd8e78b87e7b82b9fe683e0121d323"
+      },
+      {
+        "asset": "201-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-05.png",
+        "sha256": "9ce81bea416f325a923e5502b67a45d4c28e4f298831147a49212eb917a681f2"
+      },
+      {
+        "asset": "201-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-06.png",
+        "sha256": "026852f21f93abbab4b1c87e33d5da28083b2a3c53917202c515f5541758b4a9"
+      },
+      {
+        "asset": "201-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-07.png",
+        "sha256": "024aff7a8c0eea3894a91fa4108524d0d578b17eff9f3e278e956eb53c2973f6"
+      },
+      {
+        "asset": "201-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-08.png",
+        "sha256": "3a93616df4ce76b2ad1a48059db727ef68b3cdb8bf2cb21850e666401e30795d"
+      },
+      {
+        "asset": "201-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-09.png",
+        "sha256": "855935ae16102234864b38e6be9da31b4873eff9dba0ef6e3074866eb39700eb"
+      },
+      {
+        "asset": "201-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/201/card-10.png",
+        "sha256": "a81fad61069f758da932fc77c5ab9b04b0e6500eb9ceaa5513a64d4bee179ba9"
+      }
+    ]
+  }
+}

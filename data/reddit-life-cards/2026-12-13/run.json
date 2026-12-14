@@ -3,9 +3,9 @@
   "archiveDate": "2026-12-13",
   "target": 20,
   "readyBefore": {
-    "douyin": 0,
-    "wechat_channels": 0,
-    "wechat_mp": 10
+    "douyin": 3,
+    "wechat_channels": 3,
+    "wechat_mp": 6
   },
   "gap": 20,
   "complete": false,
@@ -382,20 +382,628 @@
           "sha256": "a81fad61069f758da932fc77c5ab9b04b0e6500eb9ceaa5513a64d4bee179ba9"
         }
       ]
-    }
-  ],
-  "failures": [
+    },
     {
       "id": 523,
       "postId": "1x4nipn",
-      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"Generation ended without output. Gateway recovery is exhausted; this turn has failed (NATIVE_STREAM_RESET: phase=read, rst=2, frames=0, received=0B).\",\"status\":\"INVALID_ARGUMENT\"}}"
+      "contentSha256": "d8e94bbaea1d4df69ea5c0f6ba2cab9746f64ca98e24e0d81d4998e32c49a5b1",
+      "question": "有哪些看似人畜无害、你后来才发现真能要命的日常事物？",
+      "title": "看似平常却真能要命的10件日常小事",
+      "summary": "隔夜米饭、混用清洁剂、拔鼻毛甚至猛灌水，这些日常小事都可能直接引发致命风险",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "健康常识",
+        "避坑指南",
+        "反常识"
+      ],
+      "answerCount": 25,
+      "cards": [
+        {
+          "index": 1,
+          "body": "把煮熟的米饭放在室温下过夜存放极易滋生蜡样芽孢杆菌。这种细菌会产生极其耐热的外毒素，即便第二天经过高温彻底翻炒也无法破坏毒素，食用后可能引发严重的急性肝肾衰竭甚至致死。",
+          "sourceIndex": 23,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "绝对不能把含次氯酸钠的氯漂白剂与任何其他家用清洁剂混合使用：与氨水混合会瞬间产生剧毒的氯胺气体；与白醋等酸性物质混合会迅速释放致命的氯气；与医用酒精混合会反应生成氯仿；与双氧水混合则会剧烈沸腾飞溅。",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "用手生拔鼻毛有致命风险。直接拔鼻毛会撕裂毛囊引发局部破损创口，而鼻部正处于面部危险三角区，该处的化脓性细菌感染若逆行进入颅内，极易引发海绵窦血栓或致命颅内感染。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "常见止痛退烧药泰诺过量极其危险，单日摄入量只要超过 4000 毫克就可能直接引发急性且往往致命的肝功能衰竭；而如果盲目改吃布洛芬，严重超量则会对肾脏造成不可逆的急性衰竭损伤。",
+          "sourceIndex": 22,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "短时间内猛灌太多水会引发急性水中毒，摧毁电解质平衡致死。国外曾办过憋尿喝水赢游戏机比赛，有参赛者因低钠血症身亡；也有家长盲目用水给腹痛孩子反复灌肠，导致体内钠离子被大量稀释而酿成惨剧。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "吸氦气气球变声极其危险。科普学者卡尔博士曾在电视直播中连吸氦气，在镜头前缺氧窒息，主持人却毫无察觉。人体只能靠二氧化碳浓度触发呼吸反射，吸入非空气气体让人在毫无憋闷感的情况下突然窒息昏迷。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "巴西坚果不能当普通零食大把连续吃，它含极高密度硒及微量钡和镭。偶尔吃两三颗没事，但长期每天吃超过十颗会诱发严重硒中毒，导致严重脱发、指甲断裂和不可逆的神经系统损伤。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "将工业清洁剂分装进饮料瓶是致命习惯。有人把浓缩洗车清洁剂装在佳得乐空瓶里，朋友酷暑下误当运动饮料喝了一大口，即便立刻吐出，口腔和黏膜吸收的剧毒化学剂仍在短时间内夺走了性命。",
+          "sourceIndex": 18,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "牙齿磕碎或严重龋齿放置不顾极易引发重症感染，细菌可能顺着颌下间隙迅速扩散，诱发致命的路德维希咽峡炎，导致咽喉部组织极度肿胀压迫气道引起窒息。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "房屋地基和地下室天然析出的氡气。这种无色无味的天然放射性气体极度普遍却隐蔽致命，长期在密闭空间内低剂量吸入是仅次于吸烟的肺癌第二大诱因，许多人直到买房做全面环境筛查时才意识到自己早已暴露其中多年。",
+          "sourceIndex": 25,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-00.png",
+          "sha256": "812e489b9395feeed710d600a24ee058410c6ca781ed669bcdce42f2ad5d3c75"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-01.png",
+          "sha256": "a3980839005f9c3944a64d4e6276d1e116ff3ffd31dcfd4ce9c1d3c844770104"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-02.png",
+          "sha256": "61fb4c1b34eaa008a2b5a942f03d375864e2482924838a5f4c5a9bbb687a0867"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-03.png",
+          "sha256": "67a6cbfee4f1b6235b028b8a23243299e7a02afc23a9f0aaa6904e73556fd12a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-04.png",
+          "sha256": "e9bb3879b9716e90a40fa632163b67b77786dea326854a4c9cec34a0992344c1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-05.png",
+          "sha256": "b21204fdc10cbac591056dafa89400a78dd9a9ef673d437e5ad21f7891a04ad0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-06.png",
+          "sha256": "e5320daa38efd1ad0ce96b7e1e65990e6da63d1bfbfef36490c268bcf59d1458"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-07.png",
+          "sha256": "4fa2fc78f4f41346224ba972a1100273477393c9b8fc9f0c9714f80b28ba453d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-08.png",
+          "sha256": "ecd8f46dde3bbc696c1d72924b1aa52a136731fc7881dc8ddac529274e17dacc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-09.png",
+          "sha256": "aedb323324d7d32732aab0b850c0e8974a371ae87aa4173977109b88a9618b08"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/523/card-10.png",
+          "sha256": "a6c6ce051fdd0d8fa1a0721674cc161cea5985e84fbd389c839b87d734bac5a2"
+        }
+      ]
     },
     {
       "id": 326,
       "postId": "1wz5w0c",
-      "error": "AI provider HTTP 400: {\"error\":{\"code\":400,\"message\":\"Generation ended without output. Gateway recovery is exhausted; this turn has failed (NATIVE_STREAM_RESET: phase=read, rst=2, frames=0, received=0B).\",\"status\":\"INVALID_ARGUMENT\"}}"
+      "contentSha256": "02849a11ca8d38843e525117bdb08e6352f75b03126a23c0d23710bac006d0f3",
+      "question": "年过四十才彻底改变人生，那些走出来的人究竟做对了什么？",
+      "title": "年过四十才改写人生，他们做对了什么",
+      "summary": "真正改写后半生的，往往是果断割舍消耗自己的人与事，再用具体行动重建日常秩序。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "职场生存",
+        "中年人生",
+        "亲身经历"
+      ],
+      "answerCount": 31,
+      "cards": [
+        {
+          "index": 1,
+          "body": "60岁得知要当爷爷时，我从585磅减到175磅，整整甩掉一头成年雄性黑熊的重量。这不仅让我能健康陪伴孙辈长大，以后孩子们想放弃时，我还能说：“你爷爷60岁都能减掉410磅，还有什么搞不定的？”",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "39岁骑行度假两周却耗尽了全年年假，让我彻底警醒。深知过了50岁就会失去摆脱雇员身份的勇气，于是我在40岁出头果断转型为独立合同工，彻底夺回了掌控假期与生活节奏的主动权。",
+          "sourceIndex": 26,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "主动逼自己走出舒适圈。人到40岁容易活在停滞的安全气泡里，大脑习惯自动驾驶并丢弃重复日常，才会觉得时间飞逝。逼自己去尝试笨拙尴尬的新鲜事，在大脑刻下新记忆书签，才能把飞快流逝的时间重新拉慢。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "甩掉常年游手好闲的前夫，出租房子搬进朋友的小阁楼，出于对天文学的热爱跨界攻读计算机科学硕士。六年之后不仅事业彻底翻盘，还邂逅了相伴超过15年的挚爱，人生迎来了丰盛回报。",
+          "sourceIndex": 28,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "彻底戒酒并全身心投入山地自行车运动。从40岁前每天猛灌十罐啤酒到彻底滴酒不沾，配合规律的健身与心理治疗，让整个人生焕然一新。",
+          "sourceIndex": 29,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "40岁重返大学校园。事实证明自己根本不笨，年轻时混日子只是因为心智未成熟，而在40岁带着清晰坚定的目标去上课、交作业，重新读书彻底颠覆并重启了后半生的职业生涯。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "获得了注意缺陷多动障碍的确诊并接受了规范治疗，外加围绝经期带来的一份独特馈赠——彻底不在乎外界评判。摆脱了深入骨髓的内疚感后，整个人轻松了许多，果断跳槽拿到了一份薪水更高、前景更好的优质职位。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "破产失去一切包括代步车，被迫每天大量步行却意外瘦了下来。体重减轻后戒掉垃圾食品，皮肤和牙齿变好，外貌与状态的改善带来了极大的职场自信，甚至有底气炒掉糟糕的老板，生活自此走上正轨。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "转为居家远程办公。这让人彻底摆脱了尔虞我诈的办公室政治——那本质上不过是穿上西装的校园小团伙霸凌，终于能够学着去爱最真实的自己，不再成天战战兢兢地揣测他人的眼色。",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "果断退出了让彼此都痛苦不堪的窒息婚姻。哪怕到了71岁的高龄，同样有人毅然做出离婚的选择，拒绝在无休止的内耗中虚度残生。",
+          "sourceIndex": 27,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-00.png",
+          "sha256": "fd4d8335602acb4361130311add54655c0a9076a64b531e50b593dab55b60256"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-01.png",
+          "sha256": "f5e6af6bd6f17352715fdbb4d02f3b891322902dc81f4fbe843e81ecfe76d7fa"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-02.png",
+          "sha256": "d127ed79153111c0a49c9d717f2a4e89fb05b568a90a69805f74ec82aa73699e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-03.png",
+          "sha256": "f832513e286472383c751f725c157513531e412efa59a491577840b5b413fd8a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-04.png",
+          "sha256": "4a590b91d36ef63842eb21eb3ea8c202e6bca2bcddc1e828e9bd9b78aa13d235"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-05.png",
+          "sha256": "8ede94079b9ace9073c40df071c078ad21f53697269c3277ff046d3bfdf30713"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-06.png",
+          "sha256": "bbc1ee5e38f8793bb00ae340b4ae7f1ba1ebf2714d2c3a6ae3528265653a3cd9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-07.png",
+          "sha256": "ce581487799658686eb0149468ad9969e313df4cda9c2a11595708a8b9780566"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-08.png",
+          "sha256": "942ed0dd7fe679c05d46acaf4e4a59c34da5a132b6168f3ba10fa596889edc9b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-09.png",
+          "sha256": "3ca53d76758108487b3471b6a049359d01082fd832a767bb6d1eb01f09d9e7bc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/326/card-10.png",
+          "sha256": "959fab19bc256e1fd4ff3a8d34ddde9eb1ab24dc43f81a5656f4bec6604d3162"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "postId": "1ws2nvx",
+      "contentSha256": "993cee4423157dbc39a4a421b815e3b17d5a4067e17081b8024f042f25f9be7f",
+      "question": "哪种食物一旦变成剩菜，你就绝对拒绝再碰？",
+      "title": "隔夜后绝对不碰的剩菜黑名单",
+      "summary": "鸡肉二次加热会氧化出纸板味，沙拉和炸物隔夜直接塌陷，但不少剩菜其实只是复热方式错了。",
+      "tags": [
+        "身心健康",
+        "人性观察",
+        "避坑指南",
+        "冷知识",
+        "生活妙招"
+      ],
+      "answerCount": 16,
+      "cards": [
+        {
+          "index": 1,
+          "body": "重新加热的鸡肉在食品科学中存在“重新加热风味”：鸡肉脂质冷藏后二次受热极易氧化，散发陈旧硬纸板或哈喇油味，让人没法做便当。奇怪的是，不加热直接啃冷炸鸡或冷鸡肉，这种怪味反而不会出现。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "拌了酱的绿叶沙拉是头号雷区，带回家冷藏到第二天就变成发黏发酸的烂泥，跟堆肥没区别。有人硬吞下剩塔可里的湿软生菜碎，几小时后恰好撞上诺如病毒上吐下泻，此后一年多想起湿烂生菜就反胃。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "泡了牛奶的谷物早餐保质期按分钟算，牛奶倒进碗里只有约一分钟最佳窗口，麦片吸水泡软口感就彻底崩塌。有人为此养成特殊习惯：每次只倒一小口牛奶吃完再倒，绝不让麦片浸泡超过十秒。",
+          "sourceIndex": 14,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "海鲜剩菜不仅易变质，复热气味也很灾难：鱼虾进办公室微波炉会引来整栋楼侧目，鱼肉还会发柴变老。而寿司、刺身隔夜冷藏后，米饭老化硬如石子，生鱼片也有食品安全顾虑，超过一天就得丢弃。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "洋葱圈彻底无法隔夜。在冰箱放一整晚后，外层香脆的面衣吸收了洋葱渗出的水汽变得软烂，轻轻一咬面衣就像脱衣服一样整整齐齐滑落，嘴里只剩一口油腻湿软的面糊和嚼不烂的温吞洋葱。",
+          "sourceIndex": 15,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "炒蛋和煎蛋隔夜是公认的口感灾难。除全熟水煮蛋或蛋沙拉外，半熟流心煎蛋、荷包蛋或美式炒蛋进冰箱后再加热，质地会变得像干瘪多孔的橡胶海绵且有怪味，只能放凉吃或碾碎扔进拉面汤吸汤。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "对饮食失调者而言，剩菜是巨大心理关卡。一名回避性/限制性摄食障碍患者表示，唯一能接受的剩菜只有手撕猪肉，因它第三天质地也几乎不变；其他食物只要温度或口感有细微偏差，立刻变成无法下咽的异物。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "邻居每周四都送来自制鸡蛋土豆沙拉，故意留着碎蛋壳称“补钙”。他被卡喉婉拒无果后，只能夜里把沙拉埋在后院土坑。直到凌晨四点看见邻居拿铲子在院里刨坑检查残渣，吓得他从此只能冲进马桶。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "不少“劣质剩菜”其实只是加热方式不对：米饭微波时盖湿厨房纸巾能恢复软糯；炸物薯条用空气炸锅中低温复热重获酥脆；汉堡冷藏前应拆分肉排酱料和面包；硬披萨微波时旁放四分之一杯水就不会干硬。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "清醒时对各种剩菜百般嫌弃，但在深夜喝醉酒的状态下，冰箱里冷冰冰的任何残羹冷炙都会变成人间美味。抓起一口剩菜垫肚子，至少能阻止你冒着危险醉驾出去买夜宵，或神志不清时开火做饭导致厨房着火。",
+          "sourceIndex": 16,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-00.png",
+          "sha256": "80616a83386eab282d49aa5c49630e807b5185493379fbdaa47aa5bae08805dc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-01.png",
+          "sha256": "354e46931ccb0ebb4aa9413b05920ee179954b34879784103bb246a62d26278b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-02.png",
+          "sha256": "5b6b68847a588c29c21fec4c684819ae1847d3bb8cfba68c022bb54362cc8835"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-03.png",
+          "sha256": "dcc47d4c33fc9c021210a3abb68bde15dcfc3ffaf46ecf9929b7f2e0021a4479"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-04.png",
+          "sha256": "6e85ad270de8bf1ed50f908c6bf9d64ec88d9088e593884164fd1c785139d4cc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-05.png",
+          "sha256": "22aeb43531e5cfeadcb5d376da39dc64af61f00034917082265cb7e58b232f02"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-06.png",
+          "sha256": "6db47b75d6de1f0063a75126cce55694f088fb33e270ad0239062cb6b1e28fd8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-07.png",
+          "sha256": "bb4de9fcbeda8a0d7ba8a2c7aa14cdf457022e0779adbd01c4ccf71c16c1cd76"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-08.png",
+          "sha256": "2cef67a883fc35f594a897ad3a857dae2ba35a55598b456a2acb576d86ace7ae"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-09.png",
+          "sha256": "2a9e897688ffe704aa0e362cd0a4ddf670cb3727a5310462675351e4b2b1e50d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/109/card-10.png",
+          "sha256": "c85159eff80d4b0774da98d60fba83e0729d3d44fe654c051c43e85ebbde5a10"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "postId": "1wsj7pr",
+      "contentSha256": "9d1756b9847608311973fc49959d4fe17cfb417c51703efa366bcca916711432",
+      "question": "有哪些东西是在人们不知不觉中悄然消失的？",
+      "title": "悄然消失的10个生活细节",
+      "summary": "数字化浪潮下，我们不仅失去了无需消费的公共空间和物品拥有权，更在算法茧房中，丢掉了深度思考能力与享受当下的心境。",
+      "tags": [
+        "认知思维",
+        "社会变迁",
+        "人性观察",
+        "亲身经历",
+        "离谱见闻"
+      ],
+      "answerCount": 19,
+      "cards": [
+        {
+          "index": 1,
+          "body": "单纯享受当下而不去拍摄记录的心境。无论遇到何种美景或温馨时刻，人们本能的第一反应总是掏出手机录像、拍照或者在社交媒体上配段解说，静静体会当下的能力已被镜头阻断。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "纯粹为了闲聊而打电话。如今发短信成了默认方式，语音通话成了冒犯。以前大家会推测对方有空打过去，现在手机时刻揣在身上，却还得先发条短信“预约”。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "随口背出几十个电话号码。在功能机和座机时代，几乎人人脑子里都能牢牢记住一二十个亲朋好友的电话；如今除了自己的号码，很多人连父母的电话都背得含糊不清。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "对实体物品的真正拥有权。以前买光盘、书、唱片，东西切实属于你；现在几乎一切都变成了订阅制，你只是花钱购买临时访问权，甚至你的使用习惯还会被搜集并卖给广告商。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "那个用来认真查资料、自由探索的旧互联网。曾经的网络是获取真实事实的去处，如今被水军爬虫和算法信息茧房攻陷。死网理论成为现实，想找个靠谱答案甚至得加上“Reddit”。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "“第三空间”。在家庭与工作场所之间，曾经有许多供人自发聚集、闲逛社交且无需强制消费的公共场所。现在这样的中间空间日益萎缩，走到哪里都伴随着消费门槛和商业规训。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "挡风玻璃上的昆虫。过去跑长途旅行，挡风玻璃和保险杠上必然糊满飞虫，如今开完全程车头却干干净净。农药和光污染让蜜蜂与飞虫急剧减少，只有在后院种本土植物才能唤回生机。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "“客观事实”作为探讨基础的地位。公共讨论正在从寻找事实过渡到将主观感受置于事实之上。很多人仅凭模糊的情绪冲动就将其宣称为“我的真相”，严肃的辨析与思辨能力正在随之退化。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "随处可见的废纸垃圾。回看 20 世纪 90 年代的城镇，街头总是被风吹散的报纸、传单和包装纸糊得乱七八糟。现在的街道看起来干净了，其实是因为纸质媒介彻底消失了。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "iPod 与独立音乐播放器。未来一代可能完全不知道“播客”为什么带个“pod”。如今播客演变成视频，能把曲库装进口袋的硬件淡出视野。买个 MP3 依然是远离网络吞噬的好办法。",
+          "sourceIndex": 2,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-00.png",
+          "sha256": "c4b9838d12d761c3cdeb47b24224dc5a418b6985387720c2866d9d376a5ba569"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-01.png",
+          "sha256": "481bcb3323a4014cf7b5a69f08e3d6d437065027cd4bc9afbaa432106f77dee9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-02.png",
+          "sha256": "fc4f223e1ba8c05b4ab893e53d603e1e6630d4edb21cb7b464143642b6afc3b9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-03.png",
+          "sha256": "13ebd9b240bf7b9fd63792048e3c5fd9c483f86380fdb77b9b45386619855a55"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-04.png",
+          "sha256": "a609fec153f2d255be17320afec7dacbe0f11691fb5439b68ab201d31aac15a7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-05.png",
+          "sha256": "838d34a2c683a5423c185dbb74f4408797391014cd1a4ffeca5ede5a74a15647"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-06.png",
+          "sha256": "f709a8f83d62eccfe1b572d0f449eb14c71231fee6a6704f517c23c995782866"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-07.png",
+          "sha256": "1b9e600432c724b92bfdca1fd2d9128c77fd106e70ab2d9608db3b4469c548ab"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-08.png",
+          "sha256": "73a32dbe373e28a4fe83b76767a718863ab4941947682009f662bc1192a7c8cf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-09.png",
+          "sha256": "7018bacdba912dcbd2ef6aa08d9d6385722a160aa5dcbb76dd148a10ac38114e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/114/card-10.png",
+          "sha256": "a6609da5360aa138a464f6cb5bf7b1eee53b5d74e564f3ae37fd9469185862c4"
+        }
+      ]
+    },
+    {
+      "id": 2338,
+      "postId": "1yjux4u",
+      "contentSha256": "52f141874c397b2765fcd9bf5dfec07f2f949e5bed4bee9743cabacc3691f94a",
+      "question": "当权威说出“不爽就滚”时，真的转身离开的人后来怎样了？",
+      "title": "当老板傲慢叫嚣“滚”时",
+      "summary": "当有能力的员工离职，傲慢的管理者往往会失去业务支柱，面临团队瘫痪甚至公司倒闭的惨痛后果。",
+      "tags": [
+        "职场生存",
+        "人性观察",
+        "从业者爆料",
+        "离谱见闻"
+      ],
+      "answerCount": 26,
+      "cards": [
+        {
+          "index": 1,
+          "body": "公司宣布强制回办公室，我拒绝。后来公司裁员，经理们因削减开支拿奖金。但核心技术人员离职导致软件瘫痪，外包团队搞不定，最终公司裁掉所有高管，系统也被彻底更换。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "餐厅经理当众贬低我并威胁“还想干吗”。我直接脱下钥匙链丢给他，他瞬间变脸，因为他意识到必须自己顶班。一周后，餐厅大部分服务员和两名厨师也随我离职了。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "部门经理维护毫无能力的“宠儿”并羞辱团队，说“不爽就走人”。我们四人立刻离职。半年后，那个经理和她的“宠儿”因在办公室乱搞被抓。我们在同行处找到了薪资福利更好的工作。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "我是专业救火人员，专门被调派到搞砸的设施里。当经理拒绝我的策略并命令我“去搬运卡车”时，我直接离职。由于我是临时调派，我撤销了所有提高效率的配置，导致他们之后的区域会议彻底乱套。",
+          "sourceIndex": 22,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "我曾管理一家披萨店，新老板想让儿子接手并解雇我，但还想让我帮忙过渡。我锁上店门，把钥匙塞进投递口再也没回去。他是唯一掌握供应商信息的人，最后因无法供应学校合同，不仅合同丢了，店也倒闭了。",
+          "sourceIndex": 15,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "老板曾对我说“如果你不喜欢公司运作方式，自己去开一家”。于是我照做了。那是2013年，直到现在我依然在为自己工作。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "在出版社的朋友，因老板是吸毒混蛋，在收到威胁后，她不仅自己辞职，还在离开前告诉年轻同事生活不该如此，结果带走了三分之一的团队成员。",
+          "sourceIndex": 20,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "某年轻经理因自己失误咒骂并羞辱我，还威胁说能替换我。我直接转身收拾东西离开。事后调查显示，该经理因管理不当被调离管理岗位。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "15岁在便利店打工，老板长期虐待员工，那天他说“不爽就滚”。我当即走人，后来还找到了新工作。他打电话试图以扣薪威胁我回去，我拒绝了，看着那家店几年后倒闭，感觉非常好。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "我被强行安排夜班，主管威胁如果不去就永不录用。我淡定回道：“这是我辞职了是吗？”后挂了电话。后来主管竟打电话问我能否回来工作，我拒绝了，掌控感非常爽。",
+          "sourceIndex": 3,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-00.png",
+          "sha256": "ac9c2cd53d888e680a8ea35a6e91ae6e974419f3b95c36a94e7b504938faef3d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-01.png",
+          "sha256": "1be83f6696d9e60efa43b31df793afd546e321b51ebc60a6f566dddc8e344f0f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-02.png",
+          "sha256": "27a4be247b7deb35af9cfe88e76fbc0ecfd75ed6fcecd1d8a07945805b15aa0f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-03.png",
+          "sha256": "6c3d45d07c80b9ad7c3fe960d0b98ec243bc55a9a7b239e4e2742b87c827e375"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-04.png",
+          "sha256": "6c40d68a974022327d38973fc351bb16beca42a1d04643609c438e7bcd9baedf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-05.png",
+          "sha256": "b2d147e3289336fc89a55a9c58c22474ea6e53f587a5ff01bb12223c2a26c571"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-06.png",
+          "sha256": "7d73a30e0360377de2f69bf1cd99867e87e8fce76f2e05884c5015abcaab2d1d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-07.png",
+          "sha256": "6b574989da9d2ad7dde24028942f371b24dd39c2516b79585f055d9b2d419902"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-08.png",
+          "sha256": "4ed22f29aa4e2b0e6aa13e2fad7b63f8a1590dc88ecbd1fe1a8a053287cfa790"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-09.png",
+          "sha256": "c34fdc4c753a8f089616b35b8e7b1ca15cf4f826433330f849fd0efb37df64ce"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-13/2338/card-10.png",
+          "sha256": "0ae1d226f9f781b9eb9c01ec0dea327e1fe6230e7012e9463239ce9cbd0b4158"
+        }
+      ]
     }
   ],
+  "failures": [],
   "release": {
     "tag": "reddit-life-cards-2026-12-13",
     "assets": [
@@ -563,6 +1171,281 @@
         "asset": "201-card-10.png",
         "path": "data/reddit-life-cards/2026-12-13/201/card-10.png",
         "sha256": "a81fad61069f758da932fc77c5ab9b04b0e6500eb9ceaa5513a64d4bee179ba9"
+      },
+      {
+        "asset": "523-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-00.png",
+        "sha256": "812e489b9395feeed710d600a24ee058410c6ca781ed669bcdce42f2ad5d3c75"
+      },
+      {
+        "asset": "523-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-01.png",
+        "sha256": "a3980839005f9c3944a64d4e6276d1e116ff3ffd31dcfd4ce9c1d3c844770104"
+      },
+      {
+        "asset": "523-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-02.png",
+        "sha256": "61fb4c1b34eaa008a2b5a942f03d375864e2482924838a5f4c5a9bbb687a0867"
+      },
+      {
+        "asset": "523-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-03.png",
+        "sha256": "67a6cbfee4f1b6235b028b8a23243299e7a02afc23a9f0aaa6904e73556fd12a"
+      },
+      {
+        "asset": "523-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-04.png",
+        "sha256": "e9bb3879b9716e90a40fa632163b67b77786dea326854a4c9cec34a0992344c1"
+      },
+      {
+        "asset": "523-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-05.png",
+        "sha256": "b21204fdc10cbac591056dafa89400a78dd9a9ef673d437e5ad21f7891a04ad0"
+      },
+      {
+        "asset": "523-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-06.png",
+        "sha256": "e5320daa38efd1ad0ce96b7e1e65990e6da63d1bfbfef36490c268bcf59d1458"
+      },
+      {
+        "asset": "523-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-07.png",
+        "sha256": "4fa2fc78f4f41346224ba972a1100273477393c9b8fc9f0c9714f80b28ba453d"
+      },
+      {
+        "asset": "523-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-08.png",
+        "sha256": "ecd8f46dde3bbc696c1d72924b1aa52a136731fc7881dc8ddac529274e17dacc"
+      },
+      {
+        "asset": "523-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-09.png",
+        "sha256": "aedb323324d7d32732aab0b850c0e8974a371ae87aa4173977109b88a9618b08"
+      },
+      {
+        "asset": "523-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/523/card-10.png",
+        "sha256": "a6c6ce051fdd0d8fa1a0721674cc161cea5985e84fbd389c839b87d734bac5a2"
+      },
+      {
+        "asset": "326-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-00.png",
+        "sha256": "fd4d8335602acb4361130311add54655c0a9076a64b531e50b593dab55b60256"
+      },
+      {
+        "asset": "326-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-01.png",
+        "sha256": "f5e6af6bd6f17352715fdbb4d02f3b891322902dc81f4fbe843e81ecfe76d7fa"
+      },
+      {
+        "asset": "326-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-02.png",
+        "sha256": "d127ed79153111c0a49c9d717f2a4e89fb05b568a90a69805f74ec82aa73699e"
+      },
+      {
+        "asset": "326-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-03.png",
+        "sha256": "f832513e286472383c751f725c157513531e412efa59a491577840b5b413fd8a"
+      },
+      {
+        "asset": "326-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-04.png",
+        "sha256": "4a590b91d36ef63842eb21eb3ea8c202e6bca2bcddc1e828e9bd9b78aa13d235"
+      },
+      {
+        "asset": "326-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-05.png",
+        "sha256": "8ede94079b9ace9073c40df071c078ad21f53697269c3277ff046d3bfdf30713"
+      },
+      {
+        "asset": "326-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-06.png",
+        "sha256": "bbc1ee5e38f8793bb00ae340b4ae7f1ba1ebf2714d2c3a6ae3528265653a3cd9"
+      },
+      {
+        "asset": "326-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-07.png",
+        "sha256": "ce581487799658686eb0149468ad9969e313df4cda9c2a11595708a8b9780566"
+      },
+      {
+        "asset": "326-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-08.png",
+        "sha256": "942ed0dd7fe679c05d46acaf4e4a59c34da5a132b6168f3ba10fa596889edc9b"
+      },
+      {
+        "asset": "326-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-09.png",
+        "sha256": "3ca53d76758108487b3471b6a049359d01082fd832a767bb6d1eb01f09d9e7bc"
+      },
+      {
+        "asset": "326-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/326/card-10.png",
+        "sha256": "959fab19bc256e1fd4ff3a8d34ddde9eb1ab24dc43f81a5656f4bec6604d3162"
+      },
+      {
+        "asset": "109-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-00.png",
+        "sha256": "80616a83386eab282d49aa5c49630e807b5185493379fbdaa47aa5bae08805dc"
+      },
+      {
+        "asset": "109-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-01.png",
+        "sha256": "354e46931ccb0ebb4aa9413b05920ee179954b34879784103bb246a62d26278b"
+      },
+      {
+        "asset": "109-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-02.png",
+        "sha256": "5b6b68847a588c29c21fec4c684819ae1847d3bb8cfba68c022bb54362cc8835"
+      },
+      {
+        "asset": "109-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-03.png",
+        "sha256": "dcc47d4c33fc9c021210a3abb68bde15dcfc3ffaf46ecf9929b7f2e0021a4479"
+      },
+      {
+        "asset": "109-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-04.png",
+        "sha256": "6e85ad270de8bf1ed50f908c6bf9d64ec88d9088e593884164fd1c785139d4cc"
+      },
+      {
+        "asset": "109-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-05.png",
+        "sha256": "22aeb43531e5cfeadcb5d376da39dc64af61f00034917082265cb7e58b232f02"
+      },
+      {
+        "asset": "109-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-06.png",
+        "sha256": "6db47b75d6de1f0063a75126cce55694f088fb33e270ad0239062cb6b1e28fd8"
+      },
+      {
+        "asset": "109-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-07.png",
+        "sha256": "bb4de9fcbeda8a0d7ba8a2c7aa14cdf457022e0779adbd01c4ccf71c16c1cd76"
+      },
+      {
+        "asset": "109-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-08.png",
+        "sha256": "2cef67a883fc35f594a897ad3a857dae2ba35a55598b456a2acb576d86ace7ae"
+      },
+      {
+        "asset": "109-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-09.png",
+        "sha256": "2a9e897688ffe704aa0e362cd0a4ddf670cb3727a5310462675351e4b2b1e50d"
+      },
+      {
+        "asset": "109-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/109/card-10.png",
+        "sha256": "c85159eff80d4b0774da98d60fba83e0729d3d44fe654c051c43e85ebbde5a10"
+      },
+      {
+        "asset": "114-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-00.png",
+        "sha256": "c4b9838d12d761c3cdeb47b24224dc5a418b6985387720c2866d9d376a5ba569"
+      },
+      {
+        "asset": "114-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-01.png",
+        "sha256": "481bcb3323a4014cf7b5a69f08e3d6d437065027cd4bc9afbaa432106f77dee9"
+      },
+      {
+        "asset": "114-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-02.png",
+        "sha256": "fc4f223e1ba8c05b4ab893e53d603e1e6630d4edb21cb7b464143642b6afc3b9"
+      },
+      {
+        "asset": "114-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-03.png",
+        "sha256": "13ebd9b240bf7b9fd63792048e3c5fd9c483f86380fdb77b9b45386619855a55"
+      },
+      {
+        "asset": "114-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-04.png",
+        "sha256": "a609fec153f2d255be17320afec7dacbe0f11691fb5439b68ab201d31aac15a7"
+      },
+      {
+        "asset": "114-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-05.png",
+        "sha256": "838d34a2c683a5423c185dbb74f4408797391014cd1a4ffeca5ede5a74a15647"
+      },
+      {
+        "asset": "114-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-06.png",
+        "sha256": "f709a8f83d62eccfe1b572d0f449eb14c71231fee6a6704f517c23c995782866"
+      },
+      {
+        "asset": "114-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-07.png",
+        "sha256": "1b9e600432c724b92bfdca1fd2d9128c77fd106e70ab2d9608db3b4469c548ab"
+      },
+      {
+        "asset": "114-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-08.png",
+        "sha256": "73a32dbe373e28a4fe83b76767a718863ab4941947682009f662bc1192a7c8cf"
+      },
+      {
+        "asset": "114-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-09.png",
+        "sha256": "7018bacdba912dcbd2ef6aa08d9d6385722a160aa5dcbb76dd148a10ac38114e"
+      },
+      {
+        "asset": "114-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/114/card-10.png",
+        "sha256": "a6609da5360aa138a464f6cb5bf7b1eee53b5d74e564f3ae37fd9469185862c4"
+      },
+      {
+        "asset": "2338-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-00.png",
+        "sha256": "ac9c2cd53d888e680a8ea35a6e91ae6e974419f3b95c36a94e7b504938faef3d"
+      },
+      {
+        "asset": "2338-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-01.png",
+        "sha256": "1be83f6696d9e60efa43b31df793afd546e321b51ebc60a6f566dddc8e344f0f"
+      },
+      {
+        "asset": "2338-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-02.png",
+        "sha256": "27a4be247b7deb35af9cfe88e76fbc0ecfd75ed6fcecd1d8a07945805b15aa0f"
+      },
+      {
+        "asset": "2338-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-03.png",
+        "sha256": "6c3d45d07c80b9ad7c3fe960d0b98ec243bc55a9a7b239e4e2742b87c827e375"
+      },
+      {
+        "asset": "2338-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-04.png",
+        "sha256": "6c40d68a974022327d38973fc351bb16beca42a1d04643609c438e7bcd9baedf"
+      },
+      {
+        "asset": "2338-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-05.png",
+        "sha256": "b2d147e3289336fc89a55a9c58c22474ea6e53f587a5ff01bb12223c2a26c571"
+      },
+      {
+        "asset": "2338-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-06.png",
+        "sha256": "7d73a30e0360377de2f69bf1cd99867e87e8fce76f2e05884c5015abcaab2d1d"
+      },
+      {
+        "asset": "2338-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-07.png",
+        "sha256": "6b574989da9d2ad7dde24028942f371b24dd39c2516b79585f055d9b2d419902"
+      },
+      {
+        "asset": "2338-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-08.png",
+        "sha256": "4ed22f29aa4e2b0e6aa13e2fad7b63f8a1590dc88ecbd1fe1a8a053287cfa790"
+      },
+      {
+        "asset": "2338-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-09.png",
+        "sha256": "c34fdc4c753a8f089616b35b8e7b1ca15cf4f826433330f849fd0efb37df64ce"
+      },
+      {
+        "asset": "2338-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-13/2338/card-10.png",
+        "sha256": "0ae1d226f9f781b9eb9c01ec0dea327e1fe6230e7012e9463239ce9cbd0b4158"
       }
     ]
   }

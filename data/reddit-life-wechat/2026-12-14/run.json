@@ -1,0 +1,37 @@
+{
+  "version": 6,
+  "archiveDate": "2026-12-14",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "3e1d502465780ef2a091678f00fb0c13fe91df2f",
+    "workflowRun": "49490685190",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-12-14-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-12-14/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 3,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 2,
+        "score": 92,
+        "reason": "极易引发中国读者强烈共鸣，把车当作下班后躲避家庭与工作压力、消化情绪的私人避风港具有极高长尾价值，且回答故事具体生动、无理解门槛或地区依赖。"
+      },
+      {
+        "rank": 1,
+        "score": 78,
+        "reason": "以AI冲击下蓝领手艺与IT程序员的真实处境对比为核心，多行业一线从业者的正反细节生动且切中大众就业焦虑，虽部分高薪工会与化粪池案例偏美国国情，但整体观察跨文化通用且极具传播共鸣。"
+      },
+      {
+        "rank": 3,
+        "score": 66,
+        "reason": "题目极具生活趣味与长尾价值，用食物当蘸酱“搬运工”的吃货调侃生动好懂；但多条代表回答密集涉及美国本土快餐品牌及西式冷门酱料与食材，对中国大众读者有一定文化隔阂，削弱了直接共鸣。"
+      }
+    ]
+  },
+  "posts": []
+}

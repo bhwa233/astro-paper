@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-14",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 8,
+    "wechat_channels": 8,
+    "wechat_mp": 4
+  },
+  "gap": 16,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 2430,
+      "postId": "1yl2fcc",
+      "contentSha256": "20e0202e84874d56401cb2260dd241f9635ab6d00ffa68052303d341bda29bfe",
+      "question": "在停车场里一坐就是好几个小时的人，你们在车里到底在干嘛？",
+      "title": "停好车却迟迟不下车的人在干嘛",
+      "summary": "有人为逃避家庭琐事或隐瞒失业，也有人靠它缓冲焦虑、外勤歇脚甚至蹭网打游戏。",
+      "tags": [
+        "人性观察",
+        "身心健康",
+        "家庭关系",
+        "普通人故事"
+      ],
+      "answerCount": 48,
+      "cards": [
+        {
+          "index": 1,
+          "body": "不敢告诉家人自己被解雇了，只能每天准点出门，在停车场耗着假装还在正常上班。不过过来人都劝早点坦白，因为拖得越久家人越难受，到时候大家对撒谎隐瞒的愤怒往往会比对失业本身大得多。",
+          "sourceIndex": 15,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "以前当警察时，偶尔会接到公园或商业停车场有车辆逗留的报警。出警过去一问，对方多半是想找个安静地方躲开烦人的配偶或家人——虽然在公园的停车位上停车也能被人举报逗留，实在令人无语。",
+          "sourceIndex": 22,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "车有时是唯一安静、恒温、没人找你有事的空间，还能痛快睡个午觉。有些房子住的成年人比卧室还多，晚上很多人只能待在车里。工作逃避家里，家里逃避工作，到头来只有车最懂自己。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "独自坐在驾驶座时，对眼前这个小环境拥有完全的掌控权，无论有没有理由，随时一脚油门就能立刻去往别处；更重要的是，在车里谁也碰不到你——在街头、公交或地铁上，陌生人随时都可能靠近甚至碰触到你。",
+          "sourceIndex": 43,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "妻子高产又顾家，但永远像「油门踩到底、没有刹车」一样连轴转，一进家门就别想躺下休息，总有干不完的家务等着。为了喘口气，甚至主动申请加班和周末上班——家里的活比正经工作还累。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "本身属于神经多样性群体，很难在工作和生活间顺畅切换，下班后大脑需要先放空解压再回家。以前做心理治疗时，也常在咨询后坐车里待很久或给朋友打电话梳理思绪，既把车当作「第三空间」，也确保情绪稳定再上路。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "比起一坐好几小时的，那些提前到目的地却在车里多坐 20 分钟的人，往往是因为有严重的迟到焦虑。他们总是提前 20 分钟反推路线并预留找车位的时间，结果十有八九顺利停好车，只好在里面干坐着。",
+          "sourceIndex": 16,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "身为跑外勤的供应商代表，平时需要开车到辖区各家门店提供销售支持。既然不是客户公司的正式员工，跑去人家的员工休息室坐着实在太尴尬，只能在自己车里休息。",
+          "sourceIndex": 47,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "蹭附近商家的免费 Wi-Fi 办公，甚至附近的 Arby's 快餐店提供上下行对等的 100Mbps 宽带，延迟低到可以直接坐在车里玩云游戏。",
+          "sourceIndex": 23,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "住酒店时曾看到旁边停车场老有几辆车停在那儿不动，一度跟丈夫断言那些人绝对是毒贩，直到后来凑近看清了车上的 Uber 贴纸——不过平心而论，这简直是毒贩最完美的掩护。",
+          "sourceIndex": 48,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-00.png",
+          "sha256": "440165a395890d849dc88660d004aafb15f72263353e0b50a4d87c0ef2cdf69a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-01.png",
+          "sha256": "206cb0b597079ea518711b9022692952e0753373c533d614fde6eaa1a9d0f2af"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-02.png",
+          "sha256": "28c557a91f5aea906013f4bc9337c5eea743e684bb76ed4a1b5c55122293eff0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-03.png",
+          "sha256": "14c82e055f17d1eaf4c75c2e320b2172b684585ffdd0490d81a2280bd71adc53"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-04.png",
+          "sha256": "beaae1fc5dd4d6b836b205e55ab7c88bb47927474b05144ee62a373cbdeb9268"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-05.png",
+          "sha256": "1e9d2b8f28640f8d9ed07538e3de91e09f9e1c1629cedba944240e4ff1582afe"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-06.png",
+          "sha256": "7c25e00d2c02b2a5eb760f62439515136e940af636cdbc37eff5bb3901587193"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-07.png",
+          "sha256": "c703646c38189f8fd758f6e4344558b3d5a17e093a123e2cd111d967c02edb40"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-08.png",
+          "sha256": "d891cc196cc7de7393ba8a086400e217c3b87fbe7b9ef0ddba6bd37f60fbacc2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-09.png",
+          "sha256": "a94476728cf1b8932907d0b8601bae4bce8f31119d05d3bcc00c4e27b14ec8dd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2430/card-10.png",
+          "sha256": "aa8d4039633e82814d18837285db0548734d727c0516d9757b4b87dcdf237bfb"
+        }
+      ]
+    },
+    {
+      "id": 2340,
+      "postId": "1yk1fjx",
+      "contentSha256": "c73f09d9638073bb17f063576358b402ee259b48fa374261aa98a38fcfa6196b",
+      "question": "那些曾经的高中“天才”学霸，后来都过得怎么样了？",
+      "title": "高中“天才”学霸，后来去哪了",
+      "summary": "他们多数脱离了世俗定义的成功轨道，有人转行追求生活平衡，也有人在光环压力下走过弯路",
+      "tags": [
+        "人性观察",
+        "职场生存",
+        "普通人故事",
+        "意想不到",
+        "反常识"
+      ],
+      "answerCount": 10,
+      "cards": [
+        {
+          "index": 1,
+          "body": "一位原本极其优秀的女同学在摆脱家庭压力后选择了去做脱衣舞娘，她不仅借此偿还了大学债务，还利用这段时间的经济独立完成了学业，并表示对这段选择感到无悔，认为这是当时最有效的生存手段。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "也有人选择彻底脱离学术光环。比如一位去康奈尔大学读博的高材生，毕业后放弃了一切去当了伐木工，反倒过上了更加简单快乐的生活。这让人意识到，世俗眼中的“光环”和高薪并非衡量人生成功的唯一标准。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "艺术道路同样充满光彩。一位高中时期考入麻省理工学院的学霸，为了追逐芭蕾舞梦放弃入学，后来在旧金山芭蕾舞团担任重要角色，在艺术领域实现了自我价值。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "很多人发现班里最聪明的同学竟然选择了当牙医。他们认为这是最明智的职业规划，不仅收入可观，还避开了夜班、周末和突发急诊的压力，实现了极佳的工作与生活平衡。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "职业选择多种多样，有的深耕科研，成为美国国家航空航天局的科学家或儿科心脏病学家；有的转行做野生动物纪录片编辑，为国家地理制作节目；也有人成为钢琴家，为知名音乐家温顿·马萨利斯伴奏。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "一位曾经的天才选择管理连锁餐厅并住在偏远地区，通过减少工作时长来最大化陪伴家人和发展个人兴趣的时间，他认为这就是自己想要的幸福，尽管在外人看来这种职位可能显得辛苦且报酬一般。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "有的学霸在经历精神崩溃后，过了一段类似隐居的生活，从事夜班清洁工作；而有的在高中时并未表现出极致耀眼，后来却通过不断努力成为成功的企业首席运营官或军队高级军官。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "还有同学曾因“聪明”陷入迷茫，有人抗拒“书呆子”标签而过度派对，深陷药物或酒精依赖，花多年才重回正轨。智商高不代表不走弯路，过早被贴标签反而让人承受更多心理压力。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "也有令人心碎的悲剧。一位天才双胞胎兄弟在攻读核物理博士期间不幸罹患癌症，年仅29岁便英年早逝，令人痛惜人生轨迹的不可预测，也让那段岁月成为永远无法被弥补的遗憾。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "许多人最终发现，成年后的生活往往与当年的预测大相径庭。有些人早已彻底断联，专注于当下的平淡生活，不再执着于“天才”头衔。这种从精英光环回归普通人的过程，往往是大多数人必经的洗礼。",
+          "sourceIndex": 10,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-00.png",
+          "sha256": "e9c8f6fe3ddb93e21315ab9048d12292c793eaa73eb7a472bffb3398a14b366d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-01.png",
+          "sha256": "a322cf7b598ecb1da91c27e625072ce73271bd7504af82ce936e89e8bdb81310"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-02.png",
+          "sha256": "e5f9398d436b97b061763aa4b9065afcf56872c3a1b50e8fdc71de79916b3407"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-03.png",
+          "sha256": "2012bf95e429e93fb6cb027d869406acd79b647caf783fab12e3643d33b87558"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-04.png",
+          "sha256": "7456bce5a2a24bce42c7457b4a61bd5ac3ab598ca673f06ce11a64b867c5ab74"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-05.png",
+          "sha256": "1062290cd99d27df1ab804014bde879d3dd0802942b9caf6f9fe9754f22e2a81"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-06.png",
+          "sha256": "998b1cea55f82594bb5327947402d2467427769a7e743adfef855636c7ac7f76"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-07.png",
+          "sha256": "6590dd59deea48a10fc5debcfa8718b1ccfd6e32a4a92f7f01e60d4ecc2fe831"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-08.png",
+          "sha256": "d788babac479822ee71f61181192012fbd7befd0cc0e0850dae301691a5dab1a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-09.png",
+          "sha256": "3cc7c4135a754fedc171c7973f70305bfec2bfe37c0ca2bbfb8504f2aa1efb37"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2340/card-10.png",
+          "sha256": "80422b8bb0aed13f22efc5c30c496991926849a022c650020efcc94e1513d821"
+        }
+      ]
+    },
+    {
+      "id": 2308,
+      "postId": "1yj5szl",
+      "contentSha256": "0193cf4b64b5af65b4de183c62064b16b1d4a0d36bde2036e754d9767f8a190a",
+      "question": "你见过最离谱的直升机式育儿是什么样的？",
+      "title": "这些家长的控制欲，管到四十八岁还不休",
+      "summary": "过度控制的父母不仅在子女成年后包办求职、医疗与交友，甚至把手伸进军营、法庭和大学课堂。",
+      "tags": [
+        "家庭关系",
+        "人性观察",
+        "离谱见闻",
+        "亲身经历"
+      ],
+      "answerCount": 61,
+      "cards": [
+        {
+          "index": 1,
+          "body": "大学新生搬宿舍时，有个富家子弟把滑雪板忘在家里。当我正从旧车往宿舍搬冰箱时，他爸爸居然开着一架真正的直升机直接降落在校园草坪上，只为了把滑雪板送过来。这完全违法，但结果只是校长在电话里骂了他一顿。",
+          "sourceIndex": 20,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "在人力资源部工作，最离谱是有位妈妈打电话要求给她的“孩子”——一个四十八岁的男人——重做药检，因为他几乎所有毒品项目都呈阳性。她理直气壮地说：“我需要他找份工作搬出我家，入职表格我都替他填好了。”",
+          "sourceIndex": 29,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "在非营利托儿所工作时，有个妈妈要求工作人员必须只用她自带的奶瓶喂她完全正常的五岁儿子，还不准训练他自主如厕，理由是“她的宝宝还没准备好”。管理层解释无果后，最后只能把这事转交给了社工。",
+          "sourceIndex": 27,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "在海军新兵训练营，一名新兵的妈妈寄来白噪音机和写满她“宝贝儿子”生活偏好的清单。结果教官们反而同情起他来，对他说：“没事了，你现在安全了，她再也没法阉割你的男子气概了。”",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "见过一位母亲在女儿刑事庭审时硬要坐被告席旁，被法警拦下后居然在旁听席高喊异议。后来女儿缓刑期每次报到她都跟着抢答风险评估表，直到女儿冰毒检测呈阳性她大吼妨碍处理，我警告要按妨碍公务处理才逼她闭嘴。",
+          "sourceIndex": 17,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "作为医护人员，我遇到过二十岁自带医保的病人和妈妈来就诊。妈妈不仅插嘴决定治疗方案、按自己日程约复诊，甚至直接代签手术知情同意书。我们好不容易让成年病人自己签字，妈妈还因签名不算数而大发雷霆。",
+          "sourceIndex": 25,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "我是学院院长，见过最疯狂的妈妈整天用Life360盯儿子。只要定位不在教室，她每天打两三次电话让学业顾问去查岗，甚至要求早八点半去宿舍叫起床，周日早七点还连环打顾问私人手机听“情况汇报”。",
+          "sourceIndex": 58,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "布鲁克林有个叫Eli Mbazbaz的惯犯，超速吃了几千张罚单，他父母前前后后掏了七万二千美元帮他摆平。他妈妈替他辩护说：“他还是个十几岁的青少年！他需要去各种地方啊！”——可这个男人已经三十二岁了。",
+          "sourceIndex": 37,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "我38岁男同事和父母同住，他父母不准他跟不认识的女性来往。他提到休息日要来找已婚的我玩，父母立刻盘问他有没有得到我丈夫的许可，甚至要求先拿一张三人吃晚饭的合照，才准我和他来往——偏偏我丈夫上夜班。",
+          "sourceIndex": 59,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "曾见过一个十九二十岁的男生，他妈妈为了陪他，干脆和他报了同一门大一基础西班牙语课。上课时她不停地替儿子整理衣领、忙前忙后，对西班牙语本身毫无兴趣，而那个男生也完全不介意。",
+          "sourceIndex": 60,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-00.png",
+          "sha256": "eadffcf61dc6a3af44fc783bf1259132911f1cd22161fca6193d6065d5df7907"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-01.png",
+          "sha256": "acdb573d0534314db8ba9e843780850780952a11f2c5399b14cac9dad0f6afad"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-02.png",
+          "sha256": "bae75ac1d55f603949f4e8cbdd019dfd78cd7f6a9de50496210a1424d889fbea"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-03.png",
+          "sha256": "1d09272c9381ecb74e8773d902c39b901cd0b0453f89e850094a1d73eae531a0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-04.png",
+          "sha256": "158998fecd071509d67d338eb07a2c51f0eca34a1c5176cc7156bc7ac02f98d7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-05.png",
+          "sha256": "307c9663c6aa62c788ea03a87fb4588d169fd10ef8be89da7bddee9f300579af"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-06.png",
+          "sha256": "30cb7177845da3dda459ee64f2846fe57d06df819003f2ba7545468a63b1a2f4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-07.png",
+          "sha256": "fc487ae7ce07fa442223159b7944fbe8d4bd2c28e7a862588a2f3679889666ae"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-08.png",
+          "sha256": "3ac0705d12a9b6b4e68a7dbc17c8a6437d18b8417eef77cbc4c8f14a480d32d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-09.png",
+          "sha256": "6f40a7616ffc84043dcc52f2b269e38ab032f67d65c11915dde910d6dfc3b3da"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2308/card-10.png",
+          "sha256": "df8ece6c5e9f43c5cb4491abe555761fb690b246ba91718be60f4e560331940b"
+        }
+      ]
+    },
+    {
+      "id": 2310,
+      "postId": "1yjfj5v",
+      "contentSha256": "81271b82fba07a794cf609e361f69fd27b91148694759dc307f370bdba5276c1",
+      "question": "百合对猫致命，还有哪些人们可能不知道的东西会伤害动物？",
+      "title": "除了百合，这些日常物也会要了宠物的命",
+      "summary": "生发水、无糖口香糖、不粘锅和止痛药等常见日常物，微量接触就可能让猫狗或鸟类致命。",
+      "tags": [
+        "家庭关系",
+        "身心健康",
+        "避坑指南",
+        "冷知识",
+        "健康常识"
+      ],
+      "answerCount": 37,
+      "cards": [
+        {
+          "index": 1,
+          "body": "外用米诺地尔生发水对猫狗剧毒，尤其是猫，我就因此失去过一只猫。极少量也会导致血压骤降、心律异常甚至心肺衰竭。涂完务必洗手，别让猫进浴室，更别让它靠近你的头、枕头或床单，沾到毛再舔也会出事。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "木糖醇对狗致命，常见于无糖口香糖、糖果甚至花生酱和牙膏里，有时写成桦树糖。极少量就能在一小时内让狗血糖骤降并摧毁肝脏，我家的拉布拉多和金毛都曾误食口香糖险些丧命，金毛输血三次才救回。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "在养鸟的家里用不粘锅会致命。含聚四氟乙烯等涂层的锅具加热后会释放毒气，在厨房烧糊一个锅，哪怕鸟在房子另一头也相当于进入倒计时，太多宠物鸟就因主人开烤箱自清洁而丧命。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "布洛芬对狗有毒，它们需要专用抗炎药，对猫也同样致命。我最喜欢的一只网红猫就是因为药瓶打翻，在短短一秒内误食了几颗布洛芬而去世的，让人心碎。",
+          "sourceIndex": 27,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "雌激素凝胶对猫致命，尤其是公猫，但医生当时没提醒我。我曾因产后用雌激素软膏修复皮肤却不知风险，导致上一只猫疑似因此猝死。涂抹凝胶或贴片后至少六小时内别让宠物接触，碰宠物前务必彻底洗手。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "喜马拉雅盐灯也是个隐形杀手，宠物很喜欢去舔它，最后会导致严重的盐中毒。",
+          "sourceIndex": 36,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "很多精油对猫有剧毒，连吸入都会致命，哪怕宣称天然安全的猫用跳蚤药或洗发水里也常含茶树油。茶树油常见于香薰机、护肤品和偏方中，对家里几乎所有小动物和鸟类都剧毒，绝对不能在有猫的环境里使用。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "除了葡萄和葡萄干，烘焙用的塔塔粉对狗也常常致命，元凶都是里面的酒石酸，会直接导致肾衰竭。",
+          "sourceIndex": 35,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "苏铁是另一个巨大隐患，它在市面上常被当作“迷你棕榈树”或室内盆栽售卖，很多人根本不知道它从根到叶再到种子——尤其是种子——全株都对猫和狗有剧毒。",
+          "sourceIndex": 22,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "养鸟一定要让它们远离笔记本电脑等带铰链的物品，曾有虎皮鹦鹉走过去结果脚趾卡进电脑铰链，鸟脚趾太细小极易夹伤。兽医也提到，他们常接诊在自动扶梯上脚趾被卷进出入口、甚至被迫截肢的狗。",
+          "sourceIndex": 24,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-00.png",
+          "sha256": "138a532597645304f3241ddefbd26805ab293bb1caea4ac7933454e385826651"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-01.png",
+          "sha256": "f5b2c754cb96e5eeacf63367f254a4d1c5dff4a861626477a44c6edca4ccef34"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-02.png",
+          "sha256": "ce0edb86cff455bbbd76f5255f7ef7027e1d2f5ac0d39c168426aadf30a3edc3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-03.png",
+          "sha256": "239fde66da8efc0c99e86f3a95abc9116c1744f82f6cff2523bf078df8cb3c75"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-04.png",
+          "sha256": "131613feb79fcd1ea82987103adbeef1ffbd316def25c5663b6c75d91023a0d4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-05.png",
+          "sha256": "9081c93b48effacbbf590314185cdcd70371945701efcae584d0421569ef1dee"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-06.png",
+          "sha256": "3afc8e7ab78bde18f902992db74331a6c683889507a0ec3511c19760e72f61c3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-07.png",
+          "sha256": "ea2cb579535c06fd20379fc67ffcabb7ca3c2afb5b804b5b520fa0522da25369"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-08.png",
+          "sha256": "9945b883fa1cff1ac483b46a0a9b434e68511616c57be4acbe98031415e1b41b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-09.png",
+          "sha256": "3816c3b635458baadc2d83050377fa8cc3a8b57f2fdb3d28a3924cdc5accf097"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2310/card-10.png",
+          "sha256": "c7d17cd58408758159a6140072e9ba0bbaf5e6df08e9e131497c77b90629a492"
+        }
+      ]
+    },
+    {
+      "id": 2279,
+      "postId": "1yicymq",
+      "contentSha256": "6e1e70f53b6a6c361ae6e0c6e6d264799e46483c24191a5cc2ddf75b6dfbd4b2",
+      "question": "有哪些不起眼的细节，能看出一个人是真正危险的？",
+      "title": "真正危险的人，从不把狠字写在脸上",
+      "summary": "真正危险的人未必张牙舞爪，反而常伪装成老好人，却在边界试探、缺乏共情和肢体微动作里露馅",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "细思极恐",
+        "避坑指南",
+        "反常识"
+      ],
+      "answerCount": 90,
+      "cards": [
+        {
+          "index": 1,
+          "body": "遇到挑衅时完全不慌，只是安静下来、保持礼貌。我曾在酒吧亲眼看见一个男人被人泼了一身酒还被推了一把，却连眼睛都不眨一下，当时我的直觉就告诉我赶紧离开。",
+          "sourceIndex": 3,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "更值得警惕的是他们发完火后恢复得有多快。正常人生气后会持续烦躁一阵子，而真正危险的人在事情一结束的瞬间就能切回迷人模式，因为刚才的愤怒本来就是一种工具。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "我是心理治疗师，经手过很多童年受虐的来访者。几乎所有加害者都有个共同点：想干坏事又想脱罪，第一件事就是在公众面前刻意积攒“好人积分”，比如去教堂当义工、做热心教练，好在东窗事发时拿出来兑现。",
+          "sourceIndex": 64,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "攻击前兆里的“趋避模式”就是身体在进攻和撤退间摇摆：双脚来回换重心、跨步又退回；正面朝向你又侧身转向出口；站姿在放松和格斗间切换；眼神在你和出口间扫视；手插兜或摸腰又拿出，反复握拳或摸脖子。",
+          "sourceIndex": 27,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "在仓库干活时我遇见过一个最安静的工人，别人撞到他，他会先道歉，第二天还记得你的名字。整整一年他连嗓门都没抬高过一次，可他暗地里把每一个插过队的人都记在小本本上，那种悄无声息的记仇反而最让人毛骨悚然。",
+          "sourceIndex": 87,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "我是社工，这种人见得太多了。之前有个案主拿瓶子砸别人脑袋，等他承认之后跟他聊，发现他完全想象不到如果自己被砸会是什么感受，也根本不觉得那件事有错。",
+          "sourceIndex": 31,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "不尊重别人说“不”的人。比如递给你一杯酒，你拒绝了，他却能给你找出一百万个理由和解决方案劝你喝下去，这种人以后一定会把你拖进更危险的境地。",
+          "sourceIndex": 81,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "我这辈子见过最恶毒的人反而特别爱动物，对自己的宠物好得不得了。她是个极其善于操纵他人的精神病态者，出于嫉妒和小心眼毁掉了很多人的生活。我觉得她之所以能和动物处得好，是因为她根本融不进人类社会。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "生气时砸墙或摔东西。今天他砸的是墙，明天就可能是你的脸；如果他在情绪崩溃时已经习惯向你展示暴力，长此以往家庭暴力几乎是必然的。",
+          "sourceIndex": 77,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "我曾在国防承包商工作，几位高管都是退役特种兵。他们待人温和，但从不背对大门坐，进屋先扫视一圈、紧盯进出的人，走路脚步极轻；可一旦遇到突发大乱子，他们反而极其冷静，直接奔着解决问题去。",
+          "sourceIndex": 56,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-00.png",
+          "sha256": "fb7804af181d7404533b9f46804b1ec614dff400128cf321d83ab05e0ad2e875"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-01.png",
+          "sha256": "49a3a83af824fa958c1f717c1efea6d598329f7bd952a721f683e998e9f09bd4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-02.png",
+          "sha256": "8fa69ce5e6fda93132eda575bddcb1bc941c6dd41d095dea2939b52d5e651a4c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-03.png",
+          "sha256": "5071547a536f6f4e62d80bb4b64d230fa689537176eb9516ffe6688bd19ae10a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-04.png",
+          "sha256": "32f2936de8d3248027d31946b5e8d0f572a9941e29fd164c8926ac715eb39c71"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-05.png",
+          "sha256": "ef399560fe47b7404fc88bb08a25a77f99bd6a33d57447053d65101dd86a57c5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-06.png",
+          "sha256": "e4bb021b7449722f8192bef6b03c940d8e6d59f8f6ee40cd0d011a6324e48969"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-07.png",
+          "sha256": "fe227433aff07879d6f6d375c158decf720209c2584e59b8b7cb8124c8fcc495"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-08.png",
+          "sha256": "a5b4fdd40a2f8b9fea7a7d444c2f209cfc3f74a29a91732d5861518f91204600"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-09.png",
+          "sha256": "35c47aeb834e25bcbf4322c31cac25062d7dd7b91afa523cf3c10e00d8df4125"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-14/2279/card-10.png",
+          "sha256": "f7ae942f2415939a95ff0f732dffa8096a70c418637cb1725658f84f082d563d"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-14",
+    "assets": [
+      {
+        "asset": "2430-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-00.png",
+        "sha256": "440165a395890d849dc88660d004aafb15f72263353e0b50a4d87c0ef2cdf69a"
+      },
+      {
+        "asset": "2430-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-01.png",
+        "sha256": "206cb0b597079ea518711b9022692952e0753373c533d614fde6eaa1a9d0f2af"
+      },
+      {
+        "asset": "2430-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-02.png",
+        "sha256": "28c557a91f5aea906013f4bc9337c5eea743e684bb76ed4a1b5c55122293eff0"
+      },
+      {
+        "asset": "2430-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-03.png",
+        "sha256": "14c82e055f17d1eaf4c75c2e320b2172b684585ffdd0490d81a2280bd71adc53"
+      },
+      {
+        "asset": "2430-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-04.png",
+        "sha256": "beaae1fc5dd4d6b836b205e55ab7c88bb47927474b05144ee62a373cbdeb9268"
+      },
+      {
+        "asset": "2430-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-05.png",
+        "sha256": "1e9d2b8f28640f8d9ed07538e3de91e09f9e1c1629cedba944240e4ff1582afe"
+      },
+      {
+        "asset": "2430-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-06.png",
+        "sha256": "7c25e00d2c02b2a5eb760f62439515136e940af636cdbc37eff5bb3901587193"
+      },
+      {
+        "asset": "2430-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-07.png",
+        "sha256": "c703646c38189f8fd758f6e4344558b3d5a17e093a123e2cd111d967c02edb40"
+      },
+      {
+        "asset": "2430-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-08.png",
+        "sha256": "d891cc196cc7de7393ba8a086400e217c3b87fbe7b9ef0ddba6bd37f60fbacc2"
+      },
+      {
+        "asset": "2430-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-09.png",
+        "sha256": "a94476728cf1b8932907d0b8601bae4bce8f31119d05d3bcc00c4e27b14ec8dd"
+      },
+      {
+        "asset": "2430-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-14/2430/card-10.png",
+        "sha256": "aa8d4039633e82814d18837285db0548734d727c0516d9757b4b87dcdf237bfb"
+      },
+      {
+        "asset": "2340-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-00.png",
+        "sha256": "e9c8f6fe3ddb93e21315ab9048d12292c793eaa73eb7a472bffb3398a14b366d"
+      },
+      {
+        "asset": "2340-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-01.png",
+        "sha256": "a322cf7b598ecb1da91c27e625072ce73271bd7504af82ce936e89e8bdb81310"
+      },
+      {
+        "asset": "2340-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-02.png",
+        "sha256": "e5f9398d436b97b061763aa4b9065afcf56872c3a1b50e8fdc71de79916b3407"
+      },
+      {
+        "asset": "2340-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-03.png",
+        "sha256": "2012bf95e429e93fb6cb027d869406acd79b647caf783fab12e3643d33b87558"
+      },
+      {
+        "asset": "2340-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-04.png",
+        "sha256": "7456bce5a2a24bce42c7457b4a61bd5ac3ab598ca673f06ce11a64b867c5ab74"
+      },
+      {
+        "asset": "2340-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-05.png",
+        "sha256": "1062290cd99d27df1ab804014bde879d3dd0802942b9caf6f9fe9754f22e2a81"
+      },
+      {
+        "asset": "2340-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-06.png",
+        "sha256": "998b1cea55f82594bb5327947402d2467427769a7e743adfef855636c7ac7f76"
+      },
+      {
+        "asset": "2340-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-07.png",
+        "sha256": "6590dd59deea48a10fc5debcfa8718b1ccfd6e32a4a92f7f01e60d4ecc2fe831"
+      },
+      {
+        "asset": "2340-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-08.png",
+        "sha256": "d788babac479822ee71f61181192012fbd7befd0cc0e0850dae301691a5dab1a"
+      },
+      {
+        "asset": "2340-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-09.png",
+        "sha256": "3cc7c4135a754fedc171c7973f70305bfec2bfe37c0ca2bbfb8504f2aa1efb37"
+      },
+      {
+        "asset": "2340-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-14/2340/card-10.png",
+        "sha256": "80422b8bb0aed13f22efc5c30c496991926849a022c650020efcc94e1513d821"
+      },
+      {
+        "asset": "2308-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-00.png",
+        "sha256": "eadffcf61dc6a3af44fc783bf1259132911f1cd22161fca6193d6065d5df7907"
+      },
+      {
+        "asset": "2308-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-01.png",
+        "sha256": "acdb573d0534314db8ba9e843780850780952a11f2c5399b14cac9dad0f6afad"
+      },
+      {
+        "asset": "2308-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-02.png",
+        "sha256": "bae75ac1d55f603949f4e8cbdd019dfd78cd7f6a9de50496210a1424d889fbea"
+      },
+      {
+        "asset": "2308-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-03.png",
+        "sha256": "1d09272c9381ecb74e8773d902c39b901cd0b0453f89e850094a1d73eae531a0"
+      },
+      {
+        "asset": "2308-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-04.png",
+        "sha256": "158998fecd071509d67d338eb07a2c51f0eca34a1c5176cc7156bc7ac02f98d7"
+      },
+      {
+        "asset": "2308-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-05.png",
+        "sha256": "307c9663c6aa62c788ea03a87fb4588d169fd10ef8be89da7bddee9f300579af"
+      },
+      {
+        "asset": "2308-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-06.png",
+        "sha256": "30cb7177845da3dda459ee64f2846fe57d06df819003f2ba7545468a63b1a2f4"
+      },
+      {
+        "asset": "2308-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-07.png",
+        "sha256": "fc487ae7ce07fa442223159b7944fbe8d4bd2c28e7a862588a2f3679889666ae"
+      },
+      {
+        "asset": "2308-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-08.png",
+        "sha256": "3ac0705d12a9b6b4e68a7dbc17c8a6437d18b8417eef77cbc4c8f14a480d32d6"
+      },
+      {
+        "asset": "2308-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-09.png",
+        "sha256": "6f40a7616ffc84043dcc52f2b269e38ab032f67d65c11915dde910d6dfc3b3da"
+      },
+      {
+        "asset": "2308-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-14/2308/card-10.png",
+        "sha256": "df8ece6c5e9f43c5cb4491abe555761fb690b246ba91718be60f4e560331940b"
+      },
+      {
+        "asset": "2310-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-00.png",
+        "sha256": "138a532597645304f3241ddefbd26805ab293bb1caea4ac7933454e385826651"
+      },
+      {
+        "asset": "2310-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-01.png",
+        "sha256": "f5b2c754cb96e5eeacf63367f254a4d1c5dff4a861626477a44c6edca4ccef34"
+      },
+      {
+        "asset": "2310-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-02.png",
+        "sha256": "ce0edb86cff455bbbd76f5255f7ef7027e1d2f5ac0d39c168426aadf30a3edc3"
+      },
+      {
+        "asset": "2310-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-03.png",
+        "sha256": "239fde66da8efc0c99e86f3a95abc9116c1744f82f6cff2523bf078df8cb3c75"
+      },
+      {
+        "asset": "2310-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-04.png",
+        "sha256": "131613feb79fcd1ea82987103adbeef1ffbd316def25c5663b6c75d91023a0d4"
+      },
+      {
+        "asset": "2310-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-05.png",
+        "sha256": "9081c93b48effacbbf590314185cdcd70371945701efcae584d0421569ef1dee"
+      },
+      {
+        "asset": "2310-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-06.png",
+        "sha256": "3afc8e7ab78bde18f902992db74331a6c683889507a0ec3511c19760e72f61c3"
+      },
+      {
+        "asset": "2310-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-07.png",
+        "sha256": "ea2cb579535c06fd20379fc67ffcabb7ca3c2afb5b804b5b520fa0522da25369"
+      },
+      {
+        "asset": "2310-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-08.png",
+        "sha256": "9945b883fa1cff1ac483b46a0a9b434e68511616c57be4acbe98031415e1b41b"
+      },
+      {
+        "asset": "2310-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-09.png",
+        "sha256": "3816c3b635458baadc2d83050377fa8cc3a8b57f2fdb3d28a3924cdc5accf097"
+      },
+      {
+        "asset": "2310-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-14/2310/card-10.png",
+        "sha256": "c7d17cd58408758159a6140072e9ba0bbaf5e6df08e9e131497c77b90629a492"
+      },
+      {
+        "asset": "2279-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-00.png",
+        "sha256": "fb7804af181d7404533b9f46804b1ec614dff400128cf321d83ab05e0ad2e875"
+      },
+      {
+        "asset": "2279-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-01.png",
+        "sha256": "49a3a83af824fa958c1f717c1efea6d598329f7bd952a721f683e998e9f09bd4"
+      },
+      {
+        "asset": "2279-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-02.png",
+        "sha256": "8fa69ce5e6fda93132eda575bddcb1bc941c6dd41d095dea2939b52d5e651a4c"
+      },
+      {
+        "asset": "2279-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-03.png",
+        "sha256": "5071547a536f6f4e62d80bb4b64d230fa689537176eb9516ffe6688bd19ae10a"
+      },
+      {
+        "asset": "2279-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-04.png",
+        "sha256": "32f2936de8d3248027d31946b5e8d0f572a9941e29fd164c8926ac715eb39c71"
+      },
+      {
+        "asset": "2279-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-05.png",
+        "sha256": "ef399560fe47b7404fc88bb08a25a77f99bd6a33d57447053d65101dd86a57c5"
+      },
+      {
+        "asset": "2279-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-06.png",
+        "sha256": "e4bb021b7449722f8192bef6b03c940d8e6d59f8f6ee40cd0d011a6324e48969"
+      },
+      {
+        "asset": "2279-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-07.png",
+        "sha256": "fe227433aff07879d6f6d375c158decf720209c2584e59b8b7cb8124c8fcc495"
+      },
+      {
+        "asset": "2279-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-08.png",
+        "sha256": "a5b4fdd40a2f8b9fea7a7d444c2f209cfc3f74a29a91732d5861518f91204600"
+      },
+      {
+        "asset": "2279-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-09.png",
+        "sha256": "35c47aeb834e25bcbf4322c31cac25062d7dd7b91afa523cf3c10e00d8df4125"
+      },
+      {
+        "asset": "2279-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-14/2279/card-10.png",
+        "sha256": "f7ae942f2415939a95ff0f732dffa8096a70c418637cb1725658f84f082d563d"
+      }
+    ]
+  }
+}

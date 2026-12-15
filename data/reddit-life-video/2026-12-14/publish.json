@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-14",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "ff80688336bd6a636cc104218e3ab255bf36bd627242e58d79e3f7a0f58d9939",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "金钱消费",
+        "灵魂拷问"
+      ],
+      "summary": "有人靠4%复利5周搞垮全球经济，也有人把这4%留给治病、真爱与幸福感",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "高赞问答",
+        "避坑指南"
+      ],
+      "summary": "从汽车触控屏到扫码点餐，许多所谓的智能化升级只是把便利变成了麻烦和收费陷阱",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-16",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 13,
+    "wechat_channels": 13,
+    "wechat_mp": 9
+  },
+  "gap": 11,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 2284,
+      "postId": "1yidewp",
+      "contentSha256": "3775b6eeb1713245a9467d99c1b90381c84f28939a9bbd7cd0cfea4d4d335cc5",
+      "question": "年过40依然单身且无子女，你们现在过得幸福吗？",
+      "title": "年过40仍单身无孩，他们后悔了吗",
+      "summary": "多数人因卸下期待与独处自由而知足，但也要面对高昂生活成本和偶尔袭来的孤独。",
+      "tags": [
+        "婚姻情感",
+        "家庭关系",
+        "认知思维",
+        "中年人生",
+        "亲身经历"
+      ],
+      "answerCount": 79,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我46岁，没有孩子。去年分居伴侣搬走时，我终于拥有独处空间，如释重负得几乎要哭出来。现在每周出差、和前任共养两只狗，周末回到空无一人的家远程办公，从没想过会这么知足，也完全不因没生孩子而难过。",
+          "sourceIndex": 58,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "认真回想一下，我好像从来没有在任何时刻觉得“要是现在身边带着几个孩子该多好”；相反，我倒是有过无数次庆幸“还好现在身边没带几个孩子，不然简直是灾难”。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "我名下有两套房，收入不错，常独自或和朋友旅行。我当过十年老师，也是几个好友孩子的教母，其实很喜欢小孩，但从不想要自己的孩子。到这个年纪生活习惯早已定型，没法为了配合伴侣而妥协，我很享受现在的惬意。",
+          "sourceIndex": 45,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "单身无孩本身让我很开心，但作为住在纽约、收入又不算高的单身无孩人士，一个人生活成本太高，日子过得真不容易。",
+          "sourceIndex": 28,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "我在40岁“高龄”时养了人生第一只宠物，一咬牙领了只边境牧羊犬混血。真后悔没早几年养！现在孤独感少了一大半，代价只是袜子和鞋子多了很多新破洞。",
+          "sourceIndex": 38,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "只有精力充沛、毫无焦虑的周日晚上，我才会闪过想找伴侣或要孩子的念头。可一到工作日下班，重获自由的我就会庆幸不已——自由的美妙之处就在于，我什么都不必做。",
+          "sourceIndex": 56,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "心情很低落。我不是非要生孩子，但到了这个年纪真的很希望能找到彼此相爱的人。我在生活各方面都很努力，却在健康、财务、感情和亲情上处处碰壁，原想熬到喘口气的时候，如今实在太疲惫了。",
+          "sourceIndex": 66,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "外婆生养了四个极其疼爱的孩子，可她得阿尔茨海默病住进失智症护理机构后，除了我和外公，其他子女一个都没来看过她。她临终前嘴里总念叨着孩子们，这让我彻底和那帮亲戚断绝了来往。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "我曾很想要孩子却没能如愿，如今终于熬过被催婚催生的年纪，房贷无忧、铁哥们聚得更勤，卸下生活期待的重压后只为自己而活。至于“老了没人照顾”，我已在攒钱准备长期护理。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "生不生孩子，不过是生活发给你的一手牌。在我看来，你可以选择为此开心，也可以选择为此难过，反正两种选择花掉的精力都一样多。我自己很知足，每天早上起来喝杯咖啡、喂喂猫，上班前在门廊里晒会儿太阳。",
+          "sourceIndex": 78,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-00.png",
+          "sha256": "db9c71be964926fda7dd2d8936696c80accbec5eb192da6205eadab742a9a25c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-01.png",
+          "sha256": "e4bb8f7129976f2cd7f8c0a082797f945e0d8fa7da9a347b33e314ebebfd6689"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-02.png",
+          "sha256": "9607d564e1bad0757f54efa28b8aa7dcf3a30242ee94192b0d205789e1163f09"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-03.png",
+          "sha256": "7dadd20eca55e9328e2f36859eff28035a7ddac679b4cd13da0fbe14df2139cb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-04.png",
+          "sha256": "6fd259d9eeb510d4a2966994e7555f66078507f45ee99ca4d56780e44c915769"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-05.png",
+          "sha256": "7738e92655f1ed2c15924e7b43b8e86877e6f654869c338e62a6ece6f440673c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-06.png",
+          "sha256": "8111ff2462b3185cec8d95c9557699ff0976b28fedbfa7d863fc7cc03cd660ad"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-07.png",
+          "sha256": "48470205eef7d37a5b1f2b4cab9a7339fcb72fabfdb5d1cb5c80328f9841530b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-08.png",
+          "sha256": "06ba700bfa41fbde618c1827ab865757e2a0e5e375e52e6ac7190252ddac4bc7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-09.png",
+          "sha256": "84e918ed317d246bd93c58f86360b9b36fed3d6176e36dcd377a5039074d2f9e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2284/card-10.png",
+          "sha256": "fc5f0dc733a2594b5731693e49a317f19096145ac82af2479d60418682634436"
+        }
+      ]
+    },
+    {
+      "id": 1747,
+      "postId": "1y23nni",
+      "contentSha256": "cfcd1a29e6b203779cf214f88b76dc2133f56790c70abd9fa8c420d32e9d9174",
+      "question": "那些以为能「找到更好的」而离开好伴侣的人，后来都怎样了？",
+      "title": "离开好伴侣去「找更好的」，后来怎样",
+      "summary": "有人在刺激与虚荣里碰壁后悔，也有人因三观不合果断止损，最终各自找回真正适合自己的生活",
+      "tags": [
+        "婚姻情感",
+        "人性观察",
+        "相处之道",
+        "亲身经历"
+      ],
+      "answerCount": 11,
+      "cards": [
+        {
+          "index": 1,
+          "body": "有人为了更有钱或更有野心的伴侣而离开，结果迎来的却是出轨、欺骗与财务背叛；也有人被虚荣蒙蔽，失去后才明白毫无保留的真挚爱意有多罕见，回头看所谓的「彼岸草更绿」往往只是一层人造草皮。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "感情常有八二法则陷阱：伴侣已满足 80%，有人却不去磨合剩下的 20% 而向外寻找，最终发现新欢能给的也就只有那 20%。但也有人沟通两年仍因育儿等核心观念死结而分开，这比离开糟糕的关系更痛苦。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "两人都是好人，但愿景南辕北辙：一方摆脱贫困想在城市打拼，另一方出身优渥却向往田园离网生活，确认无法妥协后分开。后来男方娶了想养鸡搞有机农业的技术人员，女方嫁了事业并肩的伴侣，各自过上理想生活。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "被离开的一方常发现，为「追求更好」而走的前任，几年甚至十几年后仍频繁回头试探。无论当初是想多玩几年、自认配得上更好，还是缺乏投入能力，等在外面碰壁、意识到那份安全感多难得时，就会不断发消息表达悔意。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "原本与伴侣买了房、生了孩子，直到遇见另一个人，才体会到如人生第一次顺畅呼吸般的强烈爱意。最终虽选择离开去追求这份感情，但击碎前任规划、让家庭四分五裂的负罪感成了终身阴影，也引发了周围极大的道德指责。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "太晚才意识到所谓的「更好」只是一时刺激，根本构筑不起生活，经历一连串混乱肤浅的关系后才明白安宁踏实最重要。总在稳定与刺激间跳跃，新鲜感一退就挑剔抱怨甚至情感出轨，陷入用新欢掩盖自身问题的恶性循环。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "曾因相处索然无味、无法激起火花，离开了温柔体贴的男友。分开时虽让对方心碎，但多年后男方遇到了深爱他并结婚的妻子，自己也在单身十年后遇到挚爱，当初痛苦的割舍对双方反而是最好的结局。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "内心常被撕裂成两半：一面极度渴望安全感，愿为稳定忽视瑕疵；一面又极度渴望强烈连接与新鲜感。无法在同一个人身上兼得时，盲目在稳定与刺激间横跳只会带来内耗，在学会平衡前，保持单身反而更清醒。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "经历几年无意义的速食交往后，最终遇到能补全自己的人，才想通当年为何想离开外人眼中的好伴侣。很多人因是初恋、纸面条件合拍便认为必须结婚将就，但彼此合拍与真正坠入爱河完全是两码事。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "离开虽然让生活变得更加艰难、压力更大，甚至多年过去依然孑然一身，但内心却感到前所未有的轻松与快乐。有时分开不是为了寻找替代品，而是为了在独处中找回迷失已久的自我，明确自己真正想要的生活方式。",
+          "sourceIndex": 11,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-00.png",
+          "sha256": "2d32ae01aa67ecdd82f87f292c8b16ba19bd0510abc75b335ddf76d2851e0118"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-01.png",
+          "sha256": "eeed3af815076788b0193ca6284c13c11b35d964a8dd4a435804e87b262c2fa8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-02.png",
+          "sha256": "8c6b6e55e5906ad996d7a25f59da976af4a65e972d6118067a17c4107248a930"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-03.png",
+          "sha256": "dda188f408e6401bd414dd6550439623f3e4458928d25fa9b7830ae05f5acac8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-04.png",
+          "sha256": "ef6eeee6256bc682241c4758adc40939c85c167ac1afa0460b48664ad57d7733"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-05.png",
+          "sha256": "eb1ebcb7da556751dbb230679bfd7bb6a335225372e72cf54f1111179936994a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-06.png",
+          "sha256": "496bc3ba351c4756087c523c9c83d4471b0ceea64728396ff53fc227b7553ce2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-07.png",
+          "sha256": "c2688d1a1cb2a6961e86cbbd982172c0feb50c0f81d012fb2578198a23634c3d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-08.png",
+          "sha256": "aba47d3899632f881a9245086ba2864ce633184b5b1e63d6b05c5e8402cf71f3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-09.png",
+          "sha256": "c9b66eacdd658b864fbb2fd1ad6d2cef8c09a78cc0b78ea41c02149b80ebb2b7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1747/card-10.png",
+          "sha256": "c9a6aa3e155d157cce1df2f329dd68654c341faa743c1d79e51e4ce640d1621a"
+        }
+      ]
+    },
+    {
+      "id": 1727,
+      "postId": "1y1tzg3",
+      "contentSha256": "650b3aa076f0b8a3e67be45fad0dd5044957cb94bd63ee24c38ae7c08ff5eb92",
+      "question": "哪些看似无害的小习惯，时间久了却可能毁掉一个人的人生？",
+      "title": "看似无害，却会在几年后拖垮你的小习惯",
+      "summary": "真正拖垮人生的往往不是重大变故，而是睡前刷屏、忽视体态与回避边界这类日复一日的隐性消耗。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "人性观察",
+        "避坑指南",
+        "后悔清单"
+      ],
+      "answerCount": 53,
+      "cards": [
+        {
+          "index": 1,
+          "body": "每晚躺在床上睡前刷手机，嘴上说着“就看五分钟”，结果省了睡意、丢了睡眠——十年下来，不仅白白损失了几千个小时的睡眠，注意力也退化到连比短视频更长的内容都看不下去了。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "每次一涨工资，就顺势把增加的收入变成一笔新的每月固定开销。表面看收入在涨，可手头的喘息空间却始终一点没变大。",
+          "sourceIndex": 18,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "跟电脑打了 25 年交道，千万别把笔记本电脑当主力机长期单用。糟糕的人体工程学伤害极其隐蔽，几十年后显现时往往已永久不可逆。笔记本只适合偶尔便携，90% 的时间都该外接显示器和独立键盘。",
+          "sourceIndex": 35,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "放任友情靠“自动驾驶”维持。哪怕你心里依然在乎那些朋友，只要一次又一次把“改天聚聚”的消息晾在那里不回，也会在不知不觉中把人弄丢。",
+          "sourceIndex": 31,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "咬指甲对牙齿的磨损同样不容小觑。我连续咬了 25 年指甲，一侧的犬齿已经被生生磨平了，直到有一次看牙医受了惊吓，才终于下决心戒掉。",
+          "sourceIndex": 30,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "忽略日常琐碎的行政事务。一封信拆都不拆放着看起来没什么大碍，可一旦攒成一摞，就会悄悄演变成错过截止日期、产生滞纳金，最终滚成更大的麻烦。",
+          "sourceIndex": 50,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "长期身体缺乏活动、不做拉伸，加上平时体态糟糕。我才 35 岁就查出了中度椎间盘退行性疾病，身体各方面的状态简直一塌糊涂。",
+          "sourceIndex": 49,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "为了顾及别人的感受而始终不敢坚定守住个人边界、一味回避不愉快，慢慢会让你彻底失去自己的话语权。你不断告诉自己“不值得为这点事争吵”，直到某天猛然惊觉，自己为了照顾所有人的舒适，已经牺牲了太多东西。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "觉得演唱会就这一晚而已，懒得戴耳塞——将来的你，怀念安静的时刻可能比怀念现场音乐还要多。",
+          "sourceIndex": 52,
+          "verbatim": true
+        },
+        {
+          "index": 10,
+          "body": "喝酒这件事千万别小看，哪怕只是每天或每隔几天“小酌几杯”。人人都以为自己只是社交型饮酒，直到某天彻底滑向失控——我刚因为酒精失去了一个人，对方真的因此输光了一切。",
+          "sourceIndex": 20,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-00.png",
+          "sha256": "3ca7d87960dec1a9982351c2cafd3218fb4ae6cb7e4f2b0313956ebc71de141e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-01.png",
+          "sha256": "7bf9976852da75ec471e0787afd778e66fd6a1e4a861dcd7045f7de7d9b5cec9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-02.png",
+          "sha256": "10856a28ddd7f50d71e60338fafe923c58c5a9c565c26c6c079f2c39cd440278"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-03.png",
+          "sha256": "ab3dd757dcebb9104842bca394586627db77c1c9815899a927e729c3ce3eab5d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-04.png",
+          "sha256": "5dd6de8f632e4fa291bd4f0a69c0b2601dbe0a2592aebd27fbafcd3dc60b158a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-05.png",
+          "sha256": "f7489585c1a9f0ddb5496202957ccad1280398f7d1b2b46de9db153494111091"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-06.png",
+          "sha256": "1b5749d5881d4d646a29446746059ffb73246d52fbf2cd44a04d93c7c14be22d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-07.png",
+          "sha256": "3d5b89952e6f1371e2038e5c04592cea2077953d5aa4225b90012723e42bc2fb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-08.png",
+          "sha256": "301dc4b3ed5d51eee244cecf14c114ccd40d7472d0c3f9eb908783f411836dec"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-09.png",
+          "sha256": "a8013804bf9cdf72ba507932372889b6bc7c1589c6a18ebf2c20af4c9933b5e6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1727/card-10.png",
+          "sha256": "9b86529a4ef6dea93947fb9dea355efd2c3552e87c32a48c966135ca84ca0ba4"
+        }
+      ]
+    },
+    {
+      "id": 1651,
+      "postId": "1xzvb5z",
+      "contentSha256": "4ac9d318baf513c7098e6d57cb50a384fff09c70e84b691eddfea040af8f205e",
+      "question": "有哪些曾被当成「抠门」的习惯，亲自试过一次才发现其实是天才之举？",
+      "title": "曾被当成抠门的天才省钱习惯",
+      "summary": "真正高级的省钱不是委屈自己，而是避开溢价与消费陷阱，用低成本换取同等甚至更好的生活体验。",
+      "tags": [
+        "金钱消费",
+        "认知思维",
+        "省钱技巧",
+        "生活妙招",
+        "反常识"
+      ],
+      "answerCount": 20,
+      "cards": [
+        {
+          "index": 1,
+          "body": "买男款日常用品比女款划算得多，且质量更好。剃须刀、止汗露、工装袜、大口袋短裤等，男款便宜几美元却更结实。不少女性直接穿伴侣的T恤和夹克，口袋大还耐穿。但护肤品相反，贴上男士标签反而贵一半。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "在冰箱冷冻室常备冷冻速食。下班筋疲力尽时极易冲动点贵价外卖，此时拿出冷冻比萨、鸡块或薯条扔进空气炸锅，几分钟就能抚平食欲。相比五六十美元的外卖，它以极低成本解决了不想做饭的急躁时刻。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "坚决不用外卖配送软件，自己去店里自取。外卖平台不仅收配送费和服务费，菜单单价也会上调，一顿饭常是到店自取的两倍，到手还又冷又软。直接打电话订餐并自取，是体验最好也最省钱的方式。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "在二手平台买健身器材。每年一月总有大批带着新年计划全款购入跑步机、杠铃和动感单车的买家，到了二三月就会闲置甩卖，往往只需原价零头就能淘到成色近乎全新的专业设备。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "去超市看货架标签上的「单位价格」，而不是只盯总价。很多商品看似贴着特价标签或做成大包装，折算成每100克或每公斤的单价后其实更贵。学会对比单位价格能识破很多商家的促销套路。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "买超市自营品牌而不是知名大牌。很多时候它们尝起来毫无区别，甚至由同一家加工厂代工，只是换了包装，品质把控同样严格。很多日用品和平价药也是相同成分，换个商标就能直接省下一半开销。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "外出就餐只喝免费冰水，不点含糖饮料或酒水。餐厅一杯汽水要收几美元，在超市够买一大瓶。彻底戒掉在餐馆点酒精饮料后，整张账单几乎能直接减半，既省钱又减少了热量摄入。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "尝试给马桶加装几十美元的简易洁身器。冷水冲洗不仅能大幅减少卫生纸的使用量、保护树木与钱包，个人的清洁体验也比单纯用纸擦拭干净舒适得多。",
+          "sourceIndex": 18,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "充分利用家附近的公共图书馆。不仅能免费借阅纸质书、电子书和有声书，现代图书馆还提供乐器、家用工具、桌游外借，以及免费技能培训、报税辅导和博物馆打折门票，是不以消费为目的的宝藏场所。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 10,
+          "body": "开一辆没有车贷的老车直到报废。相比每月背负沉重车贷追求新款，买一辆车况可靠的老旧二手车，花几十美元加装带蓝牙的中控车机并做好保养，把省下的钱留在口袋里，能极大减轻债务焦虑。",
+          "sourceIndex": 19,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-00.png",
+          "sha256": "a1b8788ad7e5b0bc782ac7518e2d021937e53a5ce4106f939091a26b61a1faa0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-01.png",
+          "sha256": "5d7ed31d38e01f544d327add60c452c4ed94dc34715326b4cd807d8154364c2c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-02.png",
+          "sha256": "560db856b6c559c35245c936ed015a1eb09e4fa9b31def6851968c73f0d6491f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-03.png",
+          "sha256": "d6ef85e6abdb5a405ae62a9be16ebb41895233968a0f0ea5f4905282ab010257"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-04.png",
+          "sha256": "2238630bb4d31d441b03a37c2d894dc1dac51c2ca43da31f749a68b3987f1f10"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-05.png",
+          "sha256": "0a53cf04724009fffd3b39b4b4057bca7b0043bd3d4077e02cd1dc634d1f968d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-06.png",
+          "sha256": "712d25f42bd7da33635dbfa4f49cdf8a93d9692825d70bcdd8030f89d99c74f1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-07.png",
+          "sha256": "caed3a95bd99bdc2f41858dcdcdc413568e06aeaf00e060c87032967e795082e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-08.png",
+          "sha256": "c94427cd0f5767504c9a120f9725465adbc74fd756578ad90cfa8052cb0dbe77"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-09.png",
+          "sha256": "865d39f6ddb6cfea70c9d57e416b11a8d73ff530be54030d3364d9435db7d6b6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/1651/card-10.png",
+          "sha256": "7200220a3ca57bb312faa06b998cdf5d8740d9945a767015631135638339f250"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 2475,
+      "postId": "1yliu0k",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video card 2 body is 102 characters, at most 100 are allowed: 异地恋。电影把异地恋拍得充满机场重逢和甜蜜视频，现实里却大多是无尽的思念、莫名的嫉妒和昂贵的机票钱。视频通话久了也会无话可说，等好不容易搬到同一座城市，往往才发现彼此爱上的只是幻想，而不是柴米油盐的日常。"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-16",
+    "assets": [
+      {
+        "asset": "2284-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-00.png",
+        "sha256": "db9c71be964926fda7dd2d8936696c80accbec5eb192da6205eadab742a9a25c"
+      },
+      {
+        "asset": "2284-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-01.png",
+        "sha256": "e4bb8f7129976f2cd7f8c0a082797f945e0d8fa7da9a347b33e314ebebfd6689"
+      },
+      {
+        "asset": "2284-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-02.png",
+        "sha256": "9607d564e1bad0757f54efa28b8aa7dcf3a30242ee94192b0d205789e1163f09"
+      },
+      {
+        "asset": "2284-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-03.png",
+        "sha256": "7dadd20eca55e9328e2f36859eff28035a7ddac679b4cd13da0fbe14df2139cb"
+      },
+      {
+        "asset": "2284-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-04.png",
+        "sha256": "6fd259d9eeb510d4a2966994e7555f66078507f45ee99ca4d56780e44c915769"
+      },
+      {
+        "asset": "2284-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-05.png",
+        "sha256": "7738e92655f1ed2c15924e7b43b8e86877e6f654869c338e62a6ece6f440673c"
+      },
+      {
+        "asset": "2284-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-06.png",
+        "sha256": "8111ff2462b3185cec8d95c9557699ff0976b28fedbfa7d863fc7cc03cd660ad"
+      },
+      {
+        "asset": "2284-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-07.png",
+        "sha256": "48470205eef7d37a5b1f2b4cab9a7339fcb72fabfdb5d1cb5c80328f9841530b"
+      },
+      {
+        "asset": "2284-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-08.png",
+        "sha256": "06ba700bfa41fbde618c1827ab865757e2a0e5e375e52e6ac7190252ddac4bc7"
+      },
+      {
+        "asset": "2284-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-09.png",
+        "sha256": "84e918ed317d246bd93c58f86360b9b36fed3d6176e36dcd377a5039074d2f9e"
+      },
+      {
+        "asset": "2284-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-16/2284/card-10.png",
+        "sha256": "fc5f0dc733a2594b5731693e49a317f19096145ac82af2479d60418682634436"
+      },
+      {
+        "asset": "1747-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-00.png",
+        "sha256": "2d32ae01aa67ecdd82f87f292c8b16ba19bd0510abc75b335ddf76d2851e0118"
+      },
+      {
+        "asset": "1747-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-01.png",
+        "sha256": "eeed3af815076788b0193ca6284c13c11b35d964a8dd4a435804e87b262c2fa8"
+      },
+      {
+        "asset": "1747-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-02.png",
+        "sha256": "8c6b6e55e5906ad996d7a25f59da976af4a65e972d6118067a17c4107248a930"
+      },
+      {
+        "asset": "1747-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-03.png",
+        "sha256": "dda188f408e6401bd414dd6550439623f3e4458928d25fa9b7830ae05f5acac8"
+      },
+      {
+        "asset": "1747-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-04.png",
+        "sha256": "ef6eeee6256bc682241c4758adc40939c85c167ac1afa0460b48664ad57d7733"
+      },
+      {
+        "asset": "1747-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-05.png",
+        "sha256": "eb1ebcb7da556751dbb230679bfd7bb6a335225372e72cf54f1111179936994a"
+      },
+      {
+        "asset": "1747-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-06.png",
+        "sha256": "496bc3ba351c4756087c523c9c83d4471b0ceea64728396ff53fc227b7553ce2"
+      },
+      {
+        "asset": "1747-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-07.png",
+        "sha256": "c2688d1a1cb2a6961e86cbbd982172c0feb50c0f81d012fb2578198a23634c3d"
+      },
+      {
+        "asset": "1747-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-08.png",
+        "sha256": "aba47d3899632f881a9245086ba2864ce633184b5b1e63d6b05c5e8402cf71f3"
+      },
+      {
+        "asset": "1747-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-09.png",
+        "sha256": "c9b66eacdd658b864fbb2fd1ad6d2cef8c09a78cc0b78ea41c02149b80ebb2b7"
+      },
+      {
+        "asset": "1747-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-16/1747/card-10.png",
+        "sha256": "c9a6aa3e155d157cce1df2f329dd68654c341faa743c1d79e51e4ce640d1621a"
+      },
+      {
+        "asset": "1727-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-00.png",
+        "sha256": "3ca7d87960dec1a9982351c2cafd3218fb4ae6cb7e4f2b0313956ebc71de141e"
+      },
+      {
+        "asset": "1727-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-01.png",
+        "sha256": "7bf9976852da75ec471e0787afd778e66fd6a1e4a861dcd7045f7de7d9b5cec9"
+      },
+      {
+        "asset": "1727-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-02.png",
+        "sha256": "10856a28ddd7f50d71e60338fafe923c58c5a9c565c26c6c079f2c39cd440278"
+      },
+      {
+        "asset": "1727-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-03.png",
+        "sha256": "ab3dd757dcebb9104842bca394586627db77c1c9815899a927e729c3ce3eab5d"
+      },
+      {
+        "asset": "1727-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-04.png",
+        "sha256": "5dd6de8f632e4fa291bd4f0a69c0b2601dbe0a2592aebd27fbafcd3dc60b158a"
+      },
+      {
+        "asset": "1727-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-05.png",
+        "sha256": "f7489585c1a9f0ddb5496202957ccad1280398f7d1b2b46de9db153494111091"
+      },
+      {
+        "asset": "1727-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-06.png",
+        "sha256": "1b5749d5881d4d646a29446746059ffb73246d52fbf2cd44a04d93c7c14be22d"
+      },
+      {
+        "asset": "1727-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-07.png",
+        "sha256": "3d5b89952e6f1371e2038e5c04592cea2077953d5aa4225b90012723e42bc2fb"
+      },
+      {
+        "asset": "1727-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-08.png",
+        "sha256": "301dc4b3ed5d51eee244cecf14c114ccd40d7472d0c3f9eb908783f411836dec"
+      },
+      {
+        "asset": "1727-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-09.png",
+        "sha256": "a8013804bf9cdf72ba507932372889b6bc7c1589c6a18ebf2c20af4c9933b5e6"
+      },
+      {
+        "asset": "1727-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-16/1727/card-10.png",
+        "sha256": "9b86529a4ef6dea93947fb9dea355efd2c3552e87c32a48c966135ca84ca0ba4"
+      },
+      {
+        "asset": "1651-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-00.png",
+        "sha256": "a1b8788ad7e5b0bc782ac7518e2d021937e53a5ce4106f939091a26b61a1faa0"
+      },
+      {
+        "asset": "1651-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-01.png",
+        "sha256": "5d7ed31d38e01f544d327add60c452c4ed94dc34715326b4cd807d8154364c2c"
+      },
+      {
+        "asset": "1651-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-02.png",
+        "sha256": "560db856b6c559c35245c936ed015a1eb09e4fa9b31def6851968c73f0d6491f"
+      },
+      {
+        "asset": "1651-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-03.png",
+        "sha256": "d6ef85e6abdb5a405ae62a9be16ebb41895233968a0f0ea5f4905282ab010257"
+      },
+      {
+        "asset": "1651-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-04.png",
+        "sha256": "2238630bb4d31d441b03a37c2d894dc1dac51c2ca43da31f749a68b3987f1f10"
+      },
+      {
+        "asset": "1651-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-05.png",
+        "sha256": "0a53cf04724009fffd3b39b4b4057bca7b0043bd3d4077e02cd1dc634d1f968d"
+      },
+      {
+        "asset": "1651-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-06.png",
+        "sha256": "712d25f42bd7da33635dbfa4f49cdf8a93d9692825d70bcdd8030f89d99c74f1"
+      },
+      {
+        "asset": "1651-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-07.png",
+        "sha256": "caed3a95bd99bdc2f41858dcdcdc413568e06aeaf00e060c87032967e795082e"
+      },
+      {
+        "asset": "1651-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-08.png",
+        "sha256": "c94427cd0f5767504c9a120f9725465adbc74fd756578ad90cfa8052cb0dbe77"
+      },
+      {
+        "asset": "1651-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-09.png",
+        "sha256": "865d39f6ddb6cfea70c9d57e416b11a8d73ff530be54030d3364d9435db7d6b6"
+      },
+      {
+        "asset": "1651-card-10.png",
+        "path": "data/reddit-life-cards/2026-12-16/1651/card-10.png",
+        "sha256": "7200220a3ca57bb312faa06b998cdf5d8740d9945a767015631135638339f250"
+      }
+    ]
+  }
+}

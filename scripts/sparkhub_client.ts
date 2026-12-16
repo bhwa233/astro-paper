@@ -71,7 +71,12 @@ export function reportRedditLifeScores(
   items: Array<{
     post_id: string;
     content_sha256: string;
-    score?: number;
+    ratings?: {
+      question: number;
+      diversity: number;
+      restriction: string;
+      answers: Array<{ id: number; score: number; category: string; group: number }>;
+    };
     reason?: string;
     model?: string;
     error?: string;

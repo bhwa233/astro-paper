@@ -5,7 +5,18 @@
 // 第一帖标题由上游做技术长度兜底，这里仍按微信平台限制防御性收口。
 import fs from "node:fs";
 import path from "node:path";
-import { booleanArg, dateStringInTimeZone, ensureDir, parseArgs, repoRoot, stringArg, writeStderr, writeStdout } from "./blog_common.ts";
+import {
+  envPositiveInt,
+  mapWithConcurrency,
+  booleanArg,
+  dateStringInTimeZone,
+  ensureDir,
+  parseArgs,
+  repoRoot,
+  stringArg,
+  writeStderr,
+  writeStdout,
+} from "./blog_common.ts";
 import { assertCommittedHandoff, assertCommittedPath, loadRunManifest, writeJson } from "./committed_handoff.ts";
 import {
   countDroppableStories,
@@ -29,7 +40,7 @@ import {
 import { redditLifeWechatCoverFile, renderRedditLifeWechatCover } from "./reddit_life_wechat_cover.ts";
 import {
   rankedRedditLifeCandidates,
-  selectRedditLifeWechatCandidates,
+  rateRedditLifePost,
   splitRedditLifeWechatCandidates,
   validateLegacyRedditLifeWechatSelection,
   validateRedditLifeWechatSelection,
@@ -316,34 +327,10 @@ export async function generateRedditLifeWechat({
   const lifeArticlePath = taskPostRelPath("reddit-top20", date.replace(/$/, "-life"));
   const scoringPosts = scorePending ? await getRedditLifeScoringCandidates(date) : [];
   if (scoringPosts.length) {
-    const scoringCandidates: RedditLifeCandidate[] = scoringPosts.map((post, index) => {
-      if (!post.permalink || !post.content_sha256) throw new Error(`scoring candidate ${post.post_id} has no permalink or answer hash`);
-      return {
-        rank: index + 1,
-        postId: post.post_id,
-        title: post.title,
-        subreddit: post.subreddit,
-        numComments: post.num_comments ?? 0,
-        permalink: post.permalink,
-        body: post.content_md,
-        answerSha256: post.content_sha256,
-      };
-    });
-    const scored = await selectRedditLifeWechatCandidates({
-      candidates: scoringCandidates,
-      date,
-      model,
-      promptDir: promptDir || path.join(repo, "prompts/blog"),
-      artifactsDir,
-    });
-    const scoreByRank = new Map(scored.scores.map(score => [score.rank, score]));
-    const scoreReport = await reportRedditLifeScores(
-      scoringPosts.map((post, index) => {
-        const score = scoreByRank.get(index + 1);
-        if (!score || !post.content_sha256) throw new Error(`candidate ${post.post_id} has no current answer hash or AI score`);
-        return { post_id: post.post_id, content_sha256: post.content_sha256, score: score.score, reason: score.reason, model };
-      })
+    const items = await mapWithConcurrency(scoringPosts, envPositiveInt("REDDIT_AI_CONCURRENCY", 3), post =>
+      rateRedditLifePost(post, model, promptDir || path.join(repo, "prompts/blog"), artifactsDir)
     );
+    const scoreReport = await reportRedditLifeScores(items);
     if (scoreReport.skipped.length) {
       throw new Error(
         `AI scores were rejected for ${scoreReport.skipped.map(item => item.post_id).join(", ")}: ${scoreReport.skipped.map(item => item.reason).join("; ")}`

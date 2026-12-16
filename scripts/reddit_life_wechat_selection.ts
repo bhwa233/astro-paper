@@ -1,15 +1,14 @@
-// Reddit 人生微信稿的 AI 编辑层：一次给整篇文章的全部候选打分，排序与过线由代码决定。
+// Reddit 人生微信稿的 AI 编辑层：每帖一次评完全部回答，SparkHub 负责筛选及计分。
 // JSON 重试、模型调用和提示词寻址均复用博客生成基础设施；本模块只持有该栏目的判断契约。
 import { readPromptTemplate } from "./ai_blog_writer.ts";
 import { generateJsonStageWithRetries, writeAiArtifact } from "./ai_json_stage.ts";
+import path from "node:path";
+import type { SparkhubRedditLifePost } from "./sparkhub_client.ts";
 import { compact } from "./blog_common.ts";
 import { parseModelJsonObject } from "./compose_common.ts";
 import { REDDIT_LIFE_WECHAT_TOTAL_POSTS, type RedditLifeCandidate } from "./reddit_life_wechat_compose.ts";
 
 const PROMPT_TASK = "reddit-life-wechat-selection";
-const EXCERPT_STORY_LIMIT = 10;
-const EXCERPT_CHARS = 320;
-
 /** 过线分。低于它的候选即使排得进前几名也不收录，宁缺毋滥。 */
 export const REDDIT_LIFE_WECHAT_MIN_SCORE = 60;
 
@@ -145,54 +144,48 @@ export function splitRedditLifeWechatCandidates(candidates: RedditLifeCandidate[
   return candidates.length ? [candidates] : [];
 }
 
-function storyExcerpts(body: string): string[] {
-  return body
-    .split(/\n+(?=\d+\\?\.\s)/)
-    .slice(0, EXCERPT_STORY_LIMIT)
-    .map(story => compact(story.replace(/^\d+\\?\.\s*/, "")).slice(0, EXCERPT_CHARS));
+export function parseAnswerRatings(raw: string, count: number) {
+  const data = parseModelJsonObject(raw, "Reddit life answer ratings");
+  function integer(value: unknown, min = 0, max = 100) {
+    if (typeof value !== "number" || !Number.isInteger(value) || value < min || value > max) throw new Error("invalid answer rating number");
+    return value;
+  }
+  const restriction = data.restriction;
+  if (typeof restriction !== "string" || !["none", "region", "temporary", "controversial", "specialist", "niche"].includes(restriction))
+    throw new Error("invalid question restriction");
+  if (!Array.isArray(data.answers) || data.answers.length !== count) throw new Error("ratings must cover every answer");
+  const answers = data.answers.map(item => {
+    if (!Array.isArray(item) || item.length !== 4) throw new Error("invalid rating tuple");
+    const [id, score, category, group] = item;
+    if (typeof category !== "string" || !/^[ABCDE]$/.test(category)) throw new Error("invalid answer category");
+    return { id: integer(id, 1, count), score: integer(score), category, group: integer(group, 1, count) };
+  });
+  if (new Set(answers.map(row => row.id)).size !== count) throw new Error("duplicate answer id");
+  return {
+    ratings: { question: integer(data.question), diversity: integer(data.diversity), restriction, answers },
+    reason: reason(data.reason, 1).slice(0, 2000),
+  };
 }
 
-function candidateEvidence(candidates: RedditLifeCandidate[]): string {
-  return candidates
-    .map(candidate => {
-      const stories = storyExcerpts(candidate.body)
-        .map((story, index) => `${index + 1}. ${story}`)
-        .join("\n");
-      return [`## 候选 ${candidate.rank}`, `标题：${candidate.title}`, `社区：r/${candidate.subreddit}`, "刷新后的代表回答：", stories].join("\n");
-    })
-    .join("\n\n");
-}
-
-export async function selectRedditLifeWechatCandidates({
-  candidates,
-  date,
-  model,
-  promptDir,
-  artifactsDir,
-}: {
-  candidates: RedditLifeCandidate[];
-  date: string;
-  model: string;
-  promptDir: string;
-  artifactsDir: string;
-}): Promise<RedditLifeWechatSelection> {
-  if (!candidates.length) throw new Error("Reddit life WeChat selection needs at least one candidate");
-  const template = readPromptTemplate(promptDir, PROMPT_TASK);
-  const prompt = template
-    .replaceAll("{date}", date)
-    .replaceAll("{candidate_count}", String(candidates.length))
-    .replaceAll("{max_posts}", String(REDDIT_LIFE_WECHAT_TOTAL_POSTS))
-    .replaceAll("{min_score}", String(REDDIT_LIFE_WECHAT_MIN_SCORE))
-    .replaceAll("{min_score_below}", String(REDDIT_LIFE_WECHAT_MIN_SCORE - 1))
-    .replaceAll("{source_text}", candidateEvidence(candidates));
-  writeAiArtifact(artifactsDir, PROMPT_TASK, "prompt.md", prompt);
-  return generateJsonStageWithRetries({
+export async function rateRedditLifePost(post: SparkhubRedditLifePost, model: string, promptDir: string, artifactsDir: string) {
+  if (!post.content_sha256) throw new Error(`missing answer hash for ${post.post_id}`);
+  const answers = post.content_md.split(/\n+(?=\d+\\?\.\s)/).flatMap(item => {
+    const match = item.trim().match(/^\d+\\?\.\s+([\s\S]*)$/);
+    return match?.[1] ? [match[1].trim()] : [];
+  });
+  if (!answers.length) throw new Error("no numbered answers to score");
+  const evidence = JSON.stringify({ title: post.title, subreddit: post.subreddit, answers: answers.map((text, index) => [index + 1, text]) });
+  const prompt = readPromptTemplate(promptDir, PROMPT_TASK).replace("{source_text}", () => evidence);
+  const dir = artifactsDir ? path.join(artifactsDir, String(post.id)) : "";
+  writeAiArtifact(dir, PROMPT_TASK, "prompt.md", prompt);
+  const result = await generateJsonStageWithRetries({
     task: PROMPT_TASK,
-    stage: "Reddit life WeChat selection",
+    stage: "Reddit life answer ratings",
     artifactPrefix: "selection",
     prompt,
     model,
-    artifactsDir,
-    parse: content => parseRedditLifeWechatSelection(content, candidates.length),
+    artifactsDir: dir,
+    parse: content => parseAnswerRatings(content, answers.length),
   });
+  return { post_id: post.post_id, content_sha256: post.content_sha256, model, ...result };
 }

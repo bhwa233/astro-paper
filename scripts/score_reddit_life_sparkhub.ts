@@ -16,15 +16,8 @@ import {
   writeStdout,
 } from "./blog_common.ts";
 import { envAiConfig } from "./blog_ai_client.ts";
-import {
-  getRedditLifeScoringCandidates,
-  reportRedditLifeScores,
-  sparkhubEndpoint,
-  type SparkhubRedditLifePost,
-  type SparkhubRefreshItem,
-} from "./sparkhub_client.ts";
-import { selectRedditLifeWechatCandidates, type RedditLifeWechatScoredPost } from "./reddit_life_wechat_selection.ts";
-import type { RedditLifeCandidate } from "./reddit_life_wechat_compose.ts";
+import { getRedditLifeScoringCandidates, reportRedditLifeScores, sparkhubEndpoint, type SparkhubRefreshItem } from "./sparkhub_client.ts";
+import { rateRedditLifePost } from "./reddit_life_wechat_selection.ts";
 
 function args(): { date: string; model: string; artifactsDir: string } {
   const parsed = parseArgs();
@@ -35,29 +28,6 @@ function args(): { date: string; model: string; artifactsDir: string } {
     model: envAiConfig().model,
     artifactsDir: stringArg(parsed, "artifacts-dir") || "",
   };
-}
-
-async function scoreBatch(posts: SparkhubRedditLifePost[], date: string, model: string, artifactsDir: string) {
-  const candidates: RedditLifeCandidate[] = posts.map((post, index) => {
-    if (!post.permalink || !post.content_sha256) throw new Error(`candidate ${post.post_id} has no permalink or answer hash`);
-    return {
-      rank: index + 1,
-      postId: post.post_id,
-      title: post.title,
-      subreddit: post.subreddit,
-      numComments: post.num_comments ?? 0,
-      permalink: post.permalink,
-      body: post.content_md,
-      answerSha256: post.content_sha256,
-    };
-  });
-  const selection = await selectRedditLifeWechatCandidates({ candidates, date, model, promptDir: path.join(repoRoot(), "prompts/blog"), artifactsDir });
-  const byRank = new Map<number, RedditLifeWechatScoredPost>(selection.scores.map(item => [item.rank, item]));
-  return posts.map((post, index) => {
-    const score = byRank.get(index + 1);
-    if (!score || !post.content_sha256) throw new Error(`missing score for ${post.post_id}`);
-    return { post_id: post.post_id, content_sha256: post.content_sha256, score: score.score, reason: score.reason, model };
-  });
 }
 
 async function main(): Promise<void> {
@@ -86,17 +56,16 @@ async function main(): Promise<void> {
     const scored: string[] = [];
     const skipped: Array<{ post_id: string; reason: string }> = [];
     // Refresh batches isolate each post, so a model/report failure cannot block its neighbours.
-    const batches = isolated ? posts.map(post => [post]) : posts.length ? [posts] : [];
-    await mapWithConcurrency(batches, envPositiveInt("REDDIT_AI_CONCURRENCY", 3), async batch => {
+    await mapWithConcurrency(posts, envPositiveInt("REDDIT_AI_CONCURRENCY", 3), async post => {
       try {
-        const items = await scoreBatch(batch, archiveDate, model, isolated && artifactsDir ? path.join(artifactsDir, String(batch[0].id)) : artifactsDir);
-        const report = await reportRedditLifeScores(items);
+        const item = await rateRedditLifePost(post, model, path.join(repoRoot(), "prompts/blog"), artifactsDir);
+        const report = await reportRedditLifeScores([item]);
         scored.push(...report.scored);
         skipped.push(...report.skipped);
       } catch (error) {
         if (!isolated) throw error;
         const reason = error instanceof Error ? error.message : String(error);
-        const post = batch[0];
+
         skipped.push({ post_id: post.post_id, reason });
         // Keep failed scoring visible without allowing a stale hash to overwrite a newer refresh.
         if (post.content_sha256) {
@@ -108,7 +77,7 @@ async function main(): Promise<void> {
             );
           }
         }
-        writeStderr(`[reddit-life-score] ${batch[0].post_id}: ${reason}\n`);
+        writeStderr(`[reddit-life-score] ${post.post_id}: ${reason}\n`);
       }
     });
     writeStderr(`[reddit-life-score] ${archiveDate}: ${scored.length} scored, ${skipped.length} skipped\n`);

@@ -3,6 +3,7 @@ import test from "node:test";
 
 import {
   parseRedditLifeWechatSelection,
+  parseAnswerRatings,
   rankedRedditLifeCandidates,
   splitRedditLifeWechatCandidates,
   validateLegacyRedditLifeWechatSelection,
@@ -71,4 +72,14 @@ test("Reddit life WeChat keeps up to five AI-ranked posts in one ordered draft",
     [[1, 2, 3, 4, 5]]
   );
   assert.throws(() => splitRedditLifeWechatCandidates(candidates(6)), /at most 5 selected posts/);
+});
+
+test("answer ratings require complete unique IDs before caching", () => {
+  const parse = (answers: unknown[]) => parseAnswerRatings(JSON.stringify({ question: 88, diversity: 70, restriction: "none", reason: "依据", answers }), 2);
+  const first = [1, 95, "A", 1];
+  assert.deepEqual(parse([[2, 65, "C", 1], first]).ratings.answers[0], { id: 2, score: 65, category: "C", group: 1 });
+  assert.throws(() => parse([first]));
+  assert.throws(() => parse([first, first]));
+  assert.throws(() => parse([first, [2, 101, "A", 2]]));
+  assert.throws(() => parse([first, [2, 95, "X", 2]]));
 });

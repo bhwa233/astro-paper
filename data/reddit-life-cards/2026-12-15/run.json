@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-15",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 13,
+    "wechat_channels": 13,
+    "wechat_mp": 9
+  },
+  "gap": 11,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [],
+  "failures": [
+    {
+      "id": 2284,
+      "postId": "1yidewp",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 1747,
+      "postId": "1y23nni",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 1727,
+      "postId": "1y1tzg3",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 1651,
+      "postId": "1xzvb5z",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    },
+    {
+      "id": 1618,
+      "postId": "1xz6ygi",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video selection model output is not valid JSON: Unexpected end of JSON input"
+    }
+  ]
+}

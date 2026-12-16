@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "archiveDate": "2026-12-15",
+  "timeZone": "America/Los_Angeles",
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "f6086b664eba8df8c08d4f090972725a18869bfc",
+    "workflowRun": "49698513723",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-12-15-life.md"
+  },
+  "rawSources": {
+    "upstreamLifeMarkdown": "data/reddit-life-wechat/2026-12-15/upstream-life.md"
+  },
+  "selection": {
+    "model": "",
+    "candidateCount": 1,
+    "minScore": 60,
+    "scores": [
+      {
+        "rank": 1,
+        "score": 88,
+        "reason": "晨间微习惯话题长尾价值高且零门槛，回答涵盖不看手机、早到上班、叠被子和剥鸡蛋等贴近中国普通人日常的实用细节与趣味故事，代入感和可借鉴性极强。"
+      }
+    ]
+  },
+  "posts": []
+}

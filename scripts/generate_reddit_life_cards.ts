@@ -67,6 +67,7 @@ type Result = {
   manifestPath: string;
   generated: number;
   failed: number;
+  remaining: number;
   rendered: boolean;
 };
 
@@ -99,7 +100,15 @@ export async function generateRedditLifeCards({
   const existing = !force && fs.existsSync(manifestFile) ? (JSON.parse(fs.readFileSync(manifestFile, "utf8")) as RedditLifeCardsRunManifest) : undefined;
   if (existing && existing.complete !== false) {
     writeStderr(`[reddit-life-cards] ${date}: reusing ${manifestRel} (${existing.items.length} posts); pass --force to regenerate`);
-    return { date, status: "reused", manifestPath: manifestRel, generated: existing.items.length, failed: existing.failures.length, rendered: false };
+    return {
+      date,
+      status: "reused",
+      manifestPath: manifestRel,
+      generated: existing.items.length,
+      failed: existing.failures.length,
+      remaining: 0,
+      rendered: false,
+    };
   }
 
   const backlog = await getRedditLifeCardBacklog(target);
@@ -107,9 +116,9 @@ export async function generateRedditLifeCards({
     `[reddit-life-cards] ${date}: ready ${JSON.stringify(backlog.ready)}, target ${target}, gap ${backlog.gap}, candidates ${backlog.candidates.length}`
   );
   if (backlog.gap === 0) {
-    if (!existing) return { date, status: "full", manifestPath: "", generated: 0, failed: 0, rendered: false };
+    if (!existing) return { date, status: "full", manifestPath: "", generated: 0, failed: 0, remaining: 0, rendered: false };
     writeJson(manifestFile, { ...existing, complete: true });
-    return { date, status: "reused", manifestPath: manifestRel, generated: existing.items.length, failed: 0, rendered: false };
+    return { date, status: "reused", manifestPath: manifestRel, generated: existing.items.length, failed: 0, remaining: 0, rendered: false };
   }
 
   const currentHashes = new Map(backlog.candidates.map(post => [post.id, post.content_sha256]));
@@ -180,7 +189,9 @@ export async function generateRedditLifeCards({
     }
   }
 
-  const complete = items.length - previousCount >= needed;
+  const generatedNow = items.length - previousCount;
+  const remaining = needed - generatedNow;
+  const complete = remaining === 0;
   const manifest: RedditLifeCardsRunManifest = {
     version: MANIFEST_VERSION,
     archiveDate: date,
@@ -200,9 +211,7 @@ export async function generateRedditLifeCards({
     }),
   };
   writeJson(manifestFile, manifest);
-  writeStderr(
-    `[reddit-life-cards] ${date}: ${items.length - previousCount}/${needed} remaining cards generated, ${previousCount} reused, ${failures.length} failed`
-  );
+  writeStderr(`[reddit-life-cards] ${date}: ${generatedNow}/${needed} remaining cards generated, ${previousCount} reused, ${failures.length} failed`);
   // Commit/attach successful cards before flagging an incomplete batch in CI.
   // A rerun resumes this manifest and never asks the model to redo accepted cards.
   if (items.length === 0 && !deferred) {
@@ -210,11 +219,12 @@ export async function generateRedditLifeCards({
   }
   return {
     date,
-    status: complete ? "processed" : deferred ? "deferred" : "partial",
+    status: complete ? "processed" : deferred && failures.length === 0 ? "deferred" : "partial",
     manifestPath: items.length ? manifestRel : "",
     generated: items.length,
     failed: failures.length,
-    rendered: items.length > previousCount,
+    remaining,
+    rendered: generatedNow > 0,
   };
 }
 

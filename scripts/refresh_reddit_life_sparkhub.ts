@@ -86,6 +86,7 @@ async function rewrite(post: RedditPostEvidence, template: string, date: string,
     artifactsDir,
     jitterMs: 1_000,
     maxTokens: 12_000,
+    geminiThinkingLevel: "low",
     parse: raw => {
       const item = parseRedditItemOutcome(raw, PROMPT_RANK, category.summaryMinChars, category.summaryFormat);
       if (!item) return { error: "Model excluded this post by topic" };

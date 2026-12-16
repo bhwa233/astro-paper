@@ -185,6 +185,7 @@ export async function selectRedditLifeVideoCards({
     model,
     artifactsDir,
     maxTokens: count * 4_096,
+    geminiThinkingLevel: "low",
     parse: content => parseRedditLifeVideoSelection(content, questions, count),
   });
 }
@@ -229,6 +230,7 @@ export async function selectRedditLifeCards({
     model,
     artifactsDir,
     maxTokens: 4_096,
+    geminiThinkingLevel: "low",
     parse: content => parseRedditLifeVideoSelection(content, [question], 1, redditLifeCardCount),
   });
   return selection.issues[0]!;

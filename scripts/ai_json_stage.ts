@@ -5,7 +5,7 @@ import fs from "node:fs";
 import { createHash, randomUUID } from "node:crypto";
 import path from "node:path";
 import { ensureDir, envPositiveInt, sleep, writeStderr } from "./blog_common.ts";
-import { type AiCallResult, AiOutputError, callBlogAiWithFailover, envAiConfig, envFallbackAiConfig } from "./blog_ai_client.ts";
+import { type AiCallResult, AiOutputError, callBlogAiWithFailover, DEFAULT_MAX_TOKENS, envAiConfig, envFallbackAiConfig } from "./blog_ai_client.ts";
 
 export function writeAiArtifact(artifactsDir: string, task: string, name: string, content: string): string {
   if (!artifactsDir) return "";
@@ -15,7 +15,12 @@ export function writeAiArtifact(artifactsDir: string, task: string, name: string
   return file;
 }
 
-export async function callAi(prompt: string, model: string, jsonMode = false, limits?: { maxRequests: number; maxTokens?: number }): Promise<AiCallResult> {
+export async function callAi(
+  prompt: string,
+  model: string,
+  jsonMode = false,
+  limits?: { maxRequests: number; maxTokens?: number; geminiThinkingLevel?: "low" }
+): Promise<AiCallResult> {
   const result = await callBlogAiWithFailover({
     prompt,
     primaryConfig: envAiConfig(),
@@ -54,6 +59,7 @@ export type JsonStageOptions<T> = {
   /** 逐条目并发调用时给一个上界，避开同批重试的惊群。 */
   jitterMs?: number;
   maxTokens?: number;
+  geminiThinkingLevel?: "low";
   /** 不给就抛错；给了则由它把「重试用尽」翻译成一个可继续处理的值（Reddit 逐帖降级）。 */
   onExhausted?: (message: string) => T;
 };
@@ -68,6 +74,7 @@ export async function generateJsonStageWithRetries<T>({
   parse,
   jitterMs = 0,
   maxTokens,
+  geminiThinkingLevel,
   onExhausted,
 }: JsonStageOptions<T>): Promise<T> {
   const attempts = Math.min(retryAttempts(), 2);
@@ -79,7 +86,19 @@ export async function generateJsonStageWithRetries<T>({
   const fallback = envFallbackAiConfig();
   const cacheKey = createHash("sha256")
     .update(
-      JSON.stringify([2, primary.revision, task, primary.baseUrl, primary.model, primary.apiStyle, fallback.baseUrl, fallback.model, fallback.apiStyle, prompt])
+      JSON.stringify([
+        2,
+        primary.revision,
+        task,
+        primary.baseUrl,
+        primary.model,
+        primary.apiStyle,
+        fallback.baseUrl,
+        fallback.model,
+        fallback.apiStyle,
+        prompt,
+        ...(geminiThinkingLevel ? [geminiThinkingLevel] : []),
+      ])
     )
     .digest("hex");
   const cacheFile = cacheDir ? path.join(cacheDir, `${cacheKey}.json`) : "";
@@ -96,12 +115,18 @@ export async function generateJsonStageWithRetries<T>({
   }
   let lastError = "";
   let attemptPrompt = prompt;
+  let attemptMaxTokens = maxTokens;
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
     await sleep(retryDelayMs(attempt, jitterMs));
     if (attempt > 1) writeAiArtifact(artifactsDir, task, `${artifactPrefix}-retry-prompt-attempt-${attempt}.md`, attemptPrompt);
     let content: string;
+    let finishReason: string | undefined;
     try {
-      content = (await callAi(attemptPrompt, model, true, { maxRequests: attempt === 1 ? 2 : 1, maxTokens })).content;
+      ({ content, finishReason } = await callAi(attemptPrompt, model, true, {
+        maxRequests: attempt === 1 ? 2 : 1,
+        maxTokens: attemptMaxTokens,
+        geminiThinkingLevel,
+      }));
     } catch (error) {
       if (!(error instanceof AiOutputError)) {
         const message = error instanceof Error ? error.message : String(error);
@@ -111,9 +136,13 @@ export async function generateJsonStageWithRetries<T>({
       }
       // Some gateways wrap a valid object in prose. The stage parser still validates the full contract.
       content = error.responseText || "";
+      finishReason = error.finishReason;
     }
     try {
       writeAiArtifact(artifactsDir, task, `${artifactPrefix}-response-attempt-${attempt}.json`, content);
+      if (finishReason === "length" && attemptMaxTokens !== undefined) {
+        throw new Error(`AI response reached the output limit of ${attemptMaxTokens} tokens (finishReason=length)`);
+      }
       const value = parse(content);
       if (cacheFile) {
         try {
@@ -128,6 +157,11 @@ export async function generateJsonStageWithRetries<T>({
       lastError = error instanceof Error ? error.message : String(error);
       writeAiArtifact(artifactsDir, task, `${artifactPrefix}-error-attempt-${attempt}.txt`, lastError);
       if (attempt < attempts) {
+        if (finishReason === "length" && attemptMaxTokens !== undefined && attemptMaxTokens < DEFAULT_MAX_TOKENS) {
+          attemptMaxTokens = Math.min(attemptMaxTokens * 2, DEFAULT_MAX_TOKENS);
+          writeStderr(`WARN: ${stage} attempt ${attempt}/${attempts} reached the output limit; retrying with ${attemptMaxTokens} tokens`);
+          continue;
+        }
         attemptPrompt = `${prompt.trim()}\n\n---\n\n上一轮 ${stage} 输出无法通过 JSON 解析或质量校验，原因：${lastError}\n请重新返回完整、合法且字段齐全的 JSON 对象，不要输出解释或代码围栏。`;
         writeStderr(`WARN: ${stage} attempt ${attempt}/${attempts} failed; retrying with JSON validation feedback: ${lastError}`);
       }

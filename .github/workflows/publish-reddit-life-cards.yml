@@ -177,6 +177,7 @@ jobs:
             const result = JSON.parse(fs.readFileSync("reddit-life-cards-result.json", "utf8"));
             lines.push(`- Status: ${result.status}`);
             lines.push(`- Generated: ${result.generated}, failed: ${result.failed}`);
+            lines.push(`- Remaining gap: ${result.remaining}`);
           }
           if (fs.existsSync(file)) {
             const manifest = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -216,7 +217,7 @@ jobs:
           import fs from "node:fs";
           const result = JSON.parse(fs.readFileSync("reddit-life-cards-result.json", "utf8"));
           if (result.status === "partial") {
-            console.error("Card batch is incomplete; successful cards were saved and attached. Rerun to resume.");
+            console.error(`Card batch incomplete: ${result.failed} failed, ${result.remaining} still needed. Rerun to resume.`);
             process.exit(1);
           }
           NODE

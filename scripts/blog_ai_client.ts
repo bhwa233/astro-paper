@@ -78,7 +78,8 @@ type AiRetryableError = Error & { retryAfterMs?: number };
 export class AiOutputError extends Error {
   constructor(
     message: string,
-    readonly responseText?: string
+    readonly responseText?: string,
+    readonly finishReason?: string
   ) {
     super(message);
   }
@@ -138,6 +139,7 @@ async function callBlogAiOnce({
   apiStyle = "chat",
   timeoutMs = envPositiveNumber("AI_TIMEOUT_MS", 120_000),
   maxTokens = envMaxTokens(),
+  geminiThinkingLevel,
   jsonMode = false,
   revision,
   scope,
@@ -150,6 +152,7 @@ async function callBlogAiOnce({
   apiStyle?: AiApiStyle;
   timeoutMs?: number;
   maxTokens?: number | null;
+  geminiThinkingLevel?: "low";
   jsonMode?: boolean;
   revision?: number;
   scope?: string;
@@ -173,6 +176,9 @@ async function callBlogAiOnce({
       prompt,
       ...(supportsTemperature ? { temperature: 0.4 } : {}),
       ...(maxTokens === null ? {} : { maxOutputTokens: maxTokens }),
+      ...(geminiThinkingLevel && apiStyle === "gemini" && /^gemini-[34][.-]/i.test(model)
+        ? { providerOptions: { google: { thinkingConfig: { thinkingLevel: geminiThinkingLevel } } } }
+        : {}),
       ...(jsonMode ? { output: Output.json() } : {}),
       maxRetries: 0,
       timeout: timeoutMs,
@@ -192,7 +198,7 @@ async function callBlogAiOnce({
       },
       result.text.trim() ? "completed" : "invalid_response"
     );
-    if (!result.text.trim()) throw new AiOutputError("AI response missing message content");
+    if (!result.text.trim()) throw new AiOutputError("AI response missing message content", result.text, result.finishReason);
     return { content: result.text, usage, finishReason: result.finishReason };
   } catch (error) {
     if (error instanceof Error && (error.name === "AbortError" || error.message === "This operation was aborted")) {
@@ -224,7 +230,7 @@ async function callBlogAiOnce({
       // jsonMode 下 SDK 只说 "could not parse the response"，看不出是被安全策略拦下、
       // 截断在半截 JSON，还是模型直接写了散文。带上 finishReason 和原始输出才能定位。
       const finishReason = error.finishReason || "unknown";
-      throw new AiOutputError(`${error.message} finishReason=${finishReason}`, error.text);
+      throw new AiOutputError(`${error.message} finishReason=${finishReason}`, error.text, finishReason);
     }
     if (error instanceof Error) throw new Error(`AI request failed: ${error.message}`);
     throw new Error(`AI request failed: ${String(error)}`);
@@ -279,6 +285,7 @@ export async function callBlogAiWithFailover({
   fallbackConfig = envFallbackAiConfig(),
   timeoutMs = envPositiveNumber("AI_TIMEOUT_MS", 120_000),
   maxTokens = envMaxTokens(),
+  geminiThinkingLevel,
   jsonMode = false,
   fallbackEnabled,
   maxRequests = Infinity,
@@ -288,6 +295,7 @@ export async function callBlogAiWithFailover({
   fallbackConfig?: AiConfig;
   timeoutMs?: number;
   maxTokens?: number | null;
+  geminiThinkingLevel?: "low";
   jsonMode?: boolean;
   fallbackEnabled?: boolean;
   maxRequests?: number;
@@ -310,7 +318,7 @@ export async function callBlogAiWithFailover({
     for (;;) {
       try {
         requests += 1;
-        const result = await callBlogAiOnce({ prompt, ...primaryConfig, timeoutMs, maxTokens, jsonMode });
+        const result = await callBlogAiOnce({ prompt, ...primaryConfig, timeoutMs, maxTokens, geminiThinkingLevel, jsonMode });
         const retried = transientRetries > 0 || cooldownRetries > 0;
         return { ...result, config: primaryConfig, usedFallback: false, primaryError: retried ? primaryError : undefined };
       } catch (error) {
@@ -353,7 +361,7 @@ export async function callBlogAiWithFailover({
   }
 
   try {
-    const result = await callBlogAiOnce({ prompt, ...fallbackConfig, timeoutMs, maxTokens, jsonMode });
+    const result = await callBlogAiOnce({ prompt, ...fallbackConfig, timeoutMs, maxTokens, geminiThinkingLevel, jsonMode });
     return { ...result, config: fallbackConfig, usedFallback: true, primaryError: primaryError || primaryConfigError };
   } catch (error) {
     if (error instanceof Error) throw withPriorFailureContext(error, primaryError || primaryConfigError);

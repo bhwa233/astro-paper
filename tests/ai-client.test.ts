@@ -220,6 +220,56 @@ test("JSON generation stages regenerate invalid output on the primary and retain
   assert.match(artifact("retry-prompt-attempt-2.md"), /完整、合法且字段齐全/);
 });
 
+// Gemini spent the entire 2026-12-15 Reddit card response budget on reasoning, leaving no JSON to parse.
+test("a token-limited Gemini JSON stage retries with more output tokens", async () => {
+  const requests: Array<{ maxOutputTokens: number; thinkingConfig: { thinkingLevel: string } }> = [];
+  const model = "gemini-4-hydrogen";
+  const result = await withMocks(
+    {
+      env: {
+        AI_API_KEY: "test-key",
+        AI_CONFIG_SCOPE: "reddit",
+        AI_CONFIG_JSON: JSON.stringify({
+          revision: 1,
+          config: {
+            providers: { primary: { baseUrl: "https://generativelanguage.googleapis.com/v1beta", protocol: "gemini", credential: "AI_API_KEY" } },
+            bindings: { reddit: { primary: { provider: "primary", model }, fallback: null } },
+          },
+        }),
+        AI_RETRY_ATTEMPTS: "2",
+        AI_RETRY_DELAY_MS: "0",
+        AI_SUCCESS_CACHE_DIR: undefined,
+      },
+      fetch: async (_input, init) => {
+        requests.push(JSON.parse(String(init?.body)).generationConfig);
+        const exhausted = requests.length === 1;
+        return Response.json({
+          candidates: [{ content: { role: "model", parts: exhausted ? [] : [{ text: '{"ok":true}' }] }, finishReason: exhausted ? "MAX_TOKENS" : "STOP" }],
+        });
+      },
+    },
+    () =>
+      generateJsonStageWithRetries({
+        task: "reddit-life-cards",
+        stage: "Reddit life cards",
+        artifactPrefix: "cards",
+        prompt: "Return one JSON object.",
+        model,
+        artifactsDir: "",
+        maxTokens: 4_096,
+        geminiThinkingLevel: "low",
+        parse: (content: string) => JSON.parse(content) as { ok: boolean },
+      })
+  );
+
+  assert.equal(result.ok, true);
+  assert.deepEqual(
+    requests.map(request => request.maxOutputTokens),
+    [4_096, 8_192]
+  );
+  assert.ok(requests.every(request => request.thinkingConfig.thinkingLevel.toLowerCase() === "low"));
+});
+
 test("JSON stage resumes validated successes, excludes failures and invalidates changed prompts", async () => {
   const cacheDir = tempDir("ai-success-cache");
   let calls = 0;

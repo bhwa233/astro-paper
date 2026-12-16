@@ -57,7 +57,7 @@ test("an interrupted card batch retains accepted cards and retries only its rema
   const invoke = () => generateRedditLifeCards({ repo, date, target: 2, model: "test-model", promptDir: "unused" });
   await withMocks(
     {
-      env: { SPARKHUB_API_URL: "https://sparkhub.test", SPARKHUB_DASHBOARD_TOKEN: "test" },
+      env: { SPARKHUB_API_URL: "https://sparkhub.test", SPARKHUB_DASHBOARD_TOKEN: "test", REDDIT_CARD_MAX_CANDIDATES: "1" },
       fetch: async input => {
         assert.match(String(input), /\/cards\/backlog\?/); // No paid AI request for accepted cards.
         return Response.json({
@@ -66,13 +66,20 @@ test("an interrupted card batch retains accepted cards and retries only its rema
             target: 2,
             ready: {},
             gap,
-            candidates: [{ id: 1, content_sha256: "accepted-hash" }, ...(gap === 2 ? [{ id: 2, post_id: "incomplete", title: "问题", content_md: "" }] : [])],
+            candidates: [
+              { id: 1, content_sha256: "accepted-hash" },
+              ...(gap === 2 ? [{ id: 2, post_id: "incomplete", title: "问题", content_md: "" }, { id: 3 }] : []),
+            ],
           },
         });
       },
     },
     async () => {
-      assert.equal((await invoke()).status, "partial");
+      // A failed attempt at the batch limit must still report a failure and the unfilled gap.
+      const result = await invoke();
+      assert.equal(result.status, "partial");
+      assert.equal(result.remaining, 1);
+      assert.equal(result.rendered, false);
       const partial = JSON.parse(fs.readFileSync(manifestPath, "utf8")) as RedditLifeCardsRunManifest;
       assert.deepEqual(partial.items, [accepted]);
       assert.equal(partial.failures[0].id, 2);

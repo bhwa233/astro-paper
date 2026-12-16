@@ -3,12 +3,12 @@
   "archiveDate": "2026-12-16",
   "target": 20,
   "readyBefore": {
-    "douyin": 17,
-    "wechat_channels": 17,
-    "wechat_mp": 13
+    "douyin": 22,
+    "wechat_channels": 22,
+    "wechat_mp": 18
   },
   "gap": 7,
-  "complete": false,
+  "complete": true,
   "model": "gemini-4-hydrogen",
   "items": [
     {
@@ -557,6 +557,234 @@
           "sha256": "a157c648aa76602966c42d65fb275d08a245891d69d73945fead4154e92b0015"
         }
       ]
+    },
+    {
+      "id": 2550,
+      "postId": "1ylwyki",
+      "contentSha256": "e91c42c2643eb8b3cdfd20e2313bb703cffb2793a0e7efb087ec7d5a6beae68a",
+      "question": "有哪些体验你曾以为人人都这样，直到后来才发现并非如此？",
+      "title": "以为人人都这样，其实感官和大脑差很大",
+      "summary": "从日常痛感到内心独白与画面想象，每个人感知世界和情绪的方式天差地别，并非人人如此。",
+      "tags": [
+        "认知思维",
+        "身心健康",
+        "人性观察",
+        "冷知识",
+        "反常识"
+      ],
+      "answerCount": 9,
+      "cards": [
+        {
+          "index": 1,
+          "body": "一直以为人人都长期带着轻微疼痛。有人给疼痛打 0 到 10 分时以为 0 分是日常痛感，肋骨骨折去医院只报 3 或 4 分，后来才知 0 分是完全不痛，自己每天的最低痛感就在 5 分左右。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "晚上看灯光时总能看到一圈奇怪的射线状光芒，一直以为是睫毛把光线折弯了，后来才知道那是散光。小时候晚上坐车，还会对着路灯拉出的线条在起雾的车窗上画棋盘格。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "以为人人脑子里都有不停说话的内心独白，得知有人根本不用文字思考时十分震惊。有人的脑海里甚至不止一个声音，同时列出出错的事、循环播放黑历史、在后台放音乐外加实时旁白。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "快成年才发现自己有联觉：摸棉球会听见像麦克风靠近音箱的刺耳啸叫，幼儿园说棉球“太吵”还被大人训斥，十多年一直以为自己疯了。还有人不仅能看见味道的颜色，还能摸出声音和文字的质感。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "每个人感受情绪的强度天差地别。有人接受辩证行为疗法后才明白，情绪就像大家都在遛的隐形狗：别人牵着温顺小狗，你牵着会把你拽倒的巨犬，因为看不见别人的狗，只能一直自责自己连狗都遛不好。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "患有心盲症，脑海里完全无法想象画面，身为画家只能靠肌肉记忆硬练出不看参考图画画的本事。而另一类人画面感极强，不仅能看见，一旦听人说“想象自己在吃屎”，那股味道和触感都会在舌尖挥之不去。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "听力极其敏锐，能听见甲虫在沙子上爬行和充电器的电流声。有人发现 Apple Watch 自带分贝计激动坏了，结果测出自己疼痛阈值只有 70 分贝，远低于常人，只能随身带耳塞并分给孩子。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "有人发呆时能真正“什么都不想”，脑子一片空白；无法放空的人却难以理解——只要不刻意想正事，脑子里就会自动开启实时旁白、循环半首歌，实在没东西想就默数步数，连冥想都停不下来。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "一直以为指出别人事实错误是善意，后来才发现很多人将其视为贬低或冒犯，“未经请求的建议听起来就像批评”。还有年轻女性专家读博期间被连本科学位都没有的人天天纠正，实在令人无语。",
+          "sourceIndex": 7,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-00.png",
+          "sha256": "32c1bcdf29a8a2a27220b41faf02a5c1d4ab6fd8f79a966747e132fc63abf66f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-01.png",
+          "sha256": "0a4033bc5df68bc0645672ee17095a84dc8f340e6a9c900f50b5e73fee76dd0c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-02.png",
+          "sha256": "469c1c612d9acba37a1901842f47fbef431cb29c8751067bd91194c13d816526"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-03.png",
+          "sha256": "4341b2095a41a3fed3bfe79b30b159e10168b247590770690c16bf603e2e098b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-04.png",
+          "sha256": "2173c064ced97fcda03e45acff0ac59bdafa8e7e7594e572d76af361e898297d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-05.png",
+          "sha256": "3d44d98dfa2328234e4fef7434a84978375ec57c38426860c948c058eea77120"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-06.png",
+          "sha256": "9962f7fdc5109ef741492f9c52204e6e1c8a847888c3bf1b8cff11bab005b8fe"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-07.png",
+          "sha256": "75181f5b99fa4301b5738c7206ac1812befefd2f3401f3fdb3902e93531c9708"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-08.png",
+          "sha256": "bc2461f495dea39247571fe06007650fb0da181fb8cf0b2fc4e0ad4f4f4d2a38"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2550/card-09.png",
+          "sha256": "8a4a5e42114cbd3c694faea66e31d87704566e2975c98d1677b2da93c830a07e"
+        }
+      ]
+    },
+    {
+      "id": 2559,
+      "postId": "1ym6hze",
+      "contentSha256": "d5eec0b7bdf637bd37bad3afd2eb95bbf4fb8133e6af6249199b2c0cc22aae99",
+      "question": "想到自己终有一死，你是如何安慰自己的？",
+      "title": "面对终有一死，有人怕的不是死",
+      "summary": "有人因摆脱琐事与永恒而释怀，也有人在直面病痛或衰老时更害怕继续活着",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "身心健康",
+        "灵魂拷问",
+        "普通人故事"
+      ],
+      "answerCount": 9,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我今年 90 岁了，比起死亡，我更害怕继续活下去。我老伴 81 岁，身患两种绝症，未来三年内就会离开。而我身体却非常健康，什么药都不用吃，按家族女性寿命，很可能还得再活 10 年。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "我是一名脑癌患者，请一定要珍惜生命里的每一刻。指不定哪天，你就会在一次呕吐引发的癫痫后醒来，连路都走不稳，紧接着拿到诊断书。到那时，连你曾最害怕、最想忘掉的瞬间都会给你慰藉。生命是礼物，别浪费。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "“死去”本身不可怕，真正让人发怵的是“濒死”的过程。我不怕棺材骨灰盒，怕的是最后几个月在医院被癌症和化疗折磨、怕车祸时视野变窄、怕连孩子的脸都记不起，或意识清醒地被困在靠机器吊命的躯壳里。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "死亡本身就是安慰。就像我们在德国有时说的那样：“Ledig aller Sorgen”——摆脱一切烦恼。哪怕只是不再需要交税、回邮件、每天发愁晚饭吃什么、也不用再洗堆积如山的碗筷，想想就觉得轻松。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "知道一切总有尽头本身就是慰藉，难以想象活着没有终点会怎样。若要永远活下去，同样令人毛骨悚然；“永恒”和“虚无”某种意义上是一回事。再美好的天堂变成永恒都会是折磨，美剧《善地》就刻画了这一点。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "那句名言从没安慰到我。出生前我没有意识、过往和计划，那时还有机会存在；但现在我有了意识，死亡会把我连同意识永久抹除，仿佛从未存在过，还要抛下认识的一切人。死亡夺走的是出生前本就不存在的东西。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "每个人对生命的承受力就像水桶，容量和经历不同。有人 101 岁依然对活着充满热情；可若一个人在 30 岁时桶就被创伤塞满呢？人们会说他需要看心理医生，可一旦年纪够大，这种态度就突然变得合理。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "状态好时，我觉得自己已尽力，没必要为没做成的事内耗；几代人后一切终将被遗忘，我只需善待他人、尽量享受生活。状态差时我就会陷入恶性循环，想把恐惧当燃料逼自己做得更好，结果因做不到而更沮丧。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "有人说死亡就像大家还在狂欢时你却要提前离开派对，但换个角度想，热闹过后终于能回到家里，不也是一种无比惬意和幸福的感觉吗？",
+          "sourceIndex": 7,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-00.png",
+          "sha256": "5a2480ec2a5f86b74261240d36bf623828dda61ebcad30e4eddf3e0353b53ecc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-01.png",
+          "sha256": "883d3967791143dee585f116510259807bb8cff2fb32eac840d982da5e8dcd19"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-02.png",
+          "sha256": "e6d76fd8b700ed51bfeb5e266890bcaadc4b5337e44f6f335564ebf3de80f656"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-03.png",
+          "sha256": "e320561b576c1d91e8d8fe49e312b2549a7a80c552366942efd524ef106e7fb9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-04.png",
+          "sha256": "f9a9b485e8adc088d511735110cc95ac1eb1b93630ae8f44b1df5173299e689a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-05.png",
+          "sha256": "dde470d63332424c5601eacc45f5820a9431531fd075c012c07dd8095a8564a6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-06.png",
+          "sha256": "549d0efcd34ea5df3b6dc5efbad5d6c4c6448c263c9433ac44dd4073905b31b8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-07.png",
+          "sha256": "77c931aa82cac709148e25077739748d73cd23c66736e49d85f774e698bd8192"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-08.png",
+          "sha256": "75f81231b9ff7f97296f00e5c9980b59c6dfef5f97a21db9d7e184fcacc6963f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-16/2559/card-09.png",
+          "sha256": "a12913d0d47164395be16870259b6d1ec06fa5038f2c65907e6746cb8cb9cb0c"
+        }
+      ]
     }
   ],
   "failures": [],
@@ -802,6 +1030,106 @@
         "asset": "1530-card-09.png",
         "path": "data/reddit-life-cards/2026-12-16/1530/card-09.png",
         "sha256": "a157c648aa76602966c42d65fb275d08a245891d69d73945fead4154e92b0015"
+      },
+      {
+        "asset": "2550-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-00.png",
+        "sha256": "32c1bcdf29a8a2a27220b41faf02a5c1d4ab6fd8f79a966747e132fc63abf66f"
+      },
+      {
+        "asset": "2550-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-01.png",
+        "sha256": "0a4033bc5df68bc0645672ee17095a84dc8f340e6a9c900f50b5e73fee76dd0c"
+      },
+      {
+        "asset": "2550-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-02.png",
+        "sha256": "469c1c612d9acba37a1901842f47fbef431cb29c8751067bd91194c13d816526"
+      },
+      {
+        "asset": "2550-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-03.png",
+        "sha256": "4341b2095a41a3fed3bfe79b30b159e10168b247590770690c16bf603e2e098b"
+      },
+      {
+        "asset": "2550-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-04.png",
+        "sha256": "2173c064ced97fcda03e45acff0ac59bdafa8e7e7594e572d76af361e898297d"
+      },
+      {
+        "asset": "2550-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-05.png",
+        "sha256": "3d44d98dfa2328234e4fef7434a84978375ec57c38426860c948c058eea77120"
+      },
+      {
+        "asset": "2550-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-06.png",
+        "sha256": "9962f7fdc5109ef741492f9c52204e6e1c8a847888c3bf1b8cff11bab005b8fe"
+      },
+      {
+        "asset": "2550-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-07.png",
+        "sha256": "75181f5b99fa4301b5738c7206ac1812befefd2f3401f3fdb3902e93531c9708"
+      },
+      {
+        "asset": "2550-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-08.png",
+        "sha256": "bc2461f495dea39247571fe06007650fb0da181fb8cf0b2fc4e0ad4f4f4d2a38"
+      },
+      {
+        "asset": "2550-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-16/2550/card-09.png",
+        "sha256": "8a4a5e42114cbd3c694faea66e31d87704566e2975c98d1677b2da93c830a07e"
+      },
+      {
+        "asset": "2559-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-00.png",
+        "sha256": "5a2480ec2a5f86b74261240d36bf623828dda61ebcad30e4eddf3e0353b53ecc"
+      },
+      {
+        "asset": "2559-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-01.png",
+        "sha256": "883d3967791143dee585f116510259807bb8cff2fb32eac840d982da5e8dcd19"
+      },
+      {
+        "asset": "2559-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-02.png",
+        "sha256": "e6d76fd8b700ed51bfeb5e266890bcaadc4b5337e44f6f335564ebf3de80f656"
+      },
+      {
+        "asset": "2559-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-03.png",
+        "sha256": "e320561b576c1d91e8d8fe49e312b2549a7a80c552366942efd524ef106e7fb9"
+      },
+      {
+        "asset": "2559-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-04.png",
+        "sha256": "f9a9b485e8adc088d511735110cc95ac1eb1b93630ae8f44b1df5173299e689a"
+      },
+      {
+        "asset": "2559-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-05.png",
+        "sha256": "dde470d63332424c5601eacc45f5820a9431531fd075c012c07dd8095a8564a6"
+      },
+      {
+        "asset": "2559-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-06.png",
+        "sha256": "549d0efcd34ea5df3b6dc5efbad5d6c4c6448c263c9433ac44dd4073905b31b8"
+      },
+      {
+        "asset": "2559-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-07.png",
+        "sha256": "77c931aa82cac709148e25077739748d73cd23c66736e49d85f774e698bd8192"
+      },
+      {
+        "asset": "2559-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-08.png",
+        "sha256": "75f81231b9ff7f97296f00e5c9980b59c6dfef5f97a21db9d7e184fcacc6963f"
+      },
+      {
+        "asset": "2559-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-16/2559/card-09.png",
+        "sha256": "a12913d0d47164395be16870259b6d1ec06fa5038f2c65907e6746cb8cb9cb0c"
       }
     ]
   }

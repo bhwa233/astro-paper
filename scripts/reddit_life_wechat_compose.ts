@@ -10,12 +10,12 @@ export const REDDIT_LIFE_WECHAT_TITLE_BRAND = "Reddit 问答精选";
 // 微信图文标题上限 64 字符。品牌在末尾，超长时只截帖子标题那段。
 const WECHAT_TITLE_LIMIT = 64;
 const TITLE_ELLIPSIS = "…";
-// 一卷收录五帖，每帖最多保留前 30 条回答。
-// 30 只是上界：五帖各 30 条渲染出来会撞上微信 20000 字符上限，实际条数由编排层
+// 一卷收录五帖，每帖最多保留前 9 条回答。
+// 9 只是上界：五帖各 9 条渲染出来会撞上微信 20000 字符上限，实际条数由编排层
 // （generate_reddit_life_wechat.ts 的 fitWechatContentLimit）用渲染器二分出来，五帖统一压低同一个值。
 // 实测量级（2026-08-17 归档）：每条故事约 124 字符 HTML，固定开销约 2400，因此收敛值通常在每帖 26-28 条。
 export const REDDIT_LIFE_WECHAT_POST_LIMIT = 5;
-export const REDDIT_LIFE_WECHAT_REPLY_LIMIT = 30;
+export const REDDIT_LIFE_WECHAT_REPLY_LIMIT = 9;
 
 // AI 会评估上游文章里的全部帖子，最多选五帖，每天只推一篇稿子。
 // 卷号只作内部身份，不展示给读者。2026-09-23 之前每天两卷共十帖，历史 manifest 里仍有 v2。

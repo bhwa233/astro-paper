@@ -1,4 +1,4 @@
-// Reddit 视频与图片消息共用的 AI 编辑层：一次选两个问题，各挑十条回答，超长的压到上限内。
+// Reddit 视频与图片消息共用的 AI 编辑层：一次选两个问题，各挑九条回答，超长的压到上限内。
 // JSON 重试、模型调用与提示词寻址复用博客生成基础设施；本模块只持有这条管线的判断契约。
 import { readPromptTemplate } from "./ai_blog_writer.ts";
 import { generateJsonStageWithRetries, writeAiArtifact } from "./ai_json_stage.ts";
@@ -48,7 +48,7 @@ export type RedditLifeVideoSelection = {
   issues: RedditLifeVideoIssueSelection[];
 };
 
-/** 卡片批量不设回答数门槛：有几条用几条，最多十条。每日视频仍是固定十条。 */
+/** 卡片批量不设回答数门槛：有几条用几条，最多九条。每日视频仍是固定九条。 */
 export function redditLifeCardCount(question: RedditLifeVideoQuestion): number {
   return Math.min(question.answers.length, REDDIT_LIFE_VIDEO_ANSWER_COUNT);
 }
@@ -194,7 +194,7 @@ const CARDS_PROMPT_TASK = "reddit-life-cards";
 
 /**
  * 卡片批量：题目已由 SparkHub 按分数排定，一次只喂一道题，模型不再选题，只挑回答、压缩并起标题。
- * 卡片数 = min(回答数, 10)，契约与每日选卡相同，所以沿用同一套校验。
+ * 卡片数 = min(回答数, 9)，契约与每日选卡相同，所以沿用同一套校验。
  */
 export async function selectRedditLifeCards({
   question,

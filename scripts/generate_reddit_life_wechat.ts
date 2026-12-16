@@ -1,7 +1,7 @@
 #!/usr/bin/env tsx
 // Reddit 人生微信归档在答案刷新后运行：SparkHub 提供同一份已刷新正文，AI 评分后再生成文章。
 // 不进入 Astro 内容集合，也不重新抓取 Reddit 榜单；开篇问题清单与故事正文按规则转换，不由模型改写。
-// 每篇取五帖、每帖最多前 30 条回答，标题直接取选后第一帖，避免模型把多帖串成一个标题。
+// 每篇取五帖、每帖最多前 9 条回答，标题直接取选后第一帖，避免模型把多帖串成一个标题。
 // 第一帖标题由上游做技术长度兜底，这里仍按微信平台限制防御性收口。
 import fs from "node:fs";
 import path from "node:path";
@@ -378,13 +378,14 @@ export async function generateRedditLifeWechat({
     scores,
     selected: scores.filter(item => item.score >= REDDIT_LIFE_WECHAT_MIN_SCORE).slice(0, REDDIT_LIFE_WECHAT_TOTAL_POSTS),
   };
-  const sourceMarkdown = renderRedditLifeRefreshedSourceMarkdown(sourceCandidates, date);
+  const blogCandidates = sourceCandidates.map((candidate, index) => ({ ...candidate, body: refreshedPosts[index].raw_content_md ?? candidate.body }));
+  const sourceMarkdown = renderRedditLifeRefreshedSourceMarkdown(blogCandidates, date);
   const dayDir = path.join(ROOT_REL, date);
   ensureDir(path.join(repo, dayDir));
   const upstreamLifeRel = path.join(dayDir, "upstream-life.md");
   fs.writeFileSync(path.join(repo, upstreamLifeRel), sourceMarkdown, "utf8");
   ensureDir(path.dirname(path.join(repo, lifeArticlePath)));
-  fs.writeFileSync(path.join(repo, lifeArticlePath), renderRedditLifeArticleMarkdown(sourceCandidates, date), "utf8");
+  fs.writeFileSync(path.join(repo, lifeArticlePath), renderRedditLifeArticleMarkdown(blogCandidates, date), "utf8");
   const candidates = rankedRedditLifeCandidates(sourceCandidates, selection);
   const candidateVolumes = withArticle ? splitRedditLifeWechatCandidates(candidates) : [];
   const selectionRankBySourceRank = new Map(candidates.map((candidate, index) => [candidate.rank, index + 1]));

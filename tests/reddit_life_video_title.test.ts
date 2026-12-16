@@ -47,8 +47,8 @@ test("Reddit life card batch takes every answer when a question has fewer than t
   );
   assert.ok(selected!.cards.every(card => card.verbatim));
   assert.throws(() => validateRedditLifeVideoSelection(issue([1, 2]), [question], 1, redditLifeCardCount), /exactly 3 cards/);
-  // 每日视频不传 cardCount，仍是固定十条。
-  assert.throws(() => validateRedditLifeVideoSelection(issue([1, 2, 3]), [question], 1), /exactly 10 cards/);
+  // 每日视频不传 cardCount，仍是固定九条。
+  assert.throws(() => validateRedditLifeVideoSelection(issue([1, 2, 3]), [question], 1), /exactly 9 cards/);
   assert.throws(
     () =>
       validateRedditLifeVideoSelection(
@@ -57,6 +57,6 @@ test("Reddit life card batch takes every answer when a question has fewer than t
         1,
         redditLifeCardCount
       ),
-    /1-10 cards/
+    /1-9 cards/
   );
 });

@@ -10,8 +10,8 @@ import path from "node:path";
 import { REDDIT_LIFE_DAILY_SELECTION_COUNT } from "../src/utils/redditLifePublishing.ts";
 import { compact } from "./blog_common.ts";
 
-/** 一支视频固定十条回答。 */
-export const REDDIT_LIFE_VIDEO_ANSWER_COUNT = 10;
+/** 一支视频固定九条回答。 */
+export const REDDIT_LIFE_VIDEO_ANSWER_COUNT = 9;
 
 /** 一次 AI 选题需要覆盖视频与图文两端，数量取各自发布量的较大值。 */
 export { REDDIT_LIFE_DAILY_SELECTION_COUNT };
@@ -117,7 +117,7 @@ export function parseRedditLifeVideoQuestions(markdowns: string[]): RedditLifeVi
   return questions;
 }
 
-/** 回答不够十条的问题排不满一支视频，也就没必要送进选题。 */
+/** 回答不够九条的问题排不满一支视频，也就没必要送进选题。 */
 export function eligibleRedditLifeVideoQuestions(questions: RedditLifeVideoQuestion[]): RedditLifeVideoQuestion[] {
   return questions.filter(question => question.answers.length >= REDDIT_LIFE_VIDEO_ANSWER_COUNT);
 }

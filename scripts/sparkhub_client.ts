@@ -22,6 +22,7 @@ export type SparkhubRedditLifePost = {
   score_status: "unscored" | "ready" | "failed";
   reply_count: number;
   content_md: string;
+  raw_content_md?: string | null;
   content_sha256: string | null;
   scored_content_sha256: string | null;
   scored_at: string | null;

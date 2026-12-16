@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-16",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "53137e19a03967a16e2a76193faa632cb89a010e8fb42b590d039b78646a27c6",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "金钱消费",
+        "灵魂拷问"
+      ],
+      "summary": "高手用每小时4%复利搞垮全球经济，普通人却只拿它换曲奇、真爱与救命手术。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "人性观察",
+        "破防瞬间"
+      ],
+      "summary": "触控屏、二维码、流媒体和智能家电看似炫酷，实则用繁琐和脆弱换掉了老物件的可靠。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

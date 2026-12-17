@@ -1,0 +1,12 @@
+{
+  "version": 6,
+  "archiveDate": "2026-12-17",
+  "timeZone": "America/Los_Angeles",
+  "status": "upstream-empty",
+  "upstream": {
+    "generatedSha": "ddf1c20ee9d20c31da1f5b3c118e2d53a1b41c5e",
+    "workflowRun": "50103914777",
+    "lifeArticlePath": "src/content/posts/zh-cn/reddit-2026-12-17-life.md"
+  },
+  "posts": []
+}

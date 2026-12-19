@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-19",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "d57a817a75ff0559eb96b4f452efb9ceab3b254b93c077c6dc0790d9494c91ca",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "避坑指南",
+        "亲身经历",
+        "冷知识"
+      ],
+      "summary": "挑衅、闪光灯和露齿笑都会触发动物强烈反应，安静守规矩才是安全看展的前提",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "身心健康",
+        "人性观察",
+        "年轻人困境",
+        "灵魂拷问"
+      ],
+      "summary": "奔三后容错率与恢复力同步下滑，靠自己兜底、守住健康与边界比空想更重要",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

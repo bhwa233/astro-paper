@@ -2768,6 +2768,22 @@
       "title": "RED, WHITE & ROYAL BLUE: THE PRIVATE CORRESPONDENCE",
       "archivedAt": "2026-12-14",
       "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-14.md"
+    },
+    {
+      "key": "book:9781401966591",
+      "listType": "nonfiction",
+      "bookId": "9781401966591",
+      "title": "THE ART OF ALLOWING",
+      "archivedAt": "2026-12-20",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-20.md"
+    },
+    {
+      "key": "book:9781250462657",
+      "listType": "fiction",
+      "bookId": "9781250462657",
+      "title": "THE FIRES OF DECEMBER",
+      "archivedAt": "2026-12-20",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-20.md"
     }
   ]
 }

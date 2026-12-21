@@ -1,0 +1,792 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-21",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 10,
+    "wechat_channels": 10,
+    "wechat_mp": 6
+  },
+  "gap": 14,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 2675,
+      "postId": "1yp1won",
+      "contentSha256": "e9f2cbeced53ad06f0ca7fa052ebf6e07a8a7122314f05eb549571b21bf22fda",
+      "question": "被丈夫指控“毫无征兆就离婚”的妻子们，当年到底经历了什么？",
+      "title": "被喊毫无征兆离婚前，妻子熬过了什么",
+      "summary": "所谓毫无征兆往往是多年求救无果后的死心，酗酒、暴怒与失责早已耗尽婚姻",
+      "tags": [
+        "婚姻情感",
+        "人性观察",
+        "亲身经历",
+        "破防瞬间"
+      ],
+      "answerCount": 9,
+      "cards": [
+        {
+          "index": 1,
+          "body": "女方提痛点男方说想太多，像室友撑不下去了却被嫌戏剧化，装乖几天又原形毕露；死心提离开后，男方却喊毫无征兆、抱怨不给改的机会。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "多数喊“没看出端倪”的人只是不愿担责、拿受害者人设保面子，只有极少数是女方彻底死心安静下来后，对方迟钝到误以为万事大吉。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "求了他好几年分担家务未果，感情退化成室友，感觉像在带第四个孩子，积攒出怨恨。我坦诚说了好几年，他却说没看出端倪；外人常骂我刻薄，懂的人才知道真相。",
+          "sourceIndex": 9,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "包揽家务当司机、迁就他放弃社交，工时更长赚更多还因球袜被吼，下班得在车里玩半小时手机才敢进门；他喝酒后骂得极难听，第二天我就结束了。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "求伴侣治疗求了好几年，他却酗酒毁掉每个假期；咨询师写信让他去度假村修补关系，五天里三天醉得不省人事，事后他仍咬定自己被突袭。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "我妈养家三年等继父找工作却遭拒治疗，打猫成了压垮骆驼的最后一根稻草；他对外宣称是我妈出轨，去世后家人还装不懂为何走得突然。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "求带娃求了好几年换来空头支票和指责，找工作与治疗也被拦着；后来精神出轨被发现，翻出多年求救他却说该我更努力，连声喊被突袭。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "二出头结婚，他让我辞职带娃，却每天假装去上班、谎报交了房租，直到敲门通知三天内搬迁才爆发，带着儿子无家可归后立刻离婚，可身边人甚至我爸妈起初都觉得我突袭了他。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "朋友桌游局总被丈夫拖成五小时，因温和提醒炸毛后开走车丢下她，她十分钟拿证件和猫借宿，第二天他就把家里砸了。",
+          "sourceIndex": 8,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-00.png",
+          "sha256": "3652cc545f6593bb9667cdc28e714fc64b513196b79d4c841e7636d5ed1cbe4e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-01.png",
+          "sha256": "3882b6702658585ec266a04f66e7e1c3ac41c79cf7a878ab4470f248167c3e7c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-02.png",
+          "sha256": "370b37860c2c3963d31d1c086b92029c9b3e5bae6083eb36fc788eb5830e8949"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-03.png",
+          "sha256": "cca9f68e2086609832cf6ccb3b0993133120e0af2eaa2d826b72b8145e6d6842"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-04.png",
+          "sha256": "dee1c6f7db5fb1ca28e0bfb0a4944134bf3b2cb88be94957c70e2c27a5741f95"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-05.png",
+          "sha256": "aa5e06d86d3e3757c1f1a51f9adf56d34eeda68acc972a473320acafc7e2c29c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-06.png",
+          "sha256": "5a2e420ddcd59d3bab3cfc42ef203a7148528b9f865822d7e2f9d6b92b0b618e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-07.png",
+          "sha256": "4879354fbd38a4af4bfcec2775e26e7b1c9e36dd55d97c24408d9e79b7c99b9e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-08.png",
+          "sha256": "a7e0ac0a3f3302b021ce2064b1241e1140106ead49bbfb12ba71dccbea963592"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/2675/card-09.png",
+          "sha256": "26bdf3772871d4f9470f2ca80de27f4c4266a1c096554edc586fb5224264e485"
+        }
+      ]
+    },
+    {
+      "id": 1532,
+      "postId": "1xwlor9",
+      "contentSha256": "309bbc12acf8b4f38ef00308698d3b311edbff680b316e0fbd041e0c1750c72b",
+      "question": "黑客与网络罪犯为什么不顺手抹掉普通人的房贷和债务？",
+      "title": "黑客为何不抹掉房贷？",
+      "summary": "债务账本多方留存且有离线冷备份难抹除，真被清零反而会引发金融崩塌",
+      "tags": [
+        "认知思维",
+        "社会变迁",
+        "反常识",
+        "冷知识"
+      ],
+      "answerCount": 8,
+      "cards": [
+        {
+          "index": 1,
+          "body": "盗取资产只需冒充一次身份，但抹除债务要摧毁全部留存记录。只要还有一份备份完好，债务就依然有效，攻防博弈极度不利于攻击者。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "金融机构多遵循离线备份原则，纸质合同与磁带可随时回滚。黑客删掉在线数据后，被抹除的房贷几天内就会原封不动地重新出现。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "债务分布在无数机构与离线系统中，改一处抹不掉另一处。且若能轻易抹去房贷，也就能同样轻易地抹空你的银行存款。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "若所有房贷记录被彻底摧毁，会引发远超2008年的金融海啸。借贷停摆、货币贬值，人们不用还房贷却可能面临买不到食物的灾难。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "网络罪犯多追求勒索赎金或倒卖数据，不是替天行道的英雄。抹除债务拿不到钱，还会招来全球执法机构和富豪阶层的跨国追捕。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "大银行数据中心常隐匿在无标识建筑群中，铁丝网、岗哨与物理安保级别堪比军事基地，在机房内部搞破坏完全是天方夜谭。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "销账需走复杂结清与审批流程。有人替朋友全额还车贷都卡住，柜员称外人直接还款会导致账户关闭，黑客改个数字根本无法闭环。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "影视剧里的删数据只是虚构。银行常年投入数亿美元做深度防御，黑客偷普通人多因双重认证易被钓鱼，核心金融系统要坚固得多。",
+          "sourceIndex": 8,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-00.png",
+          "sha256": "52415f4c126bf52651d66ee56891ad5e726e368a67b2536c94e0200691009e5b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-01.png",
+          "sha256": "bfe886298dc7baf56bcc6b3444c924c520c094507e0b4a4df8a304994021ad56"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-02.png",
+          "sha256": "d1aeef286451f24ebb2f24d1a7020a0d206eb2e49e53b26782b77c96c0322687"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-03.png",
+          "sha256": "c414f804c71643aee007d66f517816739da2d88a411d4fa600c9cc3c67c1afa2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-04.png",
+          "sha256": "b8dd2df02de20cf0297cb6d5bd1d67956a050cdaa449254968db2cf47ab50884"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-05.png",
+          "sha256": "3f3dedc8ed1534a11b82ea810c15cdacbc853e5dfa60fba2c7ecc073ee7a9a51"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-06.png",
+          "sha256": "f0fb76d3777055a7f2e338d435462baed15b8d48227482eb94812049f0a6cdde"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-07.png",
+          "sha256": "4dd4fd7d94a5926f7defdb0103383c662e8ebbd6c0ae12731d4e4f4f75f45cbd"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1532/card-08.png",
+          "sha256": "a9b44ba72405e770130788494945bf77f6322a56e9412961257caa45a8a2eba1"
+        }
+      ]
+    },
+    {
+      "id": 1544,
+      "postId": "1xwbjjt",
+      "contentSha256": "99b0efa9ec3c542d1b15cf27038502c546e22cf926977fbc7db8708649924fb8",
+      "question": "未来十年，究竟有哪些工作能真正防住人工智能？",
+      "title": "十年后真能防住AI的工作",
+      "summary": "高追责、强现场与实体护理最抗替代，但白领失业反噬会让蓝领也难独善其身",
+      "tags": [
+        "职场生存",
+        "社会变迁",
+        "从业者爆料",
+        "反常识"
+      ],
+      "answerCount": 13,
+      "cards": [
+        {
+          "index": 1,
+          "body": "学校保洁机器人被问能否搞定马桶里的橙子，折腾五分钟报错。展商反问谁天天扔，对方回怼：初中生知道搞不定就会每天扔。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "蓝领安全论忽略连锁反应。数百万白领失业若涌入水电工，供给过剩会压低薪水；且无人买房消费，经济链条会陷入负反馈。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "涉及高度责任与追责的岗位仍需人类。算法无法担责，医疗事故、工程灾难、法官、出庭律师及社工的伦理裁量都需真人托底。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "哪怕技术难替代教师，管理层为降本也会强推AI。已有学区因生源暴跌大规模裁员，大学讲师与学生互用生成式工具侵蚀价值。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "管道工、泥水匠、电工等蓝领考证成本低，且需进入复杂物理环境。目前没有算法能替工人跪在狭窄角落换接头或老房重穿线。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "临床一线护士与实体护理短期难被全面接管，但放射科医生、药剂师易受自动化冲击，医疗资格审查也仍高度依赖人工核验。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "不少人去餐馆和酒吧是为找真人互动甚至发泄情绪，也想要听倒苦水、多倒烈酒的调酒师，而非机械臂按配比调出的冷饮。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "木偶戏等小众现场表演早已丢掉可替代部分，客户看重纯手工与现场感；未来最大威胁不是机器学会，而是雇主囊中羞涩。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "没人能准预测十年就业。短期最抗淘汰的是单价高、难客观测量的领域如顶层领导力，而编程、基础数学正被加速渗透压缩。",
+          "sourceIndex": 13,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-00.png",
+          "sha256": "f9e121a74b2d84772e524b0d0d70788c53e6ed4773d0ddf196b6421506c5b46f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-01.png",
+          "sha256": "2454d83247051a584006aa0ae89252f17227707a2fdae6543735a736c59fcd08"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-02.png",
+          "sha256": "cbad3b8309c507bc8d62098c0daec79718f368f80781061c2f3d62e0b6a5ea0d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-03.png",
+          "sha256": "29ddfa0c67d80e2af3ed595b39f6f4f2ef691bfb16bc4ce141d1e86be3abaeb8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-04.png",
+          "sha256": "602f1f6ca3acc21233719e61c93dc9e0fd9f7b75dc91d65286de05f174e29243"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-05.png",
+          "sha256": "9b898c38df531efe31a7e92693e204b373b4434b0e9aa43120ce10481ba7536c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-06.png",
+          "sha256": "96966fce52fd87e83bdaa411455dec5f280cc2a71b0a657e851767ddc66c09a4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-07.png",
+          "sha256": "85984acffce68a67c8f3ea070a9f99981cca90b77933dbb6705599766895be67"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-08.png",
+          "sha256": "044bc7809fb9bb54654f7cc9f3db5281f18e2db031b00b9840d380a71a89d99e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1544/card-09.png",
+          "sha256": "a09b2c4f75256cef1b86de335bd2f1bc0cde5559f748b285ef32be4385158690"
+        }
+      ]
+    },
+    {
+      "id": 1545,
+      "postId": "1xwngge",
+      "contentSha256": "04a9c2e1eb442db8e09ecea77a606903c6b4bf7c1d1476e3a3bbfdd9a025da92",
+      "question": "如果能给五年前的自己发一条仅有三个词的短信，你会写什么？",
+      "title": "给五年前自己发三个词，你会写啥？",
+      "summary": "多数人想提醒家人就医、换医生或戒酒，也有人钻空子塞进彩票和股票密码",
+      "tags": [
+        "人性观察",
+        "身心健康",
+        "亲身经历",
+        "后悔清单",
+        "意想不到"
+      ],
+      "answerCount": 24,
+      "cards": [
+        {
+          "index": 1,
+          "body": "把强力球彩票开奖号码、体育赛果、股市走势和家人健康警示全塞进去，然后直接用 Base64 编码打成一整串字符——从技术定义上讲，这完全算作「单个词」。",
+          "sourceIndex": 16,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "小时候打对方付费电话报名字的技巧派上用场了：直接把字全连在一起发「爸2025年1月脓毒症送医妈2026年1月脑中风送医买英伟达22年9月卖26年9月」。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "「妹妹需要磁共振」。我妹妹去年被确诊股静脉软组织肉瘤，此前近一年都被当慢性深静脉血栓治，肿瘤蔓延到下腔静脉并肺转移晚期；若三年前做磁共振就能早发现。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "「换个医生看」。此前医生咬定我偷懒叫我减肥，慢性白血病多年未确诊拖到急性发作差点没命；身体异常时寻找第二诊疗意见极其重要。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "「立刻戒酒，马上！！！！！」要是当年能收到这条信息，后头不知道能少遭多少罪。有人说自己四年前确实对自己说了这句话，后来在戒酒互助会的帮助下一直保持清醒，整个人生都彻底改变了。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "「去做夫妻心理咨询」。五年前去或许还能挽救，哪怕能给婚姻换来一线生机，也胜过靠股票暴富把资产翻个三四倍。",
+          "sourceIndex": 19,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "「那不是床虱」。对蚊子严重过敏却以为家里有床虱，连做几周昂贵消杀反加重过敏，直到丈夫和医生点破才清醒。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "「报名员工持股计划」。后来公司股价一路暴涨，而且公司本身还会补贴其中25%的认购款，没买实在太亏了。",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "「2026年失业，存钱」。",
+          "sourceIndex": 24,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-00.png",
+          "sha256": "818f9686929925d4bc38ffc655b6006ff7bdd07b6f7930c314266bb44c205b20"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-01.png",
+          "sha256": "4888b16074c4442dfcac0b4fdeff82d0d08a4ade0dc8b6b330f313cd34f5ea77"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-02.png",
+          "sha256": "3e3eb4683c980372a53195474b7f81fe7c258b91e024adc9fdfe0fd7d19d2907"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-03.png",
+          "sha256": "3e91eda7dae231f5582bb1d9aaabd9384598d2977aed1b214b7ef7b371ee5037"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-04.png",
+          "sha256": "db06aa1e709e3cb1b56a4ab0d2825c93d6a9372c21faefd84f6359568965c320"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-05.png",
+          "sha256": "416bc1498962669fd362d91aa9f8751fd7a5e03725f5072b80e5202d135bda14"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-06.png",
+          "sha256": "547ca969e17d737351b765ab235b66e5d85f8320c9a43b479c1c98367f0fe908"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-07.png",
+          "sha256": "474a9aa31efa52789a9f507a06fc42708dbf0c583cfd13d96107402b2164194c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-08.png",
+          "sha256": "47798b2c9d29d18f5d091aa6dafa493e779b842f52b15ec2fdacda16fab953e3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1545/card-09.png",
+          "sha256": "2124e9022eb9860f7759cb7fe3ced685759cb179319ee0b64d5771bb22fe41ff"
+        }
+      ]
+    },
+    {
+      "id": 1504,
+      "postId": "1xvqo0a",
+      "contentSha256": "656dfa3b01ec41cb9866be2374c80577a40cdeee862ba6a12d012fd5f5a10b16",
+      "question": "吸食可卡因到底是什么感觉？",
+      "title": "可卡因的真实体验与代价",
+      "summary": "短效幻觉与剧烈反噬驱使不断追加，与酒精混用更会大幅推高猝死风险",
+      "tags": [
+        "身心健康",
+        "人性观察",
+        "亲身经历",
+        "反常识"
+      ],
+      "answerCount": 7,
+      "cards": [
+        {
+          "index": 1,
+          "body": "它是自信、精力充沛且掌控全局的错觉。你以为睿智迷人，旁人看到的却是不可理喻的讨厌鬼。药效仅维持二三十分钟，退去后便被焦虑、烦躁与空虚取代，驱使人不断追加直到耗尽存货。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "归根结底，最真实的写照就是“想要更多的可卡因”。你自以为成了所向披靡的格斗冠军，药效过后却只能像脆弱的文人一样陷入无尽的绝望与自我厌弃，代价远超三十分钟的虚幻快感。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "不少人最初只是为了解酒，却陷入“喝酒提神、清醒再喝”的死循环。两者混合代谢生成的古柯乙烯具有极强心脏毒性，猝死与心血管事件风险会飙升数十倍。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "社交局上它像浓缩咖啡，但两三道后药效退得极快，众人每隔半小时就往洗手间跑。人人渴望倾诉却互抢着倒垃圾话，现场很少能听到真正发自内心的开怀大笑。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "凌晨五点清醒躺着听鸟叫才是噩梦，留下剧烈头痛、恶心、鼻腔剧痛与羞耻偏执。前一晚的宏大计划天亮后全成笑话，甚至陷入长达数天的情绪低谷与抑郁。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "对注意力缺陷与多动障碍人群而言反应常截然相反，大脑会安静下来甚至能看书收拾厨房。但戒毒者提醒，认为该病症能免疫成瘾是危险错觉，滥用与依赖风险极高。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "起初觉得一切都会更棒，购入频率却从一周一包变三天一包。清醒后索然无味、疲惫不堪，仅能维持约三十分钟“正常状态”，随之而来的是失眠、偏执与羞耻。戒断四年订婚后才找回意义。",
+          "sourceIndex": 1,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-00.png",
+          "sha256": "2b94e66778063624c61f2ab8d9caf34bf777cd5837c3ffd70493bcffb28d62f0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-01.png",
+          "sha256": "6bb266317cf7b4179c1f7374f77cf19f915947f95f573f220f8a01bf3d6f885b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-02.png",
+          "sha256": "4bf7166ab7e714a44332b2dca2d6eba34676515c2524d0ed5d70786d20619e53"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-03.png",
+          "sha256": "dc11da9cab2da5ed57ef4fe2b19b6e2658af58879776e8f7bfb88c2247ec4196"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-04.png",
+          "sha256": "e54aef9a329f8634d151fd3c1ffb697d1a19d4117bbe90c59264e5a166555088"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-05.png",
+          "sha256": "07c9ab4adaa959ad85b6665c6648536c5b5dc99562f8a46474e4d8b59f47615a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-06.png",
+          "sha256": "bd26297784ff72838ed0235e4819172c0ed25ac11279a71f28d56ff555a6643d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-21/1504/card-07.png",
+          "sha256": "c55a0917a0cabc223ffae84fc8bef25429ef96282a5fdb44fe8a92c7b2e78bc9"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-21",
+    "assets": [
+      {
+        "asset": "2675-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-00.png",
+        "sha256": "3652cc545f6593bb9667cdc28e714fc64b513196b79d4c841e7636d5ed1cbe4e"
+      },
+      {
+        "asset": "2675-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-01.png",
+        "sha256": "3882b6702658585ec266a04f66e7e1c3ac41c79cf7a878ab4470f248167c3e7c"
+      },
+      {
+        "asset": "2675-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-02.png",
+        "sha256": "370b37860c2c3963d31d1c086b92029c9b3e5bae6083eb36fc788eb5830e8949"
+      },
+      {
+        "asset": "2675-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-03.png",
+        "sha256": "cca9f68e2086609832cf6ccb3b0993133120e0af2eaa2d826b72b8145e6d6842"
+      },
+      {
+        "asset": "2675-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-04.png",
+        "sha256": "dee1c6f7db5fb1ca28e0bfb0a4944134bf3b2cb88be94957c70e2c27a5741f95"
+      },
+      {
+        "asset": "2675-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-05.png",
+        "sha256": "aa5e06d86d3e3757c1f1a51f9adf56d34eeda68acc972a473320acafc7e2c29c"
+      },
+      {
+        "asset": "2675-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-06.png",
+        "sha256": "5a2e420ddcd59d3bab3cfc42ef203a7148528b9f865822d7e2f9d6b92b0b618e"
+      },
+      {
+        "asset": "2675-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-07.png",
+        "sha256": "4879354fbd38a4af4bfcec2775e26e7b1c9e36dd55d97c24408d9e79b7c99b9e"
+      },
+      {
+        "asset": "2675-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-08.png",
+        "sha256": "a7e0ac0a3f3302b021ce2064b1241e1140106ead49bbfb12ba71dccbea963592"
+      },
+      {
+        "asset": "2675-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-21/2675/card-09.png",
+        "sha256": "26bdf3772871d4f9470f2ca80de27f4c4266a1c096554edc586fb5224264e485"
+      },
+      {
+        "asset": "1532-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-00.png",
+        "sha256": "52415f4c126bf52651d66ee56891ad5e726e368a67b2536c94e0200691009e5b"
+      },
+      {
+        "asset": "1532-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-01.png",
+        "sha256": "bfe886298dc7baf56bcc6b3444c924c520c094507e0b4a4df8a304994021ad56"
+      },
+      {
+        "asset": "1532-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-02.png",
+        "sha256": "d1aeef286451f24ebb2f24d1a7020a0d206eb2e49e53b26782b77c96c0322687"
+      },
+      {
+        "asset": "1532-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-03.png",
+        "sha256": "c414f804c71643aee007d66f517816739da2d88a411d4fa600c9cc3c67c1afa2"
+      },
+      {
+        "asset": "1532-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-04.png",
+        "sha256": "b8dd2df02de20cf0297cb6d5bd1d67956a050cdaa449254968db2cf47ab50884"
+      },
+      {
+        "asset": "1532-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-05.png",
+        "sha256": "3f3dedc8ed1534a11b82ea810c15cdacbc853e5dfa60fba2c7ecc073ee7a9a51"
+      },
+      {
+        "asset": "1532-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-06.png",
+        "sha256": "f0fb76d3777055a7f2e338d435462baed15b8d48227482eb94812049f0a6cdde"
+      },
+      {
+        "asset": "1532-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-07.png",
+        "sha256": "4dd4fd7d94a5926f7defdb0103383c662e8ebbd6c0ae12731d4e4f4f75f45cbd"
+      },
+      {
+        "asset": "1532-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-21/1532/card-08.png",
+        "sha256": "a9b44ba72405e770130788494945bf77f6322a56e9412961257caa45a8a2eba1"
+      },
+      {
+        "asset": "1544-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-00.png",
+        "sha256": "f9e121a74b2d84772e524b0d0d70788c53e6ed4773d0ddf196b6421506c5b46f"
+      },
+      {
+        "asset": "1544-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-01.png",
+        "sha256": "2454d83247051a584006aa0ae89252f17227707a2fdae6543735a736c59fcd08"
+      },
+      {
+        "asset": "1544-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-02.png",
+        "sha256": "cbad3b8309c507bc8d62098c0daec79718f368f80781061c2f3d62e0b6a5ea0d"
+      },
+      {
+        "asset": "1544-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-03.png",
+        "sha256": "29ddfa0c67d80e2af3ed595b39f6f4f2ef691bfb16bc4ce141d1e86be3abaeb8"
+      },
+      {
+        "asset": "1544-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-04.png",
+        "sha256": "602f1f6ca3acc21233719e61c93dc9e0fd9f7b75dc91d65286de05f174e29243"
+      },
+      {
+        "asset": "1544-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-05.png",
+        "sha256": "9b898c38df531efe31a7e92693e204b373b4434b0e9aa43120ce10481ba7536c"
+      },
+      {
+        "asset": "1544-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-06.png",
+        "sha256": "96966fce52fd87e83bdaa411455dec5f280cc2a71b0a657e851767ddc66c09a4"
+      },
+      {
+        "asset": "1544-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-07.png",
+        "sha256": "85984acffce68a67c8f3ea070a9f99981cca90b77933dbb6705599766895be67"
+      },
+      {
+        "asset": "1544-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-08.png",
+        "sha256": "044bc7809fb9bb54654f7cc9f3db5281f18e2db031b00b9840d380a71a89d99e"
+      },
+      {
+        "asset": "1544-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-21/1544/card-09.png",
+        "sha256": "a09b2c4f75256cef1b86de335bd2f1bc0cde5559f748b285ef32be4385158690"
+      },
+      {
+        "asset": "1545-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-00.png",
+        "sha256": "818f9686929925d4bc38ffc655b6006ff7bdd07b6f7930c314266bb44c205b20"
+      },
+      {
+        "asset": "1545-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-01.png",
+        "sha256": "4888b16074c4442dfcac0b4fdeff82d0d08a4ade0dc8b6b330f313cd34f5ea77"
+      },
+      {
+        "asset": "1545-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-02.png",
+        "sha256": "3e3eb4683c980372a53195474b7f81fe7c258b91e024adc9fdfe0fd7d19d2907"
+      },
+      {
+        "asset": "1545-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-03.png",
+        "sha256": "3e91eda7dae231f5582bb1d9aaabd9384598d2977aed1b214b7ef7b371ee5037"
+      },
+      {
+        "asset": "1545-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-04.png",
+        "sha256": "db06aa1e709e3cb1b56a4ab0d2825c93d6a9372c21faefd84f6359568965c320"
+      },
+      {
+        "asset": "1545-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-05.png",
+        "sha256": "416bc1498962669fd362d91aa9f8751fd7a5e03725f5072b80e5202d135bda14"
+      },
+      {
+        "asset": "1545-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-06.png",
+        "sha256": "547ca969e17d737351b765ab235b66e5d85f8320c9a43b479c1c98367f0fe908"
+      },
+      {
+        "asset": "1545-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-07.png",
+        "sha256": "474a9aa31efa52789a9f507a06fc42708dbf0c583cfd13d96107402b2164194c"
+      },
+      {
+        "asset": "1545-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-08.png",
+        "sha256": "47798b2c9d29d18f5d091aa6dafa493e779b842f52b15ec2fdacda16fab953e3"
+      },
+      {
+        "asset": "1545-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-21/1545/card-09.png",
+        "sha256": "2124e9022eb9860f7759cb7fe3ced685759cb179319ee0b64d5771bb22fe41ff"
+      },
+      {
+        "asset": "1504-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-00.png",
+        "sha256": "2b94e66778063624c61f2ab8d9caf34bf777cd5837c3ffd70493bcffb28d62f0"
+      },
+      {
+        "asset": "1504-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-01.png",
+        "sha256": "6bb266317cf7b4179c1f7374f77cf19f915947f95f573f220f8a01bf3d6f885b"
+      },
+      {
+        "asset": "1504-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-02.png",
+        "sha256": "4bf7166ab7e714a44332b2dca2d6eba34676515c2524d0ed5d70786d20619e53"
+      },
+      {
+        "asset": "1504-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-03.png",
+        "sha256": "dc11da9cab2da5ed57ef4fe2b19b6e2658af58879776e8f7bfb88c2247ec4196"
+      },
+      {
+        "asset": "1504-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-04.png",
+        "sha256": "e54aef9a329f8634d151fd3c1ffb697d1a19d4117bbe90c59264e5a166555088"
+      },
+      {
+        "asset": "1504-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-05.png",
+        "sha256": "07c9ab4adaa959ad85b6665c6648536c5b5dc99562f8a46474e4d8b59f47615a"
+      },
+      {
+        "asset": "1504-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-06.png",
+        "sha256": "bd26297784ff72838ed0235e4819172c0ed25ac11279a71f28d56ff555a6643d"
+      },
+      {
+        "asset": "1504-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-21/1504/card-07.png",
+        "sha256": "c55a0917a0cabc223ffae84fc8bef25429ef96282a5fdb44fe8a92c7b2e78bc9"
+      }
+    ]
+  }
+}

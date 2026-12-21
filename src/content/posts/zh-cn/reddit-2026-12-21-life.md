@@ -998,7 +998,7 @@ timezone: Asia/Shanghai
 
 37\. 羞耻地报上「野鸡拔毛歌」，当年还在学校唱到把爸妈叫去谈话。
 
-38\. 《风流医生俏护士》（M*A*S*H）主题曲其实很阴暗，电影版有词的《Suicide Is Painless》剧集里没唱过。
+38\. 《风流医生俏护士》（M*A*S\*H）主题曲其实很阴暗，电影版有词的《Suicide Is Painless》剧集里没唱过。
 
 39\. 《Bustin' Makes Me Feel Good》，当年坚信这只是在聊外质。
 

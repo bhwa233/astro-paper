@@ -1,0 +1,834 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-22",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 15,
+    "wechat_channels": 15,
+    "wechat_mp": 11
+  },
+  "gap": 9,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 1516,
+      "postId": "1xvt2uc",
+      "contentSha256": "2d967b5f536f80e6fa41b37f3cb37703ce101b7d62d543ae4751fa6d92ca0f9f",
+      "question": "白米饭的神仙吃法：除了拌饭，还有哪些懒人速成餐？",
+      "title": "白米饭别只拌饭，这9招更省事",
+      "summary": null,
+      "tags": [],
+      "answerCount": 29,
+      "cards": [
+        {
+          "index": 1,
+          "body": "在煮饭的水里加入鸡精，即使不加任何菜，米饭本身也会变得极具风味。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "如果饭量不够，那就再加一碗白米饭。这种做法可以进行数学上的无限套娃，从一粒米开始倍增。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "将中式腊肠切丁，按比例放入电饭煲与米同煮，腊肠油脂会渗入米饭中，赋予其丰富的香气。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "煎焦脆半熟蛋配鱼露泰式辣椒酱，是地道吃法。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "米饭拌热牛奶、糖和香蕉，或用酥油代牛奶，是冬日慰藉餐；米饭配牛奶、葡萄干和肉桂糖也经典。",
+          "sourceIndex": 28,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "米饭倒进剩汤、拉面汤底或速食奶油鸡汤变正餐，加捣碎饼干更丰富。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "将切块的超硬豆腐与照烧酱混合拌饭，既便宜又有蛋白质。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "在电饭煲里加入玉米粒和培根碎，这是在没精力做饭时的便捷选择。",
+          "sourceIndex": 19,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "搭牛油果、鸡蛋和酱油，或把罐装金枪鱼与泡菜拌入热饭。",
+          "sourceIndex": 29,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-00.png",
+          "sha256": "95580306ea29b1ac65fc5a6dc1650bba90839b3f69ad4899f18d477042ecb996"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-01.png",
+          "sha256": "057226f9b7a110203f1ed58b080608624894fd3dd89e4bd28cf060bb84ce1726"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-02.png",
+          "sha256": "c1fa2179ef0e54e515053ca260a467979e1fa27a648d116409a901a4bead2567"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-03.png",
+          "sha256": "8bf069460288c0ef999048d40ed55beaea7145ae9bec6b985fcb683e7222fdb3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-04.png",
+          "sha256": "4702b8a994f1883f1e389b21515bb67feb309396de512c2aa7ea79303b7214a0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-05.png",
+          "sha256": "f620aed01bd866b1b52b7002039b5ec5b7351b956798d926755ae7455778b791"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-06.png",
+          "sha256": "031e1a7e387728ec582014763eaf13ae1e6df1813726c64c525d314d69beadd4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-07.png",
+          "sha256": "a48d84bfa4389c80e9881b60e503367c5642557112132e3c582b1c52f73c6af5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-08.png",
+          "sha256": "de6c6b5deba83fff538f93ee62a09a54cd51664c800b433bf69112cad2b98619"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1516/card-09.png",
+          "sha256": "f00f2bc6195ab819261145b113372dd39272b0c320f5cb1082ddae1d26a9617b"
+        }
+      ]
+    },
+    {
+      "id": 1440,
+      "postId": "1xttkc4",
+      "contentSha256": "4b767ba51b1f920916e65a4091d2128095d4482ccc230cfe165a8446c0230da8",
+      "question": "成年人世界里，堪比「发现圣诞老人不存在」的残酷真相是什么？",
+      "title": "堪比圣诞老人不存在的真相",
+      "summary": "从退休财务门槛、职场草台班子到长辈无爱婚姻，成年世界的残酷在于努力与回报并不挂钩。",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "职场生存",
+        "社会变迁",
+        "破防瞬间"
+      ],
+      "answerCount": 20,
+      "cards": [
+        {
+          "index": 1,
+          "body": "退休其实是一个具体的财务数字，而非熬到某个年龄。很多人熬到退休前夕或刚退一两年就离世，因此有人苦熬二十年攒够投资组合只为 45 岁早退，也有人靠工会确保 55 岁体面退休。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "父母也只是普通人，在自己的创伤和压力里勉力求生。他们也是第一次当父母，当年轻描淡写却摧毁你自尊的刻薄评价，他们早已忘得一干二净。斧头早已忘记，但被砍倒的树会记一辈子。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "人力资源部根本不是打工人的心理后盾，他们的存在只是为了保护公司免遭员工起诉。当带着满腹委屈寻求调解时，得到的回应往往是冷酷的程序化敷衍；在公司眼中，雇员只是会呼吸的消耗型资源。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "长辈之间维系了几十年的婚姻，往往毫无爱情可言。那些被奉为佳话的银婚金婚，底下藏着的是当年女性受制于经济无法独立、迫于习俗不得不隐忍的妥协，凑合在一起只是因为单人收入无法独立生活。",
+          "sourceIndex": 19,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "买房根本不是还清房贷就万事大吉。房产税、保险和日常修缮全都是无底洞，每月还得额外攒近半个月供应付年终账单。地基漏水维修动辄上万，换屋顶砸掉十多万，到头来还不如租房省心。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "你可以每一步都按规矩走得挑不出毛病，结局依然可能是满盘皆输。努力读书、拼命打工、谨慎投资，一场突如其来的大病和高昂医疗账单就能瞬间洗劫积蓄。不犯任何错误依然落败，这就是赤裸裸的生活。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "很多看似高深莫测的角色，剥掉外壳只是几个金句包装的草包。他们仗着语调沉稳、擅长营销，就让人误以为掌握了真理；现实里占据高位的人，绝大多数时候都在毫无头绪地假装胸有成竹。",
+          "sourceIndex": 15,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "拼命苦干和成功没有必然因果，所谓的「优绩主义」不过是幻觉。底层往往干活最辛苦，而坐享其成的高位者凭的是出身、裙带关系和运气；文凭不再是阶层跨越的敲门砖，多数人一生都困在出生的阶层里打转。",
+          "sourceIndex": 20,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "军人葬礼上吹奏《安息号》的士兵，手里的小号里往往藏着一个电子播放设备。之所以用录音假吹，是因为严寒天气会导致铜管走音，而在死寂肃穆的家属面前，吹破音或因情绪波动中断是绝对无法承受的事故。",
+          "sourceIndex": 10,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-00.png",
+          "sha256": "6960f6ad34f38c5ec164365867d441e0b0aafef4e77e7b54c88fda9537af6d0f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-01.png",
+          "sha256": "1bdf431d8a09483dfa376e0912a53defbfcf28b691afac27870a2b823bb9b2e9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-02.png",
+          "sha256": "490f091450dd1fe883f77486a6fa914351bfdb9af9425c6cd8f4a2823a823aaf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-03.png",
+          "sha256": "93da5f06b6d443544f2a9bd3a10462420410927af05d1a6e7379193fde69d373"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-04.png",
+          "sha256": "bdc7d678bfcf62151b6899e0372120cef4a941fbe8ba6c4d8c6a7bacab9b52c1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-05.png",
+          "sha256": "1ae138f907f3f7cd39938b83f3ecb5bfa43dc1ae1535369fa9043313a3237684"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-06.png",
+          "sha256": "ef0f14dfc3f51318f711bed514cb23d4a6949dccc9bf4fff59b93394745f645c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-07.png",
+          "sha256": "12ee99d01f1a52a6aab4ea7ea9476f8d17319f60377ac867319913e81874e9ea"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-08.png",
+          "sha256": "494c83bc4339ab311e8160ff7b60b9329f7652c5dcef72cdd9993309bf6935d6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1440/card-09.png",
+          "sha256": "d86602563ab86af96f51c4cf2055aeaf6fbaaa392b7ae96ddcdc18b65034327a"
+        }
+      ]
+    },
+    {
+      "id": 1448,
+      "postId": "1xu1hun",
+      "contentSha256": "a2e3a713c44b054c936dc9996a7ef5598b2a7e3a70277d443c134c998148a831",
+      "question": "有哪些 App 是你一旦卸载就再也没后悔过的？",
+      "title": "让人果断卸载且永不后悔的App",
+      "summary": "比起功能好不好用，大家真正逃离的是算法制造的焦虑、伪装成益智的时间黑洞与情绪消耗。",
+      "tags": [
+        "身心健康",
+        "人性观察",
+        "认知思维",
+        "亲身经历",
+        "反常识"
+      ],
+      "answerCount": 12,
+      "cards": [
+        {
+          "index": 1,
+          "body": "国际象棋是最隐蔽的时间黑洞。传统观念里它被当成益智爱好，在线超快棋会让你误以为在训练脑力，结果连输几局上头后，三小时瞬间蒸发，积分掉 40 点，整个周末都被吞噬。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "Instagram。总忍不住拿自己和别人看似完美的生活作比较，严重毁掉了我的心理健康，甚至导致厌食症剧烈复发，它就是最毒的社交媒体。离开两个月后，整个人在日常生活中变得更加专注和脚踏实地。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "多邻国。以前一门心思教语言，后来彻底游戏化，大家为了冲排行榜疯狂刷题。在维持了两千天打卡、目睹它加入双层付费墙并把红心改成体力值后，哪怕付了半年会员费也果断删软件。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "Facebook。刚卸载的好几个月里，手指的肌肉记忆还会下意识去点它原来的位置。但充斥着算法推送、搬运内容和无脑争吵的信息流实在让人难以忍受，删掉几年甚至十年后，没有一秒钟觉得后悔。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "Twitter/X。平台充斥着戾气和毒素，每天一睁眼就看到一堆负面内容。有人为了保护心理健康，宁可切断兼职体育写手积累的工作人脉也要删掉它；当算法把挑起愤怒当成留存手段时，删掉是最解脱的决定。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "《Whiteout Survival》。用虚假广告把人骗进去，实际上极其吸金又浪费时间，新英雄一出旧英雄立马沦为废品。有人玩到连家人的呼唤都只能维持十秒注意力，删掉它就像从灵魂吸血鬼手里抢回了生活。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "抽卡游戏。猛然意识到它们本质上就跟赌博一样，只不过赢来的不是钱，而是动漫美少女，一旦想通这一点就彻底戒掉了。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "约会软件。有人在遇到相伴四年的伴侣后幸福卸载；但也有人在上一段恋爱结束后果断删掉，因为意识到为了追求新关系而牺牲内心的平静完全不值得，根本不想再把那套疲惫的流程重走一遍。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "ChatGPT。我以前很难把自己的想法组织成别人能听懂的话，它确实帮了大忙；但用着用着突然觉得无所谓了，不再执着于此，卸载后反而觉得非常轻松解脱。",
+          "sourceIndex": 4,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-00.png",
+          "sha256": "12102d3c3850792286626c1b7aa2737ad383e5a5ee76ad2841a11bb668ed1348"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-01.png",
+          "sha256": "b9d7856bfc25829cc08d04ec38ca497462da877deff7bff4732cefca9cff9ad0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-02.png",
+          "sha256": "9603c28b16c79040ef984c68648c61d4d08a9a01cc1a4e8bc625ac59bdb0d7d1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-03.png",
+          "sha256": "e1d7a4a67df8957783c1775d40a6c500091ed9de1b65cd46d2d2124e7c77c1ec"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-04.png",
+          "sha256": "5705457ca356fc1b09075bd0705ae2889574347d52a96a115dbd80b5a284ee5a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-05.png",
+          "sha256": "111ec8094a5f13bd08269bd7099c4a7edf6d6176b7ecca5481969311b1256f48"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-06.png",
+          "sha256": "53b7e5b42afa0d5c8a630141299950c31ac91143076a85b9e60a0cc6d36985a7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-07.png",
+          "sha256": "95895c948229b93136ebeaf6ebeb2dc6691ac1ce2f65c6ddd885886ba9306f43"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-08.png",
+          "sha256": "2ed6c64785e74b801653aabd9fc4f2da0a068a0b7fd92a979007295c34c5cc67"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1448/card-09.png",
+          "sha256": "368091ff5414d4ff6e5a88fcf8ea1dcb78323be6d49716b5150d6f27d6a58796"
+        }
+      ]
+    },
+    {
+      "id": 1408,
+      "postId": "1xt3p8m",
+      "contentSha256": "c750209bcc42c7e5357ca2e2349259e519c7b9cb177f70674c5002694dadb3ea",
+      "question": "有人曾对你坦白过什么离谱秘密，让你当场彻底语塞？",
+      "title": "让人当场语塞的离谱秘密",
+      "summary": "从前杀手到流浪猫救助者，人们随口坦白的秘密往往比小说更荒诞，也藏着最真实的人性。",
+      "tags": [
+        "人性观察",
+        "职场生存",
+        "离谱见闻",
+        "意想不到",
+        "亲身经历"
+      ],
+      "answerCount": 20,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我那位来自津巴布韦、性格温柔安静的女同事，某天坐在午餐桌旁，语气极其平淡地告诉我们，她以前专门猎杀盗猎者，而且得手后直接把尸体留给狮子吃。",
+          "sourceIndex": 1,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "和妹夫一起打高尔夫时，他随口吹嘘自己睡过三百多个女人，还说要是被他老婆知道了他就死定了。大概过了三秒钟，他才猛然意识到自己是在跟谁打球，脑袋垂下去的速度快得像要砸在地上。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "一个在职场上摸鱼多年的同事私下承认，他故意装蠢、把本职工作做得一塌糊涂好几年，目的就是为了不被分配任何额外责任；最讽刺的是，他的薪水比那些替他分担工作的人还要高。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "我认识的一个男生承认，他曾给准新娘发匿名短信指控其未婚夫出轨，导致婚礼当场取消。两年后他才发现自己搞混了名字，错怪了那个同名同姓的未婚夫；而他告诉我时，语气轻描淡写得像只是犯了个小失误。",
+          "sourceIndex": 18,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "我在台球厅和一个明显吸了甲基苯丙胺的墨西哥男子打球，他突然告诉我，他在来这里之前曾在墨西哥当过职业杀手，身上到处都是枪支刺青。我默默让他赢了那局球，然后礼貌地找借口开溜了。",
+          "sourceIndex": 4,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "我的印度室友花一小时讲述他父母在南非运营为干旱地区送水的非政府组织。我正感叹伟大时，他得意地解释那完全是个骗局：他们骗取政府资金，给腐败官员分成后把剩下的装进自己腰包，一滴水都没送过。",
+          "sourceIndex": 15,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "2011年情人节那天，我在海滨游乐场的摩天轮负责检票。一对情侣排到队首时，那个男的一脸无所谓地凑过来问我能不能说个事，接着张口就来：“我36岁，她16岁。”我只是个检票的，当时整个人愣在原地。",
+          "sourceIndex": 9,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "我父亲曾是二战英国皇家空军轰炸机成员。看我玩机尾机枪手游戏时，他脸色骤变：“我们从不结识尾部机枪手，任务结束也从不回头，因为他们几乎不可能活过一次任务，地勤最后得拿水管把残渣从炮塔冲洗出来。”",
+          "sourceIndex": 17,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "一位像刻板会计的孤僻同事在派对上坦白自己过着双重生活。本以为是黑暗内幕，结果他展示手机，自己是全网最大流浪猫救援迷因主页的管理员，每周末偷偷寄养高龄猫并筹集数万美元善款，连他妻子都不知道。",
+          "sourceIndex": 19,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-00.png",
+          "sha256": "1733ba70fc17246b2abcf626289e1b6ac8b9fe9e2fd323941c33b1c0add53b80"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-01.png",
+          "sha256": "8ad2cef07fec347610aa9e1a13ad840b7201b792d7b1e214b5c41d394cb53ad8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-02.png",
+          "sha256": "68c102db64ed352977d4de30bd0eaebc1966cd405603fae8d677c01aafa4d25b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-03.png",
+          "sha256": "b53099735a1de70db45e574af4b42b358559828c3163948a29ea7529866898f1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-04.png",
+          "sha256": "8a43e5ce87003486ba34e287ed2a02a284f29dd31defba511d12ea8152913946"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-05.png",
+          "sha256": "8220d26669da0710b4813cdcc5e009b38ab41895e06277439c544782cdcfb9ed"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-06.png",
+          "sha256": "67ca14556d079c3be2b5a8f35faefa0a6051bb027df11714b6540fe016767be0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-07.png",
+          "sha256": "d94a3b9e6042c17278f2c88dac9d3bd5ba631d7f0d51d9a592dd3698da5b161f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-08.png",
+          "sha256": "fc6b3127362751abc7cad0578ea8d2d6de862edfcd068b995adbb276f75da14e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1408/card-09.png",
+          "sha256": "f29fe48e5fec122fbf1ea368b63f3a45e1a10e9ac9228585e4e2f9d1546144d9"
+        }
+      ]
+    },
+    {
+      "id": 1414,
+      "postId": "1xt83d7",
+      "contentSha256": "de89d7e806b7e37e7d5ea9c18196c1c560a7f0ad439d02508ce566ed5f8d3b06",
+      "question": "你在哪款电子游戏上陷得最深、沉迷得最厉害？",
+      "title": "沉迷游戏到走火入魔的瞬间",
+      "summary": "最让人上头的不是画质，而是下意识把现实当成游戏、连生活和感情都让路的瞬间",
+      "tags": [
+        "人性观察",
+        "身心健康",
+        "普通人故事",
+        "离谱见闻"
+      ],
+      "answerCount": 16,
+      "cards": [
+        {
+          "index": 1,
+          "body": "《辐射3》刚发售那周末，有人从周五晚不吃不睡肝到周日半夜；周一赶车见地上死蟑螂，下意识想蹲下搜刮。",
+          "sourceIndex": 16,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "沉迷《荒野大镖客：救赎2》走火入魔，说话带美国南部口音，女友说什么都用亚瑟声调回“好嘞小子”，惹伴侣发飙。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "《魔兽世界》吞噬青春与家庭，有人十年10%时间泡在里面；女友移情别恋朋友时，他只庆幸有人接盘好安心打本。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "《暗黑破坏神2》统治一代人作息。有人初中凌晨四点撬门用肉身捂主机降噪偷玩；成年后四天睡不到十小时刷宝。",
+          "sourceIndex": 11,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "《星露谷物语》让人停不下来。有人醒来看窗外下雨第一念头是不用浇地；有人婚假取消蜜月，支帐篷连吃五周外卖种田。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "玩《异星工厂》睡不着，眼前全是传送带重影，连做梦都在算流水线；有人出门约会都抗拒离开真爱工厂。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "《方舟：生存进化》驯龙不能离线、部落随时挨打，有人每天焦虑，现实约会因龙快驯好或求救电话爽约，险些搞砸恋情。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "《文明5》“再打一回合”回神时已听见早起鸟叫；旧瘾复发重装盘算海岛图，转眼通宵而八点还要打卡。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "疫情隔离在国外时，《巫师3：狂猎》几乎救了理智；《集合啦！动物森友会》成精神支柱，有人为第三座岛再买Switch。",
+          "sourceIndex": 12,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-00.png",
+          "sha256": "494d9f1dd02c55242cf495381b340469df7e2a88c81d90dab246614191b4060c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-01.png",
+          "sha256": "1414556f3a7d405a644b96af0687ac7d0e7a6de71435163b6b04036fbd6e63cf"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-02.png",
+          "sha256": "12f2be5c6703196ea12d3eca076e7568e5e4e20be2a29e9614fdc1d96a53b714"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-03.png",
+          "sha256": "6d8f2be72dd2b809f0c16b4e7b8709f039d9e456000ff33845745649ac81b7c6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-04.png",
+          "sha256": "a6163b91974e3d7080989125a5f48f5a79bef1bf5f823227ec4d4ccb398d66c5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-05.png",
+          "sha256": "c8469a895aa51b45d34ce2b5ac8718eb1f5af4679c55f8181981577296f2df5a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-06.png",
+          "sha256": "e57762fa491fc558275f6537b6d06dc7ccca24ff5593df1c263790acf5a72540"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-07.png",
+          "sha256": "a160a2ac03437c10fd689990a9c0d0b9df61cebb371482610c667ab0c8372535"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-08.png",
+          "sha256": "c17488426eb2d631a41f5b0db03e25d60cd0cf3ee6bcc5694dcf2e85359c8966"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-22/1414/card-09.png",
+          "sha256": "4b6e178ee63e85df053279446823145a8640c0e2c441dbfbe456935612d7c5a5"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-22",
+    "assets": [
+      {
+        "asset": "1516-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-00.png",
+        "sha256": "95580306ea29b1ac65fc5a6dc1650bba90839b3f69ad4899f18d477042ecb996"
+      },
+      {
+        "asset": "1516-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-01.png",
+        "sha256": "057226f9b7a110203f1ed58b080608624894fd3dd89e4bd28cf060bb84ce1726"
+      },
+      {
+        "asset": "1516-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-02.png",
+        "sha256": "c1fa2179ef0e54e515053ca260a467979e1fa27a648d116409a901a4bead2567"
+      },
+      {
+        "asset": "1516-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-03.png",
+        "sha256": "8bf069460288c0ef999048d40ed55beaea7145ae9bec6b985fcb683e7222fdb3"
+      },
+      {
+        "asset": "1516-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-04.png",
+        "sha256": "4702b8a994f1883f1e389b21515bb67feb309396de512c2aa7ea79303b7214a0"
+      },
+      {
+        "asset": "1516-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-05.png",
+        "sha256": "f620aed01bd866b1b52b7002039b5ec5b7351b956798d926755ae7455778b791"
+      },
+      {
+        "asset": "1516-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-06.png",
+        "sha256": "031e1a7e387728ec582014763eaf13ae1e6df1813726c64c525d314d69beadd4"
+      },
+      {
+        "asset": "1516-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-07.png",
+        "sha256": "a48d84bfa4389c80e9881b60e503367c5642557112132e3c582b1c52f73c6af5"
+      },
+      {
+        "asset": "1516-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-08.png",
+        "sha256": "de6c6b5deba83fff538f93ee62a09a54cd51664c800b433bf69112cad2b98619"
+      },
+      {
+        "asset": "1516-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-22/1516/card-09.png",
+        "sha256": "f00f2bc6195ab819261145b113372dd39272b0c320f5cb1082ddae1d26a9617b"
+      },
+      {
+        "asset": "1440-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-00.png",
+        "sha256": "6960f6ad34f38c5ec164365867d441e0b0aafef4e77e7b54c88fda9537af6d0f"
+      },
+      {
+        "asset": "1440-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-01.png",
+        "sha256": "1bdf431d8a09483dfa376e0912a53defbfcf28b691afac27870a2b823bb9b2e9"
+      },
+      {
+        "asset": "1440-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-02.png",
+        "sha256": "490f091450dd1fe883f77486a6fa914351bfdb9af9425c6cd8f4a2823a823aaf"
+      },
+      {
+        "asset": "1440-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-03.png",
+        "sha256": "93da5f06b6d443544f2a9bd3a10462420410927af05d1a6e7379193fde69d373"
+      },
+      {
+        "asset": "1440-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-04.png",
+        "sha256": "bdc7d678bfcf62151b6899e0372120cef4a941fbe8ba6c4d8c6a7bacab9b52c1"
+      },
+      {
+        "asset": "1440-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-05.png",
+        "sha256": "1ae138f907f3f7cd39938b83f3ecb5bfa43dc1ae1535369fa9043313a3237684"
+      },
+      {
+        "asset": "1440-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-06.png",
+        "sha256": "ef0f14dfc3f51318f711bed514cb23d4a6949dccc9bf4fff59b93394745f645c"
+      },
+      {
+        "asset": "1440-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-07.png",
+        "sha256": "12ee99d01f1a52a6aab4ea7ea9476f8d17319f60377ac867319913e81874e9ea"
+      },
+      {
+        "asset": "1440-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-08.png",
+        "sha256": "494c83bc4339ab311e8160ff7b60b9329f7652c5dcef72cdd9993309bf6935d6"
+      },
+      {
+        "asset": "1440-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-22/1440/card-09.png",
+        "sha256": "d86602563ab86af96f51c4cf2055aeaf6fbaaa392b7ae96ddcdc18b65034327a"
+      },
+      {
+        "asset": "1448-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-00.png",
+        "sha256": "12102d3c3850792286626c1b7aa2737ad383e5a5ee76ad2841a11bb668ed1348"
+      },
+      {
+        "asset": "1448-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-01.png",
+        "sha256": "b9d7856bfc25829cc08d04ec38ca497462da877deff7bff4732cefca9cff9ad0"
+      },
+      {
+        "asset": "1448-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-02.png",
+        "sha256": "9603c28b16c79040ef984c68648c61d4d08a9a01cc1a4e8bc625ac59bdb0d7d1"
+      },
+      {
+        "asset": "1448-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-03.png",
+        "sha256": "e1d7a4a67df8957783c1775d40a6c500091ed9de1b65cd46d2d2124e7c77c1ec"
+      },
+      {
+        "asset": "1448-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-04.png",
+        "sha256": "5705457ca356fc1b09075bd0705ae2889574347d52a96a115dbd80b5a284ee5a"
+      },
+      {
+        "asset": "1448-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-05.png",
+        "sha256": "111ec8094a5f13bd08269bd7099c4a7edf6d6176b7ecca5481969311b1256f48"
+      },
+      {
+        "asset": "1448-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-06.png",
+        "sha256": "53b7e5b42afa0d5c8a630141299950c31ac91143076a85b9e60a0cc6d36985a7"
+      },
+      {
+        "asset": "1448-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-07.png",
+        "sha256": "95895c948229b93136ebeaf6ebeb2dc6691ac1ce2f65c6ddd885886ba9306f43"
+      },
+      {
+        "asset": "1448-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-08.png",
+        "sha256": "2ed6c64785e74b801653aabd9fc4f2da0a068a0b7fd92a979007295c34c5cc67"
+      },
+      {
+        "asset": "1448-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-22/1448/card-09.png",
+        "sha256": "368091ff5414d4ff6e5a88fcf8ea1dcb78323be6d49716b5150d6f27d6a58796"
+      },
+      {
+        "asset": "1408-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-00.png",
+        "sha256": "1733ba70fc17246b2abcf626289e1b6ac8b9fe9e2fd323941c33b1c0add53b80"
+      },
+      {
+        "asset": "1408-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-01.png",
+        "sha256": "8ad2cef07fec347610aa9e1a13ad840b7201b792d7b1e214b5c41d394cb53ad8"
+      },
+      {
+        "asset": "1408-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-02.png",
+        "sha256": "68c102db64ed352977d4de30bd0eaebc1966cd405603fae8d677c01aafa4d25b"
+      },
+      {
+        "asset": "1408-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-03.png",
+        "sha256": "b53099735a1de70db45e574af4b42b358559828c3163948a29ea7529866898f1"
+      },
+      {
+        "asset": "1408-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-04.png",
+        "sha256": "8a43e5ce87003486ba34e287ed2a02a284f29dd31defba511d12ea8152913946"
+      },
+      {
+        "asset": "1408-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-05.png",
+        "sha256": "8220d26669da0710b4813cdcc5e009b38ab41895e06277439c544782cdcfb9ed"
+      },
+      {
+        "asset": "1408-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-06.png",
+        "sha256": "67ca14556d079c3be2b5a8f35faefa0a6051bb027df11714b6540fe016767be0"
+      },
+      {
+        "asset": "1408-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-07.png",
+        "sha256": "d94a3b9e6042c17278f2c88dac9d3bd5ba631d7f0d51d9a592dd3698da5b161f"
+      },
+      {
+        "asset": "1408-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-08.png",
+        "sha256": "fc6b3127362751abc7cad0578ea8d2d6de862edfcd068b995adbb276f75da14e"
+      },
+      {
+        "asset": "1408-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-22/1408/card-09.png",
+        "sha256": "f29fe48e5fec122fbf1ea368b63f3a45e1a10e9ac9228585e4e2f9d1546144d9"
+      },
+      {
+        "asset": "1414-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-00.png",
+        "sha256": "494d9f1dd02c55242cf495381b340469df7e2a88c81d90dab246614191b4060c"
+      },
+      {
+        "asset": "1414-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-01.png",
+        "sha256": "1414556f3a7d405a644b96af0687ac7d0e7a6de71435163b6b04036fbd6e63cf"
+      },
+      {
+        "asset": "1414-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-02.png",
+        "sha256": "12f2be5c6703196ea12d3eca076e7568e5e4e20be2a29e9614fdc1d96a53b714"
+      },
+      {
+        "asset": "1414-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-03.png",
+        "sha256": "6d8f2be72dd2b809f0c16b4e7b8709f039d9e456000ff33845745649ac81b7c6"
+      },
+      {
+        "asset": "1414-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-04.png",
+        "sha256": "a6163b91974e3d7080989125a5f48f5a79bef1bf5f823227ec4d4ccb398d66c5"
+      },
+      {
+        "asset": "1414-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-05.png",
+        "sha256": "c8469a895aa51b45d34ce2b5ac8718eb1f5af4679c55f8181981577296f2df5a"
+      },
+      {
+        "asset": "1414-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-06.png",
+        "sha256": "e57762fa491fc558275f6537b6d06dc7ccca24ff5593df1c263790acf5a72540"
+      },
+      {
+        "asset": "1414-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-07.png",
+        "sha256": "a160a2ac03437c10fd689990a9c0d0b9df61cebb371482610c667ab0c8372535"
+      },
+      {
+        "asset": "1414-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-08.png",
+        "sha256": "c17488426eb2d631a41f5b0db03e25d60cd0cf3ee6bcc5694dcf2e85359c8966"
+      },
+      {
+        "asset": "1414-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-22/1414/card-09.png",
+        "sha256": "4b6e178ee63e85df053279446823145a8640c0e2c441dbfbe456935612d7c5a5"
+      }
+    ]
+  }
+}

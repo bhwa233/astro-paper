@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-23",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 20,
+    "wechat_channels": 20,
+    "wechat_mp": 16
+  },
+  "gap": 4,
+  "complete": true,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 1418,
+      "postId": "1xtjzov",
+      "contentSha256": "277fa95a89b9d981456eda9e08170b17e398064ad79c9d7865959bffdcab9d2d",
+      "question": "手机键盘是不是真变笨了？为什么越小心打字错得越多",
+      "title": "手机键盘真变笨了吗？越打越错",
+      "summary": "不是你手指退化了，而是算法被全网低水平表达带偏，加上系统更新微调键位和过度联想，导致越打越错。",
+      "tags": [
+        "认知思维",
+        "社会变迁",
+        "效率工具",
+        "高赞问答"
+      ],
+      "answerCount": 8,
+      "cards": [
+        {
+          "index": 1,
+          "body": "很多人怀疑是自己年纪大了手指退化，直到在电脑物理键盘上盲打健步如飞，才确信是手机软件的问题。现在的自动更正对真错误视而不见，反而去改没错的词，甚至在句中莫名其妙把普通名词首字母大写。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "自动更正总选最离谱的词，甚至把「the」改成古英语「thee」。开了个性化词典每隔几年最好重置一次，否则手动改错多了系统就会彻底乱套。有人收到丈夫抓到臭鼬的照片，手机竟建议回复「亲它一口」。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "现代输入法经常自作聪明，根据后面输入的词反向修改前面打好的词，让人不得不时刻盯着核对，甚至打「duck」被强行改成脏话。三星手机用户可去系统设置清除键盘存储缓存，强制清空混乱记忆重新学习。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "2010 年代初被微软收购前的 SwiftKey 滑行输入准确率高达 95%，如今主流键盘反而烂成一团，词典充斥网络俚语，好好的词被改成「fck」。有人切断键盘联网权限只做本地训练，体验才好点。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "有人怀疑是人工智能故意给错判定，诱导用户手动回改来喂训练数据。也有人反驳这纯属阴谋论，更可能的原因是现在的算法拿全网大众的拼写习惯做聚合训练，直接被群体的低水平表达给带偏了。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "系统更新往往让键盘雪上加霜。比如 iOS 微调键位间距后再也适应不了；双击空格想加句号常冒出多余单词；按退格键删除却反复蹦出一串「lllll」；手势退出聊天界面时常留下一行单字母草稿。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "打完一整句话抬头一看，一半字母都敲到了隔壁键上，最搞心态的是敲错的字母刚好能拼成另一个真单词。敲空格常误触出一串「b」，打「th」总按成「tg」，反而在老款工作机上闭着眼都能全打对。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "怀念带滑盖实体全键盘的时代。从黑莓被硬逼着用虚拟键盘，体验像从开汽车倒退到赶马车，毫无触感且按键间距一直在微调。现在甚至有人专门买磁吸蓝牙外接实体键盘配件，只为找回当年的敲击手感。",
+          "sourceIndex": 6,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-00.png",
+          "sha256": "dcb67e6c0d3191c79a22269f641b1d6f05c6e9306c77f167998ef2f24608db2d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-01.png",
+          "sha256": "6e9ab9c65f443278a5b4604d45e8925a3b37b124c9cad8303c416647a8a22927"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-02.png",
+          "sha256": "8811ea94d8c8241990cfb06d0b9def1e8cf376ddb94a5bafd68e109aaf2acf17"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-03.png",
+          "sha256": "798e95b788a2c7ecdba013d3db35ae90aa0d0d34d04e96ecaddd71050c28acd8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-04.png",
+          "sha256": "67cdba1c725144e17ea6bc9c0cecc216387becfc53f5c3473ecae3ac34dfc633"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-05.png",
+          "sha256": "39d1a61081187f301ffe713e895d338a2c04287aab5eb72a1af286c0fd19bfa6"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-06.png",
+          "sha256": "796dbc9cb02b9c6552844c746047189fc10911a1fd2b39f912e7519d0e588a24"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-07.png",
+          "sha256": "d7ca236650b3013626f5f0fbbb1c6e0a64d7f2817887ca8b7c988a03228c4316"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1418/card-08.png",
+          "sha256": "02198c07266714d03f4b15bc29903a157972656606bb66814dd6eddfae527ee3"
+        }
+      ]
+    },
+    {
+      "id": 1427,
+      "postId": "1xtdglh",
+      "contentSha256": "f9f9f6e5107043e2acba675390814b276aef5dc95c0dff6f1221b580cb06cf47",
+      "question": "为什么我们要把人生最好的年华用来打工，熬到老年才去享受生活？",
+      "title": "把青春卖给工作，熬到老才享福？",
+      "summary": "退休制度本是为丧失劳动能力兜底，而非熬到老才享乐的许可，人该在当下学会平衡生活。",
+      "tags": [
+        "职场生存",
+        "认知思维",
+        "社会变迁",
+        "反常识",
+        "灵魂拷问"
+      ],
+      "answerCount": 13,
+      "cards": [
+        {
+          "index": 1,
+          "body": "退休最幽默的地方在于，当你终于熬到大把自由时间的时候，你的膝盖往往刚好在这个时候彻底罢工了。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "把精力最旺盛的时光全卖掉，换一个不一定能健康活到的未来。60岁退休时大多数人早已满身是病，没体力长途探险或看演唱会。工作只是工作，公司随时会开除你，不要为了熬到退休而省下带薪假，该休就休。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "现代养老制度直到1870年代德国或1930年代美国才出现，此前人类常态是一直干活直到体力不支。退休的本意不是熬到年老才享乐，而是攒够钱在丧失劳动力后不必饿死，人本该在退休前就享受生活。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "老了能退休只是因为你作为劳动力的剩余价值变低了。大部分经济模型显示，全员每周上20小时班经济依然能运转良好。当权者把系统设计成让人疲于奔命，本质上就是为了从底层压榨更多剩余价值。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "退休金制度的本质是老到丧失劳动能力时能退下来，而不是工作一辈子换来的“享乐许可”。没人强迫你工作，不想干大可以躺平，但不能指望别人替你种粮、供电、供水，现代城市24小时运转的基础设施不会自己动起来。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "最可怕的是消费主义催生的生活方式膨胀。你为了舒适生活拼命工作，结果忙到没空享受；等工资涨到梦寐以求的数字，只过半年欲望又悄悄上移。人必须尽早问自己，究竟什么时候才真正开始生活。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "疲惫的根源不是上班，而是喘息的余地被剥夺。三四十年前没有智能手机，度假就等于跟工作失联。现在休假前要疯狂赶工，回来面对堆积如山的信息，休假时老板一个电话打来，让休假变得毫无意义。",
+          "sourceIndex": 12,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "现代社会把退休异化成“终极永久长假”，让人拼命攒钱雇陌生人养老。如果觉得亏欠青春，社会完全可以把这笔账打散，比如40岁时给每个人放一个长达几年的大假，然后让人一直工作到80岁。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "很多人通过财务独立提早退休，有人40多岁就实现。但如果不具备极高薪资或原始资本，最核心的办法还是降低物欲、学会知足，在日常排班与居住地点中寻找平衡，而不是陷入无限追逐财富的无底洞。",
+          "sourceIndex": 11,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-00.png",
+          "sha256": "90fec0a4106252c9951905518eaac26a84d09133efb7ea8b745938959ab35896"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-01.png",
+          "sha256": "80ed72e7d2d993d290f1a2591f8eae6621258ed7701fc5e9842786ccab28c63f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-02.png",
+          "sha256": "64386b5f66f33db0bb9c6c55c26847f1272f7236e30f5b4845147a926247c101"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-03.png",
+          "sha256": "c633c161b70e0dc6cf16c46faf6166a8562a9f633ea7f6c4062982933c04de4d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-04.png",
+          "sha256": "9a9328d9a55fac5970c5358fcad7fc95dc111bd8e8ee58cc19768f450dfa82e5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-05.png",
+          "sha256": "84f2930ec903ccb881b8d6de41d49a6113cd8e34a4fb831220377f1fdcb82d36"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-06.png",
+          "sha256": "c761807dcf58299e631698091b032fafd4b02bfea7f50046dbb56e520e0a6d26"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-07.png",
+          "sha256": "d5694d42c9a6911366da7aedbc4d16d1de8c3ceca0919062d7ed859ae15c1b3c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-08.png",
+          "sha256": "190f313443cea092ff43f41c536f09ad1ea6b110078b4e6a002a7b09efe86a6c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1427/card-09.png",
+          "sha256": "d68b18cf6cf851411fd7a6200c846249ebfce6b98261d181dfa2bc4ea3c56e0c"
+        }
+      ]
+    },
+    {
+      "id": 1436,
+      "postId": "1xt8bth",
+      "contentSha256": "936e0a717406a644cc5b808c33f758a84bf2e2a9cc56e695bcf138b887011570",
+      "question": "为什么狗极度讨厌人对着它吹气，却又乐意主动把头伸出车窗吹大风？",
+      "title": "为什么狗爱吹车风却讨厌人吹气",
+      "summary": "狗讨厌的是人类侵犯社交距离、剥夺控制权以及凑脸带来的强烈嗅觉冲击，而不是风本身。",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "冷知识",
+        "反常识"
+      ],
+      "answerCount": 8,
+      "cards": [
+        {
+          "index": 1,
+          "body": "核心差异在于“知情同意”与控制权。车窗外的风是狗自己主动走过去享受的，而人类凑上前吹风则是强加给它的，狗完全不想由别人来决定什么时候有一股气流突然砸在自己脸上。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "漫画《网络炼金术》里早就吐槽过类似的逻辑：一个人明明肚子饿了就会找东西吃，可要是有人冷不丁朝他脸上扔个苹果，他照样会本能地低头躲开。",
+          "sourceIndex": 3,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "根本问题在于社交距离与界限。把头探出车窗时，没人强行闯进狗的私人领域；而人贴脸吹气不仅侵犯了社交空间，这种无厘头的动作在狗眼里也毫无合理解释，就像有人突然跑到你面前单脚站立一样莫名其妙。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "嗅觉冲击是另一大原因。狗的嗅觉灵敏度是人类的数千倍，普通人只是呼出一口气，在狗看来却无异于把头按进化粪池。要是你当面放个响屁，它说不定反而觉得你在亲切打招呼。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "车窗外的风没有隐私部位的味道，自然风也不会一边吹一边死死盯着你的眼睛。这就好比主人知道被舔是亲昵，但一想到狗两分钟前刚舔完下体，心里多少还是会有芥蒂。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "这和人类一样：你不喜欢别人突然凑脸吹气，但会主动摇下车窗吹风。不过也有人反驳，狗平时连排泄物都吃，还天天舔屁股，人类口气的味道对它们来说怎么都不该算是折磨。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "这就好比有些狗见到地上的泥水坑立刻扑进去打滚，可天上稍微下点雨就会委屈得呜呜直叫。在狗的逻辑里，地上的水平水是好水，天上掉下来的垂直水就是坏水，风也是同理。",
+          "sourceIndex": 4,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "其实并非所有狗都抗拒吹气。有人的狗不仅极度享受，还会对着空气狂舔，甚至越吹越兴奋，一停下就用爪子扒拉人示意继续。当然，同屋檐下的另一只狗可能又完全符合大众印象，讨厌得不行。",
+          "sourceIndex": 5,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-00.png",
+          "sha256": "dcaf8eaaf57c1248dfe9507be6196b8efbff257a1a655daf6f826157feb85b3b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-01.png",
+          "sha256": "ff9de713e86720a1b02613c903d37f2b6c931a2d6bbc87a30d1249f131c5e8d8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-02.png",
+          "sha256": "c46e1f589c887f3404bbd2b231cb57a63a263ae9017be5091b26ff16948ec6da"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-03.png",
+          "sha256": "4a846c494e7bc26cbb1cd02eb103fbd4c184a8b9681ea87efde99c5249e3e59f"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-04.png",
+          "sha256": "98d2dff24b978ee53820e236b9fe810bf517478150dc5c0c4795eebbccccdf61"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-05.png",
+          "sha256": "51a150d1268be7b687f1ea7ad725da44d38297b5c93474025bab0149349431d3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-06.png",
+          "sha256": "dde121804d50d388203a1385aa46a28b2103dc3c0d6baa82c9f92f795cce34a1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-07.png",
+          "sha256": "7371cbb46c19a5920c3275308d8b0c486a082a481c35b3c54eee8db414cd6647"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1436/card-08.png",
+          "sha256": "a4fd5a9423ba2d25abd0c432c62ab601091a7e54f0540c47f90773105374ffd6"
+        }
+      ]
+    },
+    {
+      "id": 1391,
+      "postId": "1xsgmxl",
+      "contentSha256": "9cd19eeb565e9fbb1fe6b847cf3e1597521dc1189926e4cd07bb26cf5785a7a5",
+      "question": "面试中最快在什么时候、因为什么细节让你瞬间决定淘汰一个人？",
+      "title": "面试中最快十二秒被淘汰的瞬间",
+      "summary": "比起能力不足，态度傲慢、简历造假和缺乏边界感才是让面试官秒速淘汰的真正原因。",
+      "tags": [
+        "职场生存",
+        "人性观察",
+        "离谱见闻",
+        "避坑指南",
+        "亲身经历"
+      ],
+      "answerCount": 35,
+      "cards": [
+        {
+          "index": 1,
+          "body": "问应聘者的最大缺点是什么，对方回答“为人太直白”。面试官客气地说不觉得这是缺点，对方回呛道：“我他妈才不在乎你怎么想。”整个面试仅持续了十二秒。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "应聘卡车司机的人一坐下，第一句话就是自己开车绝不在停牌前停下，面试立刻就地结束。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "刚聊了两分钟，询问软件工程师的优势所在，候选人一本正经地回答：“我卧推大概能推 235 磅。”",
+          "sourceIndex": 20,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "软件工程候选人简历写满热门工具，被问及使用经验时却坦然回答：“我其实没用过，写上去就是为了过简历筛选。”当场宣告出局。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "主管临时在前台顶班，应聘者却强行让其挂电话接待自己，轻蔑称前台不过是接电话的无名小卒；随后又把来取件的体面男士当成大老板迎上去自我介绍。",
+          "sourceIndex": 17,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "二十出头的年轻人来应聘，全程一次都没抬头，始终盯着手机刷短视频，被当场叫停赶走。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "护士带六十六七岁的老人跟岗，老人和蔼可亲，却在取药时突然打听有没有麻醉药和管制药物，还追问精神科病区哪些地方没有监控摄像头。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "二十五岁以上的人来求职，父母却跟着进面试间甚至试图插话干预。很多人表示无论求职者多大年纪，家长帮忙接送在外面等都可以理解，但只要试图介入面试流程，就必须直接淘汰。",
+          "sourceIndex": 10,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "在最后的提问环节，面试官问对方还有什么想问的，男候选人直接开口询问面试官是否单身。",
+          "sourceIndex": 35,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-00.png",
+          "sha256": "cd49a5cae717cae8c8b4dce9e0e446b32062c0edbf41180609a087e8710827fe"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-01.png",
+          "sha256": "6a61c177874df7a3a548d6b0fd36e4d8164a7067098f3faa7ced84baf5de68be"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-02.png",
+          "sha256": "14f6f2d40bf834887599e7b87cb3c4de54e0889905e33e37f43de5d6da608866"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-03.png",
+          "sha256": "ec32e2eeee9077a685903acc93924615949a2ba1821985c89acd7a19bff104b9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-04.png",
+          "sha256": "5c7718b3bfd84841c13cb85428dd0b3aa0c5c47e0e6fb6ba2fa8ef413c5b9cbc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-05.png",
+          "sha256": "e4e769c771298cdfcfec8423ca19eba6e4ee4a0340c9223228e34343dd7923b3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-06.png",
+          "sha256": "6741a4eed449faaaf7811067314dd1c540b646795c0ef0affde61b97d6ca36e8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-07.png",
+          "sha256": "52928f5de4425b68dbae2f07c075d929debb8b4311c6f59ecf1f7e06a2727e66"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-08.png",
+          "sha256": "b63bb4624ae402823190624dad1d22997d9ffbd47f6729855c6e89fa320b0bad"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-23/1391/card-09.png",
+          "sha256": "82164509a08908340b76b51e92f67692c84d75862b997b62c1f3ae01809b3dcd"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": 1425,
+      "postId": "1xtj9ji",
+      "error": "Reddit life cards failed after 2 attempts: Reddit life video card 5 body is 102 characters, at most 100 are allowed: 拍摄时间线完全是颠倒的。在一档家装改造节目里，建材供应商早就把材料送达现场整整两个月后，剧组才把主持人拉回来补拍“向供应商紧急要货”的镜头，正片里剪出来却显得只要主持人一开口，建材就能神奇地瞬间运抵工地。"
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-23",
+    "assets": [
+      {
+        "asset": "1418-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-00.png",
+        "sha256": "dcb67e6c0d3191c79a22269f641b1d6f05c6e9306c77f167998ef2f24608db2d"
+      },
+      {
+        "asset": "1418-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-01.png",
+        "sha256": "6e9ab9c65f443278a5b4604d45e8925a3b37b124c9cad8303c416647a8a22927"
+      },
+      {
+        "asset": "1418-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-02.png",
+        "sha256": "8811ea94d8c8241990cfb06d0b9def1e8cf376ddb94a5bafd68e109aaf2acf17"
+      },
+      {
+        "asset": "1418-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-03.png",
+        "sha256": "798e95b788a2c7ecdba013d3db35ae90aa0d0d34d04e96ecaddd71050c28acd8"
+      },
+      {
+        "asset": "1418-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-04.png",
+        "sha256": "67cdba1c725144e17ea6bc9c0cecc216387becfc53f5c3473ecae3ac34dfc633"
+      },
+      {
+        "asset": "1418-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-05.png",
+        "sha256": "39d1a61081187f301ffe713e895d338a2c04287aab5eb72a1af286c0fd19bfa6"
+      },
+      {
+        "asset": "1418-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-06.png",
+        "sha256": "796dbc9cb02b9c6552844c746047189fc10911a1fd2b39f912e7519d0e588a24"
+      },
+      {
+        "asset": "1418-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-07.png",
+        "sha256": "d7ca236650b3013626f5f0fbbb1c6e0a64d7f2817887ca8b7c988a03228c4316"
+      },
+      {
+        "asset": "1418-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-23/1418/card-08.png",
+        "sha256": "02198c07266714d03f4b15bc29903a157972656606bb66814dd6eddfae527ee3"
+      },
+      {
+        "asset": "1427-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-00.png",
+        "sha256": "90fec0a4106252c9951905518eaac26a84d09133efb7ea8b745938959ab35896"
+      },
+      {
+        "asset": "1427-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-01.png",
+        "sha256": "80ed72e7d2d993d290f1a2591f8eae6621258ed7701fc5e9842786ccab28c63f"
+      },
+      {
+        "asset": "1427-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-02.png",
+        "sha256": "64386b5f66f33db0bb9c6c55c26847f1272f7236e30f5b4845147a926247c101"
+      },
+      {
+        "asset": "1427-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-03.png",
+        "sha256": "c633c161b70e0dc6cf16c46faf6166a8562a9f633ea7f6c4062982933c04de4d"
+      },
+      {
+        "asset": "1427-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-04.png",
+        "sha256": "9a9328d9a55fac5970c5358fcad7fc95dc111bd8e8ee58cc19768f450dfa82e5"
+      },
+      {
+        "asset": "1427-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-05.png",
+        "sha256": "84f2930ec903ccb881b8d6de41d49a6113cd8e34a4fb831220377f1fdcb82d36"
+      },
+      {
+        "asset": "1427-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-06.png",
+        "sha256": "c761807dcf58299e631698091b032fafd4b02bfea7f50046dbb56e520e0a6d26"
+      },
+      {
+        "asset": "1427-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-07.png",
+        "sha256": "d5694d42c9a6911366da7aedbc4d16d1de8c3ceca0919062d7ed859ae15c1b3c"
+      },
+      {
+        "asset": "1427-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-08.png",
+        "sha256": "190f313443cea092ff43f41c536f09ad1ea6b110078b4e6a002a7b09efe86a6c"
+      },
+      {
+        "asset": "1427-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-23/1427/card-09.png",
+        "sha256": "d68b18cf6cf851411fd7a6200c846249ebfce6b98261d181dfa2bc4ea3c56e0c"
+      },
+      {
+        "asset": "1436-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-00.png",
+        "sha256": "dcaf8eaaf57c1248dfe9507be6196b8efbff257a1a655daf6f826157feb85b3b"
+      },
+      {
+        "asset": "1436-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-01.png",
+        "sha256": "ff9de713e86720a1b02613c903d37f2b6c931a2d6bbc87a30d1249f131c5e8d8"
+      },
+      {
+        "asset": "1436-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-02.png",
+        "sha256": "c46e1f589c887f3404bbd2b231cb57a63a263ae9017be5091b26ff16948ec6da"
+      },
+      {
+        "asset": "1436-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-03.png",
+        "sha256": "4a846c494e7bc26cbb1cd02eb103fbd4c184a8b9681ea87efde99c5249e3e59f"
+      },
+      {
+        "asset": "1436-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-04.png",
+        "sha256": "98d2dff24b978ee53820e236b9fe810bf517478150dc5c0c4795eebbccccdf61"
+      },
+      {
+        "asset": "1436-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-05.png",
+        "sha256": "51a150d1268be7b687f1ea7ad725da44d38297b5c93474025bab0149349431d3"
+      },
+      {
+        "asset": "1436-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-06.png",
+        "sha256": "dde121804d50d388203a1385aa46a28b2103dc3c0d6baa82c9f92f795cce34a1"
+      },
+      {
+        "asset": "1436-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-07.png",
+        "sha256": "7371cbb46c19a5920c3275308d8b0c486a082a481c35b3c54eee8db414cd6647"
+      },
+      {
+        "asset": "1436-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-23/1436/card-08.png",
+        "sha256": "a4fd5a9423ba2d25abd0c432c62ab601091a7e54f0540c47f90773105374ffd6"
+      },
+      {
+        "asset": "1391-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-00.png",
+        "sha256": "cd49a5cae717cae8c8b4dce9e0e446b32062c0edbf41180609a087e8710827fe"
+      },
+      {
+        "asset": "1391-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-01.png",
+        "sha256": "6a61c177874df7a3a548d6b0fd36e4d8164a7067098f3faa7ced84baf5de68be"
+      },
+      {
+        "asset": "1391-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-02.png",
+        "sha256": "14f6f2d40bf834887599e7b87cb3c4de54e0889905e33e37f43de5d6da608866"
+      },
+      {
+        "asset": "1391-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-03.png",
+        "sha256": "ec32e2eeee9077a685903acc93924615949a2ba1821985c89acd7a19bff104b9"
+      },
+      {
+        "asset": "1391-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-04.png",
+        "sha256": "5c7718b3bfd84841c13cb85428dd0b3aa0c5c47e0e6fb6ba2fa8ef413c5b9cbc"
+      },
+      {
+        "asset": "1391-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-05.png",
+        "sha256": "e4e769c771298cdfcfec8423ca19eba6e4ee4a0340c9223228e34343dd7923b3"
+      },
+      {
+        "asset": "1391-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-06.png",
+        "sha256": "6741a4eed449faaaf7811067314dd1c540b646795c0ef0affde61b97d6ca36e8"
+      },
+      {
+        "asset": "1391-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-07.png",
+        "sha256": "52928f5de4425b68dbae2f07c075d929debb8b4311c6f59ecf1f7e06a2727e66"
+      },
+      {
+        "asset": "1391-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-08.png",
+        "sha256": "b63bb4624ae402823190624dad1d22997d9ffbd47f6729855c6e89fa320b0bad"
+      },
+      {
+        "asset": "1391-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-23/1391/card-09.png",
+        "sha256": "82164509a08908340b76b51e92f67692c84d75862b997b62c1f3ae01809b3dcd"
+      }
+    ]
+  }
+}

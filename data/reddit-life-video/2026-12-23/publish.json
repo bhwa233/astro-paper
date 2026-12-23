@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-23",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "4092143bec37ecb26d4d9c3bc71f09a03e86fd875015439fffdfdbc1bd67996d",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "灵魂拷问",
+        "高赞问答"
+      ],
+      "summary": "有人想靠复利买下全世界，但更多人选择快乐值、健康与真爱等无法用钱衡量的东西",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "人性观察",
+        "避坑指南",
+        "高赞问答"
+      ],
+      "summary": "触控屏、二维码和订阅制剥夺了物理交互的确定性，所谓的智能升级往往只是在给生活添堵",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-24",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "3539138165c39b8762e1be4007d8435c2cd887d9e2c54460d0f3c11136420126",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "反常识"
+      ],
+      "summary": "选加算还是乘算天差地别，从复利暴富到成神概率，大家把4%玩出了外挂",
+      "droppedTags": [
+        "脑洞大开"
+      ],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "避坑指南",
+        "反常识"
+      ],
+      "summary": "从汽车触控屏到强制联网的家电，所谓改良大多是牺牲耐用与便利换取利润",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

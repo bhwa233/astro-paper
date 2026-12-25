@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-25",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "73e3a509b2fc29996c0ad7c85fe295976d1eafdac0e1427fd9a849134d027753",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "从业者爆料",
+        "冷知识",
+        "反常识"
+      ],
+      "summary": "人类以为的微笑和捶胸在动物眼里是挑衅，而善意与弱点它们同样能瞬间感知",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "身心健康",
+        "中年人生",
+        "破防瞬间"
+      ],
+      "summary": "潜力保质期结束且身体与友情都在降速，但好在见识和经验正成为新的武器",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-26",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "f0c9ed12221deb4dba33e7ac9f0bbc23e1d1c98e33e849e057e685b14f0a2202",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "有人用每小时4%复利和暴击幸运率卡出外挂，也有人把这4%留给遇真爱、基础快乐与亲人手术。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "高赞问答"
+      ],
+      "summary": "从汽车触控屏、联网家电到扫码停车和流媒体订阅，所谓的智能化把简单操作变成了繁琐故障。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

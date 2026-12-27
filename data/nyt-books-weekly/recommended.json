@@ -2784,6 +2784,22 @@
       "title": "THE FIRES OF DECEMBER",
       "archivedAt": "2026-12-20",
       "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-20.md"
+    },
+    {
+      "key": "book:9781250385802",
+      "listType": "nonfiction",
+      "bookId": "9781250385802",
+      "title": "HOW NOT TO HURT",
+      "archivedAt": "2026-12-27",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-27.md"
+    },
+    {
+      "key": "book:9798318618673",
+      "listType": "nonfiction",
+      "bookId": "9798318618673",
+      "title": "THE AI ADVANTAGE",
+      "archivedAt": "2026-12-27",
+      "postPath": "src/content/posts/zh-cn/每周图书推荐-2026-12-27.md"
     }
   ]
 }

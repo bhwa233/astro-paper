@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-27",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "a00c92a747b62cd97ed46ca56a2a5eb2f50dc2e2ea0ac2449b154391794beea0",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "有人想靠复利吞掉全球货币，也有人把这宝贵的4%留给真爱、快乐与亲人的手术成功率。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "人性观察",
+        "避坑指南",
+        "反常识"
+      ],
+      "summary": "从取消实体按键到家电强行联网，许多所谓升级本质上只是为了厂商省成本或方便收费。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

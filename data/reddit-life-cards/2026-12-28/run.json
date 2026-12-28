@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-28",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 10,
+    "wechat_channels": 10,
+    "wechat_mp": 12,
+    "xiaohongshu": 0
+  },
+  "gap": 10,
+  "complete": false,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 2849,
+      "postId": "1ytojag",
+      "contentSha256": "b596ba3c912da70c1755e58343649bce7ebfbb7cd83808fbf2d936c4cd20e88f",
+      "question": "你见过最惊艳的“零成本”救场操作是什么？手边有什么就用什么",
+      "title": "手边有啥用啥的硬核零成本救场",
+      "summary": "毛绒蛇、乒乓球、垃圾桶甚至大树，遇事不慌就能靠物理和生活常识把绝境盘活",
+      "tags": [
+        "认知思维",
+        "家庭关系",
+        "生活妙招",
+        "意想不到",
+        "离谱见闻"
+      ],
+      "answerCount": 9,
+      "cards": [
+        {
+          "index": 1,
+          "body": "1991年我哥把皮卡滑进14英尺深蓄水池，拖车费要600美元。我爸沉下空桶用拖拉机排气管充气打捞，浮上来的却是辆74款轿车。众人沉默了，因我妈前夫当年说是“搬去了坦帕”。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "在重症监护室实习时，胸外科术后病人引流管流出白色液体，CT看不清、化验要等两天。住院医灵机一动，用血糖仪测引流液糖分，对照鼻胃管营养液数值完全吻合，当场确诊胃与胸膜脓肿形成瘘管。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "27年前我和妻子刚结婚穷得叮当响，开车进车库时排气管卡箍断了拖在地上。妻子在博物馆礼品店买了条毛绒蛇玩具，用汽车钥匙割开抽出里面的长金属丝，钻到车底把排气系统绑牢，一路平安开回家还撑了至少一周。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "朋友把婚戒掉进泳池，大家潜水捞了半天无果。学工程的朋友拿来几个乒乓球戳出小孔扔进水里，球灌水下沉后顺着池底水流漂移，一分钟后聚在一处，我们潜到球堆那儿很快摸到了戒指。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "实验室组装原子力显微镜时信号极差，因设备太敏感收进了灯光和墙体电流噪声。我从走廊拎来金属垃圾桶把整套装置塞进去，再接根地线做成土制法拉第笼，信号瞬间变得清晰无比。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "1960年代，我爸和表亲开车横穿荷兰32公里长的大堤时遇狂风暴雨，雨刮器电机坏了。两人解下鞋带把左右雨刮器连起来，两头拉进车厢，一人一边轮流拽着雨刮器左右摆动，硬是平安开到了终点。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "做石膏模具买不起振动台，我用旧支架、厨房纸巾筒和管道胶带，把朋友送的全新按摩棒固定在大砧板底下，四角垫上海绵。一通电石膏气泡全震出来了，至今每次有人看到砧板下伸出亮粉色按摩棒都得解释半天。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "高中时两位西藏僧人冬天来我家住了一周，赶上暴风雪断电，我爸怎么也修不好发电机。其中一位僧人要了双橡胶靴，剪下一条靴筒做成新密封垫圈装上去，发电机立刻运转如常，后来我们压根没换过。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "在安大略省北部离聚居区近2小时车程处拖车爆胎了。同行的原住民朋友琢磨5分钟后，让我爸砍倒一棵大树削掉枝桠架在车尾，拆掉轮胎让车身压着树干拖行。开到下一个加油站时，树干离磨穿只剩约1厘米。",
+          "sourceIndex": 7,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-00.png",
+          "sha256": "705f04f79346753bd920c7192e6095e3462748a52cf2674641b91d1960d752d8"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-01.png",
+          "sha256": "6135c4220744c79d3bcf2aca6cf6a260cd92978ec60b79d9260aee9c9994ab05"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-02.png",
+          "sha256": "67d888984dd4c9619bc1e11c463733f0fb3ba0bf5a7dcd56a4dac96d7ae1b7ce"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-03.png",
+          "sha256": "c3885c8129f9061ef0219b7cd8f356b89146c2df23cb44c9d039b70a9a5e1acb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-04.png",
+          "sha256": "e5be7e25f97dadb8fa924f3e96d941b90242c05515ce57022f7131c8df381f77"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-05.png",
+          "sha256": "e541a2061abc93e36f798db388a806e07e946dc5c51440ce631ef0bcc41e1f16"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-06.png",
+          "sha256": "3ce1130943d259ad79f65ec35101f4c58058e03fd0bd455bd7a8cd151a565c72"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-07.png",
+          "sha256": "06c812a7f07ddb973ee292b050fbd9bda21d62fe2c4c5df86209cdf3f77d0504"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-08.png",
+          "sha256": "4506a75a7613c1b63f029840f18610d1d0ec2e380c4ce2a392f6c7434b56d6aa"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2849/card-09.png",
+          "sha256": "e21bfdf25d8f52e5955d0e7963227f5c2cf3b9d719c867d08bd1c867b726ff9a"
+        }
+      ]
+    },
+    {
+      "id": 2856,
+      "postId": "1ytq5aq",
+      "contentSha256": "1713a2f00a22e9b43e7b39bb8d99ae889bc06deb53429e22749d253fc325240d",
+      "question": "一觉醒来回到 2006 年 12 月 25 日，你会做什么？",
+      "title": "回到2006年圣诞：抱紧挚爱与弥补遗憾",
+      "summary": "人们最想做的不是买股票暴富，而是抱紧已故挚爱、留住日常影像，甚至为留住孩子甘愿重犯当年错误。",
+      "tags": [
+        "家庭关系",
+        "人性观察",
+        "婚姻情感",
+        "破防瞬间",
+        "亲身经历"
+      ],
+      "answerCount": 9,
+      "cards": [
+        {
+          "index": 1,
+          "body": "翻个身，给我当时的未婚妻一个大大的拥抱和长长的吻。我妻子在 2025 年 2 月、44 岁时去世了，我们一起度过的第一个圣诞节就是 2006 年。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "立刻冲去妈妈身边告诉她我有多爱她。她23岁确诊绝症，日记里曾写怕连累我想早点自杀。尽管我有50%概率遗传她的病，重选一辈子我还是选她当妈妈。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "我会多拍一些平平常常的照片。不是那种摆好姿势的节日合影，而是乱糟糟的房间、摆在桌上的饭菜、在背景里说话的人们——那些直到失去后你才意识到自己会多么想念的东西。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "拆完圣诞礼物后别急着关掉摄像机，就让它一直录下去——我想留住大家围坐在一起、漫无边际闲聊的那两个小时。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "我会和爸爸和解，并当面告诉妈妈真正有问题的是她。爸爸在儿子出生前突发中风离世，而妈妈哪怕住得很近也很少看我，今年圣诞甚至借口机票贵去欧洲旅游。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "我会在前妻身边醒来，但若保留现在记忆，我会拼命确保当年犯的每个错误照旧发生，只为让孩子们依然留在我身边，顺便利用股市行情多赚点钱。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "当年我把攒下的4000美元全投进了苹果股票，后来经济衰退失业，只能亏钱全卖掉。如果留到现在，那些股票差不多值将近50万美元。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "当年要是去社区大学读护理，本可以无债务毕业并轻松移民，可惜被老师硬推去了普通大学。要是能带着多动症应对技巧重过那段日子，不用再因写不了作业厌恶自己，那太棒了。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "我都不愿意。不想变回10岁把小初高大学重读一遍，也不想在2006年变成30岁，那样到2026年就太老了，我还想活久一点多看看未来的世界。",
+          "sourceIndex": 8,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-00.png",
+          "sha256": "df9fb60102e7c992202456413804dd539a24c4f789d9837b7d241aa39fcb4c87"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-01.png",
+          "sha256": "f768d5e85eb6b015846b602b874fe2a43cb00d5cde7c1541db16d8fb5d84820d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-02.png",
+          "sha256": "a87c15c57fdbc6c2ab4929ea68070d7a0b6661bfa94b48403b0a7bea57be66c7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-03.png",
+          "sha256": "6f190a433fda8f494902521505fa0187b7c8882a029a9ff853e87fecde8c9dd9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-04.png",
+          "sha256": "f6dead1cfeeaff04b76a8914296428534a4443a2bb872209c62d97ffc1db6891"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-05.png",
+          "sha256": "9d0365b58a47efb73e31dbaa6587ea507955e441dc71425171a3dc6737888101"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-06.png",
+          "sha256": "65964e54d7fcfdc9a6c454aee690d3c307260c1d5ae2c3010c983e133f19daab"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-07.png",
+          "sha256": "abec42399796fa6a4d4b46ef44da63ed78997c2a8107d773d46555796ce4bdff"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-08.png",
+          "sha256": "d10bd93ee82b9de31539b8e3fde6649f65a3613b21a9a5fccfcd44a4ca3a4962"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/2856/card-09.png",
+          "sha256": "9d1e096edb86d1f84a6a447a21725d687c516375a3486116cc909a36a3576068"
+        }
+      ]
+    },
+    {
+      "id": 1425,
+      "postId": "1xtj9ji",
+      "contentSha256": "9ec4c73b484f62818feb2103195e9e0795cfdef20232fe3194d737943ee0b65d",
+      "question": "真人秀幕后人员揭露：观众被蒙在鼓里的最大谎言究竟是什么？",
+      "title": "真人秀幕后：连崩溃都是剪出来的",
+      "summary": "真人秀的冲突、偶遇甚至崩溃全靠剪辑与引导，而观众其实也并不想看平淡的真实。",
+      "tags": [
+        "人性观察",
+        "社会变迁",
+        "从业者爆料",
+        "反常识",
+        "离谱见闻"
+      ],
+      "answerCount": 21,
+      "cards": [
+        {
+          "index": 1,
+          "body": "嘉宾坐在单人沙发上对着镜头吐露心声的环节完全不是自发流露。那通常是长达四个小时的反复盘问和重录，直到把人折磨到终于崩溃大哭，再把这几秒钟剪进成片里。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "我曾参与《美国达人秀》第 7 季幕后。摄制组采访了一位 40 多岁、鼓技出色且开朗的女性，播出时却把她剪成神志不清的疯婆子，让她当众被评委嘲弄。我当场回绝了第 8 季的邀约。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "购房节目里的交易多半是编的。一对夫妻看六套房，每套都要把“男喜女厌”“女喜男厌”等四种反应全演一遍。其实这六套房根本没挂牌出售，主角直到播出才知道自己“买”了哪套。",
+          "sourceIndex": 15,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "观众看到的“偶遇”或“路人互动”没有一个是巧合。只要画面里的人说话声音清晰饱满，就意味着他胸前早已戴好无线麦克风；街头看似随意的搭讪对象，往往也是提前排练过的带薪群演。",
+          "sourceIndex": 20,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "朋友曾带两只水火不容的猫去录《管教恶猫》。成片通过剪辑让它们看起来成了好朋友，但从动物行为学来看敌意根本无法化解。现实里两只猫依然一见面就撕咬，朋友最后不得不送走一只。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "野外生存类节目的真实度千差万别。《荒野独居》和《原始生活 21 天》相对克制写实，而《荒野求生》基本全是演出来的，甚至有小型生存节目的制作人会直接在镜头外给指令，让选手假装营地刚被棕熊洗劫一空。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "剧情全在制作人控制下。有嘉宾爱开玩笑，制作人直接警告：不按剧本演就剪成彻头彻尾的混蛋。某相亲节目里女嘉宾屋内失禁的名场面，其实是制作人暗中给她服用了强效泻药，并强行不准她离开拍摄区。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "仓储拍卖寻宝类节目里开出的名贵物品，很多都是剧组为了制造噱头提前租借并藏进废弃仓库里的道具，曾经有常驻嘉宾因揭露这种弄虚作假而被节目组解雇。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "也有业内人反驳“全按剧本念台词”的说法。真人秀的剧本其实是靠海量素材、采访引导和补拍拼出来的。这行最大的谎言是观众以为自己想看“真实”，但未经加工的日常极其枯燥，必须戏剧化重构才好看。",
+          "sourceIndex": 11,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-00.png",
+          "sha256": "9d18f2c309820bdc1c5c0025801fe338004854e85f40227e01b6e8360480e11b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-01.png",
+          "sha256": "dcd449e79afb4443cf2075f4f3180efb5f42c49c3ac0b8335a0129aaa05098d4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-02.png",
+          "sha256": "2df8514edcfd96be5311429785256ed11e4e711c7e127380c6c2659c98340b45"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-03.png",
+          "sha256": "d765ba6a3e41ff3894118b531cd35952a3dc59798890d6130862a77732aec304"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-04.png",
+          "sha256": "abf530701a379c283b95b63d11e86cae8bf2abebdd61503d972353120bfc6fab"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-05.png",
+          "sha256": "16c8b81caa2618f707794b67b01db2a3178aac0e9bff15e715aed73a76ce9cf0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-06.png",
+          "sha256": "4a3cf0b0397f2aba49ef2725627a89a96f34281d3bb0169d665df738bf8774a5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-07.png",
+          "sha256": "bd31b7e6d2f85e7149601cce7ee6edd71f3a4fd1abe7678c85fbb2f505506f97"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-08.png",
+          "sha256": "c89d2eb64dcaaaf8a78128e0490359f37fb9e6965a10bf94abc0c88b92960e35"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1425/card-09.png",
+          "sha256": "aa72ec367dfcb0f4b61a808a6aacd89b9d73bc9433e87b98e53c631f233d2839"
+        }
+      ]
+    },
+    {
+      "id": 1372,
+      "postId": "1xs1jkx",
+      "contentSha256": "11618d27f562a6dc83db56eb00fd8ea4529e08c5ae05ff74f6a06b87c7ba1528",
+      "question": "千禧一代即将迈入45岁，大家的中年危机都长什么样？",
+      "title": "45岁千禧一代的中年危机",
+      "summary": "他们没钱买跑车，只能躲进怀旧游戏和降级职场里，在父母衰老与经济压力中重新夺回生活控制权。",
+      "tags": [
+        "社会变迁",
+        "职场生存",
+        "家庭关系",
+        "身心健康",
+        "中年人生"
+      ],
+      "answerCount": 22,
+      "cards": [
+        {
+          "index": 1,
+          "body": "到了45岁，我的中年危机是直接续费了《魔兽世界》怀旧服。以前父辈中年危机是买科尔维特跑车，我们则是躲回艾泽拉斯老地图里，在公频聊天频道里一边升级一边跟人聊育儿和职场破事。",
+          "sourceIndex": 1,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "在毒性极强的职场撑不住了，休满12周病假后我准备辞职，去面试了一个初级基层岗位。没有决策压力，不用管人，上班打卡、做无需动脑的工作然后准点下班，这对我来说简直是梦寐以求的解脱。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "结束了婚姻，搬出原本的大房子，人生第一次独自住进按自己心意布置的小公寓，只带了两只狗。扔掉了紧身牛仔裤，换上遮肉的宽松裤子，不用再伺候任何人，感受到了前所未有的宁静与幸福。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 4,
+          "body": "迷上世纪90年代末到2000年代初的便宜二手老车。没有触控屏幕和隐私监控，机械结构简单，全是实体按键，不用被4S店卡脖子。开这种老车不仅没有车贷压力，体验还比新车好得多。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "迷上了自行车。去年还是个完全不运动的胖子，今年已经接连买了四辆不同用途的车，体重降了100多磅，心血管健康达到了人生巅峰。骑行完美满足了中年人既想疯狂运动又想疯狂买配件的双重欲望。",
+          "sourceIndex": 11,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "看着父母肉眼可见地衰老，猛然意识到他们可能在未来一二十年里离开。以前总觉得时间漫长，迈过40岁后时间开始背叛你，从年轻时盼着时间过得快，变成了恨不得求着时间慢下来。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "对死亡的恐惧变得无比具象。家里有个需要特殊照料的孩子，突然意识到人生已过半，未来某天自己终究会离开，而这个没有兄弟姐妹、缺乏自理能力的孩子将独自面对残酷的世界，这种恐惧每天都在撕扯内心。",
+          "sourceIndex": 18,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "以前一想到生小孩就本能反胃，做了一辈子坚定的丁克，可一接近40岁，生物钟的倒计时突然震耳欲聋，身体和心理毫无征兆地极度渴望要一个孩子，生理本能的强大反扑让人措手不及。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "从2008年次贷危机毕业那会儿开始，人生就一直处在危机之中。工作不稳定、物价飞涨、经济低迷，生活从来没有真正顺畅过，所谓的中年危机不过是这一连串漫长危机的一个自然注脚。",
+          "sourceIndex": 14,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-00.png",
+          "sha256": "6be964adb88afca7d052acb3a1cbbcfad5a45d7a9b0192bf2c377154358b8ad9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-01.png",
+          "sha256": "741776b4894da0c896652e127ba0933a76621f255e9711d116306836d203ae4e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-02.png",
+          "sha256": "ac01a341cc6baf6d93c0440cb1a628023013c07133a6e0599d3b1949b7c16273"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-03.png",
+          "sha256": "868c25d2cdd9f1916c8b679fa445790252917c0c6a50b0365552cae38acd1c71"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-04.png",
+          "sha256": "7857718f53823b0a7420fc825fa8e9f027beadb038d57861698894501eaffd07"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-05.png",
+          "sha256": "01a03b8ff1830ebe8c5744b6b884abdffddcfb055ea315919053d6436ef28cf4"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-06.png",
+          "sha256": "a0c18f1c8863dede7c91774f0af4b111c1fd895f03719034b47b36fcb3de2b26"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-07.png",
+          "sha256": "3f19cb03c60d3a5304aad3286516d3918c843c7f6c9ac6475d8da48348be83ba"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-08.png",
+          "sha256": "a03270d9c2d7105c6ce0c06d1aecbb633dbb329c8dbae2480db7fc5a24cf4e8a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1372/card-09.png",
+          "sha256": "6e1910b1b6152b55bc455364e372474fb3cbe6baab13ea615fb81142bb54d3d7"
+        }
+      ]
+    },
+    {
+      "id": 1358,
+      "postId": "1xre10w",
+      "contentSha256": "59e6c159767cfc297378283647bad4d66913b26622631de5f08adee8a2d32f51",
+      "question": "为什么这么多人给笔记本电脑摄像头贴贴纸，却从不遮手机摄像头？",
+      "title": "为何大家只遮电脑镜头不遮手机",
+      "summary": "笔记本对着人连照八小时且常被远程监控，贴贴纸防的不仅是黑客，更是防不胜防的社死瞬间",
+      "tags": [
+        "职场生存",
+        "认知思维",
+        "避坑指南",
+        "冷知识",
+        "细思极恐"
+      ],
+      "answerCount": 9,
+      "cards": [
+        {
+          "index": 1,
+          "body": "手机摄像头多数时间在口袋里或扣在桌面上，根本拍不到人；笔记本开着时镜头却正对你连续照上八小时，暴露场景完全不同。不过现在也有人用带滑盖的手机壳，或刷入 GrapheneOS 从系统层禁用相机权限。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "很多公司办公笔记本明确被监控，有 IT 员工私下承认会悄悄开摄像头查岗；甚至有人在几千人大会上被 IT 恶意远程开启摄像头直播私密画面。面对不受控的工作电脑，物理遮挡是最简单的防线。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "疫情居家办公时，有人刚睡醒穿浴袍给猫梳毛，结果猫踩中快捷键直接开摄像头在全体同事面前直播；也有人把镜头推向天花板防偷窥。花几分钱买个滑动遮挡片，防的往往不是顶级间谍，而是这种社死瞬间。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "2010 年宾夕法尼亚州下梅里恩学区就曾曝出「网络摄像头门」，学校被发现远程激活发给学生的笔记本电脑摄像头进行秘密监控，直接促成了很多人使用物理遮挡的习惯。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "过去有些视频软件一打开就默认开摄像头，体验极差。很多人在办公设备上一直关着内置滑盖，或直接移除软件权限，只有一两周一次的重要会议才临时打开，用完立刻关掉，没人需要平白无故露脸。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "如今恶意软件靠自动化工具和人工智能无差别撒网，中招后会批量翻找换衣等隐私录像勒索，也有诈骗犯发邮件敲诈。把镜头全挡住就能打破恐吓逻辑，就像出门锁门一样只是基础防范。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 7,
+          "body": "笔记本摄像头指示灯是否串联因厂商而异：主流设备由软件控制，存在绕过可能；苹果 MacBook 将电源与指示灯紧密集成，Framework 13 则是物理断连。即便如此，Mac 用户仍会用工具监控偷窥。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "Mark Zuckerberg 会给笔记本摄像头贴胶带，十多年前联邦调查局局长也公开说过会遮住摄像头。身家百亿的科技大佬和情报高官都这么做，普通人跟着学总有道理，毕竟大佬更易成定向目标。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "政客、名人或习惯把信用卡放键盘上打字的人，遮住摄像头很有必要。但对大多数普通人来说，最现实的威胁其实是加入视频会议时摄像头默认开启，或手滑点错，让自己毫无准备地出现在屏幕上。",
+          "sourceIndex": 1,
+          "verbatim": false
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-00.png",
+          "sha256": "91740f3d7820b7a6ffcb1185875c40b0ab67d2562d204a4c0bb38b591be2ee83"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-01.png",
+          "sha256": "a367e7e25934e463caf15835c1ae6d63cd9af3010b6cf28ec486f3cd5e8525d2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-02.png",
+          "sha256": "4eb2db370bb2d3b8d4c3a3c6a10abed3a2d4478d7a6aec48ef915b97fa391c8e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-03.png",
+          "sha256": "dd6b97d1a0ee061facd4e28f83be678f09a3b6b1eed87f0d26cbe59d980dcc28"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-04.png",
+          "sha256": "022c2bb48e49b27da2f7b2653c950cdc0dc88f939c88e3f87929b589fddbc0f2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-05.png",
+          "sha256": "ec3ad62679bade8d6f81c1cb6f19c2aefe7015ff8f35397b0db6b36891fdc010"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-06.png",
+          "sha256": "aa9816a059ace456ba684938fd65c068b45f96b62cf918450ab44c2c94149f7d"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-07.png",
+          "sha256": "afe78a4974f0e4d5bca63d9c8d6a38da1b0379438c6ad14124f72fb42a5af84c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-08.png",
+          "sha256": "c6b221698f728ed52f6b6b691ffcb0db3707f4e440dde8222f63b749728f6e35"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-28/1358/card-09.png",
+          "sha256": "aa7f6e2b17ad9ac00cd03237e2148f2b506bee1a098cb4bc11adbbec43ad4f0c"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-28",
+    "assets": [
+      {
+        "asset": "2849-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-00.png",
+        "sha256": "705f04f79346753bd920c7192e6095e3462748a52cf2674641b91d1960d752d8"
+      },
+      {
+        "asset": "2849-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-01.png",
+        "sha256": "6135c4220744c79d3bcf2aca6cf6a260cd92978ec60b79d9260aee9c9994ab05"
+      },
+      {
+        "asset": "2849-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-02.png",
+        "sha256": "67d888984dd4c9619bc1e11c463733f0fb3ba0bf5a7dcd56a4dac96d7ae1b7ce"
+      },
+      {
+        "asset": "2849-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-03.png",
+        "sha256": "c3885c8129f9061ef0219b7cd8f356b89146c2df23cb44c9d039b70a9a5e1acb"
+      },
+      {
+        "asset": "2849-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-04.png",
+        "sha256": "e5be7e25f97dadb8fa924f3e96d941b90242c05515ce57022f7131c8df381f77"
+      },
+      {
+        "asset": "2849-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-05.png",
+        "sha256": "e541a2061abc93e36f798db388a806e07e946dc5c51440ce631ef0bcc41e1f16"
+      },
+      {
+        "asset": "2849-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-06.png",
+        "sha256": "3ce1130943d259ad79f65ec35101f4c58058e03fd0bd455bd7a8cd151a565c72"
+      },
+      {
+        "asset": "2849-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-07.png",
+        "sha256": "06c812a7f07ddb973ee292b050fbd9bda21d62fe2c4c5df86209cdf3f77d0504"
+      },
+      {
+        "asset": "2849-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-08.png",
+        "sha256": "4506a75a7613c1b63f029840f18610d1d0ec2e380c4ce2a392f6c7434b56d6aa"
+      },
+      {
+        "asset": "2849-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-28/2849/card-09.png",
+        "sha256": "e21bfdf25d8f52e5955d0e7963227f5c2cf3b9d719c867d08bd1c867b726ff9a"
+      },
+      {
+        "asset": "2856-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-00.png",
+        "sha256": "df9fb60102e7c992202456413804dd539a24c4f789d9837b7d241aa39fcb4c87"
+      },
+      {
+        "asset": "2856-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-01.png",
+        "sha256": "f768d5e85eb6b015846b602b874fe2a43cb00d5cde7c1541db16d8fb5d84820d"
+      },
+      {
+        "asset": "2856-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-02.png",
+        "sha256": "a87c15c57fdbc6c2ab4929ea68070d7a0b6661bfa94b48403b0a7bea57be66c7"
+      },
+      {
+        "asset": "2856-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-03.png",
+        "sha256": "6f190a433fda8f494902521505fa0187b7c8882a029a9ff853e87fecde8c9dd9"
+      },
+      {
+        "asset": "2856-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-04.png",
+        "sha256": "f6dead1cfeeaff04b76a8914296428534a4443a2bb872209c62d97ffc1db6891"
+      },
+      {
+        "asset": "2856-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-05.png",
+        "sha256": "9d0365b58a47efb73e31dbaa6587ea507955e441dc71425171a3dc6737888101"
+      },
+      {
+        "asset": "2856-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-06.png",
+        "sha256": "65964e54d7fcfdc9a6c454aee690d3c307260c1d5ae2c3010c983e133f19daab"
+      },
+      {
+        "asset": "2856-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-07.png",
+        "sha256": "abec42399796fa6a4d4b46ef44da63ed78997c2a8107d773d46555796ce4bdff"
+      },
+      {
+        "asset": "2856-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-08.png",
+        "sha256": "d10bd93ee82b9de31539b8e3fde6649f65a3613b21a9a5fccfcd44a4ca3a4962"
+      },
+      {
+        "asset": "2856-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-28/2856/card-09.png",
+        "sha256": "9d1e096edb86d1f84a6a447a21725d687c516375a3486116cc909a36a3576068"
+      },
+      {
+        "asset": "1425-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-00.png",
+        "sha256": "9d18f2c309820bdc1c5c0025801fe338004854e85f40227e01b6e8360480e11b"
+      },
+      {
+        "asset": "1425-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-01.png",
+        "sha256": "dcd449e79afb4443cf2075f4f3180efb5f42c49c3ac0b8335a0129aaa05098d4"
+      },
+      {
+        "asset": "1425-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-02.png",
+        "sha256": "2df8514edcfd96be5311429785256ed11e4e711c7e127380c6c2659c98340b45"
+      },
+      {
+        "asset": "1425-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-03.png",
+        "sha256": "d765ba6a3e41ff3894118b531cd35952a3dc59798890d6130862a77732aec304"
+      },
+      {
+        "asset": "1425-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-04.png",
+        "sha256": "abf530701a379c283b95b63d11e86cae8bf2abebdd61503d972353120bfc6fab"
+      },
+      {
+        "asset": "1425-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-05.png",
+        "sha256": "16c8b81caa2618f707794b67b01db2a3178aac0e9bff15e715aed73a76ce9cf0"
+      },
+      {
+        "asset": "1425-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-06.png",
+        "sha256": "4a3cf0b0397f2aba49ef2725627a89a96f34281d3bb0169d665df738bf8774a5"
+      },
+      {
+        "asset": "1425-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-07.png",
+        "sha256": "bd31b7e6d2f85e7149601cce7ee6edd71f3a4fd1abe7678c85fbb2f505506f97"
+      },
+      {
+        "asset": "1425-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-08.png",
+        "sha256": "c89d2eb64dcaaaf8a78128e0490359f37fb9e6965a10bf94abc0c88b92960e35"
+      },
+      {
+        "asset": "1425-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-28/1425/card-09.png",
+        "sha256": "aa72ec367dfcb0f4b61a808a6aacd89b9d73bc9433e87b98e53c631f233d2839"
+      },
+      {
+        "asset": "1372-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-00.png",
+        "sha256": "6be964adb88afca7d052acb3a1cbbcfad5a45d7a9b0192bf2c377154358b8ad9"
+      },
+      {
+        "asset": "1372-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-01.png",
+        "sha256": "741776b4894da0c896652e127ba0933a76621f255e9711d116306836d203ae4e"
+      },
+      {
+        "asset": "1372-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-02.png",
+        "sha256": "ac01a341cc6baf6d93c0440cb1a628023013c07133a6e0599d3b1949b7c16273"
+      },
+      {
+        "asset": "1372-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-03.png",
+        "sha256": "868c25d2cdd9f1916c8b679fa445790252917c0c6a50b0365552cae38acd1c71"
+      },
+      {
+        "asset": "1372-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-04.png",
+        "sha256": "7857718f53823b0a7420fc825fa8e9f027beadb038d57861698894501eaffd07"
+      },
+      {
+        "asset": "1372-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-05.png",
+        "sha256": "01a03b8ff1830ebe8c5744b6b884abdffddcfb055ea315919053d6436ef28cf4"
+      },
+      {
+        "asset": "1372-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-06.png",
+        "sha256": "a0c18f1c8863dede7c91774f0af4b111c1fd895f03719034b47b36fcb3de2b26"
+      },
+      {
+        "asset": "1372-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-07.png",
+        "sha256": "3f19cb03c60d3a5304aad3286516d3918c843c7f6c9ac6475d8da48348be83ba"
+      },
+      {
+        "asset": "1372-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-08.png",
+        "sha256": "a03270d9c2d7105c6ce0c06d1aecbb633dbb329c8dbae2480db7fc5a24cf4e8a"
+      },
+      {
+        "asset": "1372-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-28/1372/card-09.png",
+        "sha256": "6e1910b1b6152b55bc455364e372474fb3cbe6baab13ea615fb81142bb54d3d7"
+      },
+      {
+        "asset": "1358-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-00.png",
+        "sha256": "91740f3d7820b7a6ffcb1185875c40b0ab67d2562d204a4c0bb38b591be2ee83"
+      },
+      {
+        "asset": "1358-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-01.png",
+        "sha256": "a367e7e25934e463caf15835c1ae6d63cd9af3010b6cf28ec486f3cd5e8525d2"
+      },
+      {
+        "asset": "1358-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-02.png",
+        "sha256": "4eb2db370bb2d3b8d4c3a3c6a10abed3a2d4478d7a6aec48ef915b97fa391c8e"
+      },
+      {
+        "asset": "1358-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-03.png",
+        "sha256": "dd6b97d1a0ee061facd4e28f83be678f09a3b6b1eed87f0d26cbe59d980dcc28"
+      },
+      {
+        "asset": "1358-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-04.png",
+        "sha256": "022c2bb48e49b27da2f7b2653c950cdc0dc88f939c88e3f87929b589fddbc0f2"
+      },
+      {
+        "asset": "1358-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-05.png",
+        "sha256": "ec3ad62679bade8d6f81c1cb6f19c2aefe7015ff8f35397b0db6b36891fdc010"
+      },
+      {
+        "asset": "1358-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-06.png",
+        "sha256": "aa9816a059ace456ba684938fd65c068b45f96b62cf918450ab44c2c94149f7d"
+      },
+      {
+        "asset": "1358-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-07.png",
+        "sha256": "afe78a4974f0e4d5bca63d9c8d6a38da1b0379438c6ad14124f72fb42a5af84c"
+      },
+      {
+        "asset": "1358-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-08.png",
+        "sha256": "c6b221698f728ed52f6b6b691ffcb0db3707f4e440dde8222f63b749728f6e35"
+      },
+      {
+        "asset": "1358-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-28/1358/card-09.png",
+        "sha256": "aa7f6e2b17ad9ac00cd03237e2148f2b506bee1a098cb4bc11adbbec43ad4f0c"
+      }
+    ]
+  }
+}

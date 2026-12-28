@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-28",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "55dde03ee150c9128de3f063f8c6444a421be1b480bc240ec064861b745dbbff",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "灵魂拷问",
+        "高赞问答",
+        "意想不到"
+      ],
+      "summary": "有人钻规则漏洞靠复利吞掉全球货币，也有人把这4%全押在快乐、真爱和亲人手术上",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "人性观察",
+        "避坑指南",
+        "高赞问答"
+      ],
+      "summary": "从汽车触控屏到扫码点餐和家电联网，许多所谓的升级只是把成本和麻烦转嫁给了用户",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

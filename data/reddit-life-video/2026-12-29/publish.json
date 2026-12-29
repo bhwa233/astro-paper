@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-29",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "d3040b64e7feb87cce74cc80bffcd87059328ee8e883ae6e1694cb82d92152ef",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "冷知识",
+        "反常识",
+        "避坑指南"
+      ],
+      "summary": "露齿笑和捶胸在动物眼里都是挑衅，而安静与慢眨眼才能换来它们的信任。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "职场生存",
+        "身心健康",
+        "中年人生"
+      ],
+      "summary": "潜力保质期正式结束，身体修复力和自然友谊都在衰退，成年后只能靠自己兑现成果。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

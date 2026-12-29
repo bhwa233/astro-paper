@@ -1,0 +1,841 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-29",
+  "target": 20,
+  "readyBefore": {
+    "douyin": 15,
+    "wechat_channels": 15,
+    "wechat_mp": 17,
+    "xiaohongshu": 0
+  },
+  "gap": 5,
+  "complete": true,
+  "model": "gemini-4-hydrogen",
+  "items": [
+    {
+      "id": 1329,
+      "postId": "1xqla0b",
+      "contentSha256": "91720e5672f0635644862ef8f151ff214a5756499e264d98b98ba441898a62a3",
+      "question": "上一次彻底掏空你的存款，是因为什么突发状况？",
+      "title": "比失业更狠的存款清零瞬间",
+      "summary": "比起日常开销，天价医疗、房屋维修、宠物急诊和情感背叛，才是真正瞬间击穿存款的元凶。",
+      "tags": [
+        "金钱消费",
+        "人性观察",
+        "普通人故事",
+        "意想不到"
+      ],
+      "answerCount": 42,
+      "cards": [
+        {
+          "index": 1,
+          "body": "癌症治疗。一剂输液就要 22 万美元，目前已经打到了第 15 针。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "帮前任还清了 8700 美元的信用卡账单，刚还完就被对方彻底断联拉黑了。",
+          "sourceIndex": 8,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "刚买房几年水管爆裂，请的假执照承包商不仅没修好，还锯断 6 根楼板搁栅并搞得全屋严重发霉。全家被迫住酒店 4 个月，后来找正规公司修复花掉约 6 万美元。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "40 岁的时候遭遇职业倦怠叠加裁员，直接被掏了个底朝天。幸运的是后来被一个买了高额保额的奔驰车主给撞了，拿到的赔偿金总算让我还能吃得上饭。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "狗的前十字韧带撕裂，检查、手术和买药花了约 7000 美元。结果仅过两个月，它的另一条腿韧带也撕裂了。因为受伤后狗会把重量压在另一条腿上，另一侧断裂的概率高达 50%。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 6,
+          "body": "竞选州参议员失败，烧掉了我 13.6 万美元的个人积蓄。有人提醒道：除非你做好了亏得精光的心里准备，否则千万不要拿自己的钱去投资政治竞选或创业，一定要去拉别人的投资。",
+          "sourceIndex": 3,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "买了福特的车，变速箱质量极差且厂家毫无售后态度。最后只能掏空存款强行结清车贷，只为把它当废铁卖掉。身边还有朋友因车彻底开不动又背着倒挂贷款，只能把车扔在草坪当摆设。",
+          "sourceIndex": 13,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "极度的悲伤。在怀孕 24 周时不幸流产失去了第一个宝宝，之后为了哪怕一丝多巴胺的慰藉而疯狂花钱消费。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "当地超市搞整车肉类大促销，24 小时内所有肉品半价。直接取了 500 美元现金，把家里的冰柜彻彻底底塞满了。",
+          "sourceIndex": 17,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-00.png",
+          "sha256": "bf64ada979f3c9ba7c471412c335bbe6536841e55aacffe1bc0a4b79e4cd3054"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-01.png",
+          "sha256": "230d3d4bcf4791baa1ec4b59ef0fbb5c4307b3896ed0efb22392d686eb47d7a2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-02.png",
+          "sha256": "7b15761fd2c6dbf35732a7c25e447e08bef066aa7c5d705acec94466be439fb5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-03.png",
+          "sha256": "aafea56e764e40f5e6e60dd56a65bd8bbc0f72bba0112666324fc36ad1d62474"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-04.png",
+          "sha256": "d168b05254eb2de019f598dddb1a2432d07eacf250cfd95071756607d2df7c39"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-05.png",
+          "sha256": "c4482cb0ce3741c07c3f4edb4ad02079c0e1bb08a03132103355083197bcfbae"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-06.png",
+          "sha256": "cb4fd2aaf655c7ae6abf1eef522b4a1cd80d18318e8d86f84f8451982271d31e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-07.png",
+          "sha256": "f8a27bd7a835d45cd0351ac069d426b6f026d67daab946353767f333ce49433c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-08.png",
+          "sha256": "81848a81ef9dfe916c3e10e983fec6f14ae01474c99cdc98ba7853b143c9e748"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1329/card-09.png",
+          "sha256": "9a9befdc4f704502ce4d1f0d34aa3c2a2e5e7012eec5bf10e228569e07e3aeca"
+        }
+      ]
+    },
+    {
+      "id": 1331,
+      "postId": "1xqdb34",
+      "contentSha256": "75fab23bc8925af422adfd7838208953a4cd861ef89d571bd2d43764168c5296",
+      "question": "即将迈入40岁却对变老感到恐惧，过来人有什么真心建议？",
+      "title": "40岁怕变老？最精彩的日子才开始",
+      "summary": "变老其实是一种幸运，四十岁后情绪与财务更稳定，管好健康与睡眠，好日子才刚刚开始。",
+      "tags": [
+        "身心健康",
+        "认知思维",
+        "中年人生",
+        "健康常识",
+        "高赞问答"
+      ],
+      "answerCount": 14,
+      "cards": [
+        {
+          "index": 1,
+          "body": "变老其实是一种幸运，很多人根本没有机会变老。有人二十一岁的妹妹就因癌症离世；另一位四十二岁已是癌症晚期，直言大家的时间远没有想象中那么多，想做什么就立刻去过、去体验，别再犹豫。",
+          "sourceIndex": 6,
+          "verbatim": true
+        },
+        {
+          "index": 2,
+          "body": "四十多岁反而是人生中最棒的阶段，情绪和财务都比以往更稳定。财务稳定能让你迅速甩掉「在乎别人怎么看」的虚荣，不再为他人的眼光内耗，反而能真正享受属于自己的生活。",
+          "sourceIndex": 5,
+          "verbatim": true
+        },
+        {
+          "index": 3,
+          "body": "把健康放在第一位，二十多岁大家看着差不多，六十岁时保重与糟蹋身体的人会天差地别。四十岁起肌腱弹性退化，要多练小腿、脚踝和核心并护好牙齿。我四十三岁因久坐背痛花掉数万美元医疗费，趁早开始散步拉伸。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "走进大型研究型医院，医生问你抽不抽烟、喝不喝酒，如果你都回答「不」，病史问卷直接就能跳过整整两页的健康风险排查。",
+          "sourceIndex": 10,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "重点关注快速眼动睡眠，而不只是睡够八小时，尽量每天固定同一时间睡觉。同时把养老储蓄、防晒和锻炼当成必修课。",
+          "sourceIndex": 12,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "提前了解四十岁人群的高发健康问题，比如男性的低睾酮和女性的围绝经期，学会主动和医生沟通并为自己的身体权益把关。",
+          "sourceIndex": 13,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "保持童心，坚持锻炼，只要心态不老你就不会老。我马上奔五十了还会吹泡泡，四十九岁住酒店依然扑到床上跳。只要坚持锻炼，身体机能理应和十八岁差不多，四十多岁感觉糟透了九成是生活方式出了问题，大多可逆。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "四十岁正好是你从一个「上了年纪的年轻人」变成「年轻的老年人」的转折点。",
+          "sourceIndex": 2,
+          "verbatim": true
+        },
+        {
+          "index": 9,
+          "body": "四十岁前辛苦打拼攒下的成果，在这十年终于能慢下脚步好好享用。给未来的自己留一点可能性：你很可能会由衷爱上变老后的生活，最精彩的日子或许才刚刚开始。",
+          "sourceIndex": 14,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-00.png",
+          "sha256": "f0971944d85fe809b486d7f55107cb19fbc3a86b7574c519b85adc2f8d9c0cf5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-01.png",
+          "sha256": "97853e9434c46132919b741633399473959bee1bf436f6432f04ffd04479deb9"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-02.png",
+          "sha256": "c93b8f71cf9ebf7d076936a95fadc12413c954a74aa8c563ef2b6b33eaea59aa"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-03.png",
+          "sha256": "2602e097565054197e4e464c2200962fbde52c54ff7c3f3870d0f25c4b55108b"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-04.png",
+          "sha256": "32335270169573fee7bb053338d08744678cc8ed4ff65dd1c636e236addfdcb2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-05.png",
+          "sha256": "b337ff9ebdd6940e1971cd150e776a1ffda5ce1a7ce200a5caa1414d9c0157c1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-06.png",
+          "sha256": "e929ac06de3ed7c392ff68d0ee4b97e5ce69c45805553616ac8fc7bbe76e5e7c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-07.png",
+          "sha256": "5821a0c725c9fcf0a5cc51ebcecb56768755f5600d13e44b68dfa82b3de76940"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-08.png",
+          "sha256": "8c7072b39c431e4676eb51ef1877e50428c6e3e66cf8a2b3e17acdf6b861174a"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1331/card-09.png",
+          "sha256": "2b5ccc8b3bfd10f5ab847a5cdb471401d8802ab3fa614c8c224585f1f0122dfb"
+        }
+      ]
+    },
+    {
+      "id": 1332,
+      "postId": "1xqgkzk",
+      "contentSha256": "40c7a1ed3d5b664cc62cad75a1c47fb0ecd3de1e3c1207e6db052d3c0ec56fd6",
+      "question": "你在现实中听过最令人毛骨悚然的声音是什么？",
+      "title": "比鬼故事更渗人的现实声响",
+      "summary": "真正让人毛骨悚然的往往不是灵异怪谈，而是死亡、灾难与绝望降临前最真实的声响。",
+      "tags": [
+        "人性观察",
+        "身心健康",
+        "细思极恐",
+        "亲身经历",
+        "高赞问答"
+      ],
+      "answerCount": 15,
+      "cards": [
+        {
+          "index": 1,
+          "body": "“9·11”恐怖袭击中，被困者坠地撞击路面的巨响，以及消防员个人安全警报此起彼伏的蜂鸣声。该警报在救援人员昏迷或失去行动能力数分钟后自动触发，尖锐鸣叫在废墟中回荡，每声都代表着一名无法动弹的逆行者。",
+          "sourceIndex": 4,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "儿科和急诊室医护人员提到，失去孩子的父母发出的绝望哭喊，是灵魂被生生扯碎般的原始哀嚎。无论是抢救室外收到噩耗的母亲，还是葬礼上看着棺木落葬的家人，那种凄厉号哭一旦听过，几十年也无法抹去。",
+          "sourceIndex": 2,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "荒野森林里突如其来的绝对寂静。原本四周的鸟鸣、风声和虫响在某一瞬间骤停，空旷得只能听见自己的呼吸和心跳。这种毫无征兆的沉寂是最高级别警报，往往预示着顶级掠食者正潜伏在附近。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "隔着电话听筒传来的入室袭击动静。有人驾车往回赶时，手机里突然传来窗户被砖头砸碎的巨响、母亲和外婆的凄厉呼救，以及砖块疯狂砸向木质浴室门的闷响，远水救不了近火的无力感令人窒息。",
+          "sourceIndex": 7,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "急诊室或抢救室里，主治医生在宣布死亡前向全体人员问出的那句“在我们停止之前，还有谁有别的办法能试吗？”当这句话在抢救室内落下，随之而来的便是一整间屋子所有医护人员心脏沉到谷底的死寂。",
+          "sourceIndex": 9,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "凌晨时分窗外野狐狸的叫声。狐狸在宣示领地或求偶时发出的尖啸，高亢刺耳且极为凄厉，听起来与人类女性或孩童遇害时发出的惨烈呼救几乎一模一样，在寂静的深夜冷不丁听到，往往会瞬间触发全身的应激反应。",
+          "sourceIndex": 11,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "产后突发大出血时，大量鲜血瞬间泼溅在地板上的巨大闷响。随之而来的是监护仪疯狂的警报鸣叫，以及主治医生极其严厉地命令助产士立刻将陪产家属请出手术室的声音，成为经历过难产的母亲心头长久的梦魇。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 8,
+          "body": "临终喉鸣。当生命走向尽头、呼吸道分泌物无法咳出时，濒死呼吸会伴随粗重、湿漉的杂音。此时病人已感受不到痛苦，但守在床前的至亲明白这意味生命只剩最后几分钟，那种无力挽回的现实极其残酷。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "葬礼上摇动齿轮把至亲棺木缓缓降入墓穴的金属机械声。在极度压抑的沉寂中，那阵冰冷、匀速的轴承转动声，意味着人生的物理存在被彻底画上了句号，是此生再也无法相见的终局标记。",
+          "sourceIndex": 12,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-00.png",
+          "sha256": "f9c7f5cc16af5758f0ea325596d71a8941fad41cdcde93bdb744bdc8dd1c3270"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-01.png",
+          "sha256": "19de74502bb6c529c18c5d51f5ea185e4cd8b6a45addff9130261d8f94701879"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-02.png",
+          "sha256": "f9ab8a172d12b2762114bb46cee1e9f119a0cecb3077e7946d920920a0c45547"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-03.png",
+          "sha256": "d0edc10d4ff4fd4def131f1895717a3e700e163269d7472230448b81e6c3673c"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-04.png",
+          "sha256": "8b3d249f6af881bda88b664d7df071a755518b1a524e4be663258fbfac9f97c3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-05.png",
+          "sha256": "8d0e259582fb67aa04ce161cfefbe96ca62b96d3051f77b46aac2d32989b9eeb"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-06.png",
+          "sha256": "40d2386f56c4298faa88fba13dc89dcdac517d40e2fc35f53b7cb9b7fa0160b5"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-07.png",
+          "sha256": "062e98453f08ef71b5a430756ebaf7b302deb272a65592035e924e3aa7590c0e"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-08.png",
+          "sha256": "4a584833ce39df08a760f038b78ca6a636014b333d22771041164c6558288899"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1332/card-09.png",
+          "sha256": "db2acf445ff28e28a3d0f5edb6563460b35b10e8dfd2e7bbfceab774e9407f1c"
+        }
+      ]
+    },
+    {
+      "id": 1345,
+      "postId": "1xqrsa5",
+      "contentSha256": "e96add93ccd4ff3b2c3c9e2019f34fecf18450abcfb013f55bbaecdeea04f442",
+      "question": "有哪些真相大家心知肚明，却始终不愿公开正视？",
+      "title": "大家心照不宣却不敢直面的真相",
+      "summary": "从被工作制度驯化到买不起房、数字情绪操控与老龄化危机，现代人正共同回避这些系统性困局。",
+      "tags": [
+        "社会变迁",
+        "人性观察",
+        "职场生存",
+        "灵魂拷问",
+        "高赞问答"
+      ],
+      "answerCount": 21,
+      "cards": [
+        {
+          "index": 1,
+          "body": "现代工作制度把人类驯化得天衣无缝，被驯化的动物根本意识不到笼子的存在。周一闹钟响起，你在规定地点就餐、待在室内，请假需审批，温顺高效就能领薪水，连逃跑的本能都被悄悄压下。",
+          "sourceIndex": 8,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "我们亲手构建了一个哪怕全职努力工作，也买不起房、养不起孩子、甚至存不下养老储蓄的经济体系。很多即将毕业的年轻人正陷入严重迷茫与抑郁，因为他们看不到通往独立生活的清晰路径。",
+          "sourceIndex": 5,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "“梦见回到学校参加整学期没上课的期末考试”，这种噩梦几乎成了全世界受教育者的普遍共鸣。这足以证明，充满高压与排名的现代应试教育，给绝大多数普通人都留下了不同程度的创伤后应激障碍。",
+          "sourceIndex": 19,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "现代数字世界里的几乎所有机制，设计初衷都是为了故意激怒你，因为愤怒和焦虑是最容易引发点击、转发与争论的情绪杠杆。",
+          "sourceIndex": 17,
+          "verbatim": true
+        },
+        {
+          "index": 5,
+          "body": "多少人长年困在支离破碎、痛苦不堪的情感关系里不肯抽身，并不是因为还有爱，而纯粹是因为对走出舒适区、重新开始独立生活的恐惧压倒了一切。",
+          "sourceIndex": 21,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "亲眼目睹父母不可逆转地衰老下去，那种无力承受又不得不面对的时间流逝感，是绝大多数人内心深处不敢触碰的话题。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "传统就业市场的消亡已成定局，但社会对自动化和人工智能接管工作后该如何安置劳动力仍毫无头绪。生产力翻倍，普通人工时和收入却毫无改善；企业不再需要庞大雇员时，失业者该如何生存至今无解。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "绝大多数现代新闻已脱离客观还原事实的初衷，核心是制造情绪与争议赚取互动。可悲的是，严肃客观的事实没人愿付费看，坚持严肃报道的媒体要么破产，要么妥协加入流量狂欢。",
+          "sourceIndex": 3,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "即将迎面扑来的认知症及相关阿尔茨海默病老龄化医疗浪潮，整个社会在看护资源与资金储备上根本没有做好准备。",
+          "sourceIndex": 2,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-00.png",
+          "sha256": "d115369e91c071196e6fc2e01f3fd11be945e2110555b955cb296849d36749e3"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-01.png",
+          "sha256": "2cd4fd7c9f0ad683bca6ac338e2ccc7881cc7ff9f1811c294a8abc4b02ffb556"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-02.png",
+          "sha256": "cb69243a7fc9b1bf29d11992a9f08aacc2cc25b7d5947700588d8706585d25c7"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-03.png",
+          "sha256": "f452da53c8669ef6675124cc4c7502546aee2552f138e2bc4d4953595cbbe214"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-04.png",
+          "sha256": "0172ac215b1e6a1ef862a4f1513973b0a6240d0b9a2330af0c9e923a55769078"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-05.png",
+          "sha256": "806aaaff4abe953d54c27b5e90823e2d4f0eeb48c04f894c7c411b075ad68005"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-06.png",
+          "sha256": "0be680671a791b56a08122734ba3d91109f506160c00c90a9ab6652d88d849fe"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-07.png",
+          "sha256": "400b2834e3ad15914cf516c6513e2d443b87a42aac84810f6f6916baaa39b6dc"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-08.png",
+          "sha256": "45ef99c95ddc9b9a44aa87ba46ca887b2650d2b6212f2e8d9bf85bc9c320f391"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1345/card-09.png",
+          "sha256": "c620415550f3554989b55413bfed22412f3cee7c4a45591b6ca9f330c9f7c46c"
+        }
+      ]
+    },
+    {
+      "id": 1291,
+      "postId": "1xpsi2f",
+      "contentSha256": "9e2070ff00975e172f6456993ed06829825000eaf8b083e86c0420ff45d05be3",
+      "question": "有哪些富人习以为常、普通人却根本不知道还能这样操作的事？",
+      "title": "富人习以为常却鲜为人知的操作",
+      "summary": "他们用钱买断了时间、特权和规则的容错率，把普通人眼里的麻烦变成了明码标价的服务。",
+      "tags": [
+        "金钱消费",
+        "人性观察",
+        "社会变迁",
+        "富人世界",
+        "意想不到"
+      ],
+      "answerCount": 19,
+      "cards": [
+        {
+          "index": 1,
+          "body": "我岳父母搬家时直接去乡村俱乐部喝鸡尾酒，根本不用在场打包。搬家公司负责打包全部物品、运到新家并拆箱归位，等老两口踏进新房子时，连床单都铺得整整齐齐。人生的难度等级真是不一样。",
+          "sourceIndex": 1,
+          "verbatim": false
+        },
+        {
+          "index": 2,
+          "body": "利用农业用地政策避房产税。在汉普顿买下豪宅庄园，雇养蜂人放几个蜂箱，再通过空壳公司采购自家一万美元蜂蜜做成“农业盈利”，几千万的豪宅就能享受巨额减税，交的房产税甚至比隔壁普通工薪家庭还低。",
+          "sourceIndex": 19,
+          "verbatim": false
+        },
+        {
+          "index": 3,
+          "body": "礼宾医疗。富人发条短信，私人医生就上门送药并绕过保险搞定检查。放射科医护常遇到这种“高管健康计划”病人，穿网球服临时加塞做全套 CT 和磁共振，而普通工人因严重外伤申请检查却会被保险公司拒绝。",
+          "sourceIndex": 6,
+          "verbatim": false
+        },
+        {
+          "index": 4,
+          "body": "富人家的孩子从小就在疯狂拓展人脉。他们高一时就会直接给大学教授或知名作家发陌生邮件，借共同兴趣交流，往往能顺利拿到实习或科研机会；工薪家庭的孩子却从小被教育“别去麻烦别人”，甚至不知道还能这么做。",
+          "sourceIndex": 10,
+          "verbatim": false
+        },
+        {
+          "index": 5,
+          "body": "在不同国家的每套房子里各备一套一模一样的日常衣物。出国度假直接空手坐头等舱或者私人飞机，不用收拾任何行李，因为每个住处的衣柜里都挂着尺码合适、一应俱全的衣服，连日常洗漱用品都分毫不差地摆在台面上。",
+          "sourceIndex": 14,
+          "verbatim": true
+        },
+        {
+          "index": 6,
+          "body": "只要惩罚措施仅仅是罚款的违法行为，在富人眼里都只是明码标价的合法项目。车子只要不被拖走就可以随便停，两百美元的违章罚单不过是富人支付的“VIP 停车费”或者违规的“订阅服务费”。",
+          "sourceIndex": 7,
+          "verbatim": true
+        },
+        {
+          "index": 7,
+          "body": "花几十万美元把私人图书馆的藏书全部重新包封皮。有些富豪为了让书架色调与客厅装修完美契合，会专门找公司重订所有书籍；或者把书架外包给选书公司，按季度批量更新一整墙用来当高档壁纸的书。",
+          "sourceIndex": 18,
+          "verbatim": false
+        },
+        {
+          "index": 8,
+          "body": "私立大医院里藏着普通人不知道的隐秘奢华病区。曼哈顿顶级医院的这类病房每晚超 1.5 万美元，有独立接待大厅、俯瞰全城的落地窗和顶级厨师运营的贵宾后厨，甚至曾有中东王室为就医直接包下整整一层楼。",
+          "sourceIndex": 9,
+          "verbatim": false
+        },
+        {
+          "index": 9,
+          "body": "客厅里的沙发完全不靠墙摆放。当你穷的时候，沙发必须贴墙放才能腾出走路的地方，或者因为墙面不够，沙发只能紧贴着同样靠墙的书架。只有房间大到一定程度，才有资本把沙发大大方方地“漂浮”在正中央。",
+          "sourceIndex": 5,
+          "verbatim": true
+        }
+      ],
+      "images": [
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-00.png",
+          "sha256": "1e78503d6b104078e9de4ca38fcce55afae61a90ad0df92d35366e737b5fe4fe"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-01.png",
+          "sha256": "b916fc0fa7c3af22a2fec23193556ad4690c7af9690a85fdef43704f06f59088"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-02.png",
+          "sha256": "4cbe5affccca02e1c9f220f98e854056511f9da4784a16563248fe49d5a85fe1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-03.png",
+          "sha256": "59ab53bb7729a7641dc27051d776425e6a8d9bc71f3910ad84c225f4190eede0"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-04.png",
+          "sha256": "914ee8b826a97c95974d6098b74b102194d8195ea52d3a6cde9480e4b53fede2"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-05.png",
+          "sha256": "9b2c5cea8d56762baf7d394d696c7cfe3214c3ed2a898882a618943a1455e7d1"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-06.png",
+          "sha256": "f6b674b1b2dd427c1d636dfd9281194aa1ad5e67ededfdbd92f2876276953146"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-07.png",
+          "sha256": "6a27826731a2f73f26ed357377365153564581387a4b2a4b6ddb4973da27ea12"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-08.png",
+          "sha256": "24afe6ddb8a4e16d29ea09fdeecbd0da12ae3e2ca969017e72a5782ca72b9703"
+        },
+        {
+          "path": "data/reddit-life-cards/2026-12-29/1291/card-09.png",
+          "sha256": "98ab6e16f945ae8fb4753abb8a06b823928510e143da6011c8e50755ca414210"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "release": {
+    "tag": "reddit-life-cards-2026-12-29",
+    "assets": [
+      {
+        "asset": "1329-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-00.png",
+        "sha256": "bf64ada979f3c9ba7c471412c335bbe6536841e55aacffe1bc0a4b79e4cd3054"
+      },
+      {
+        "asset": "1329-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-01.png",
+        "sha256": "230d3d4bcf4791baa1ec4b59ef0fbb5c4307b3896ed0efb22392d686eb47d7a2"
+      },
+      {
+        "asset": "1329-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-02.png",
+        "sha256": "7b15761fd2c6dbf35732a7c25e447e08bef066aa7c5d705acec94466be439fb5"
+      },
+      {
+        "asset": "1329-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-03.png",
+        "sha256": "aafea56e764e40f5e6e60dd56a65bd8bbc0f72bba0112666324fc36ad1d62474"
+      },
+      {
+        "asset": "1329-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-04.png",
+        "sha256": "d168b05254eb2de019f598dddb1a2432d07eacf250cfd95071756607d2df7c39"
+      },
+      {
+        "asset": "1329-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-05.png",
+        "sha256": "c4482cb0ce3741c07c3f4edb4ad02079c0e1bb08a03132103355083197bcfbae"
+      },
+      {
+        "asset": "1329-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-06.png",
+        "sha256": "cb4fd2aaf655c7ae6abf1eef522b4a1cd80d18318e8d86f84f8451982271d31e"
+      },
+      {
+        "asset": "1329-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-07.png",
+        "sha256": "f8a27bd7a835d45cd0351ac069d426b6f026d67daab946353767f333ce49433c"
+      },
+      {
+        "asset": "1329-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-08.png",
+        "sha256": "81848a81ef9dfe916c3e10e983fec6f14ae01474c99cdc98ba7853b143c9e748"
+      },
+      {
+        "asset": "1329-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-29/1329/card-09.png",
+        "sha256": "9a9befdc4f704502ce4d1f0d34aa3c2a2e5e7012eec5bf10e228569e07e3aeca"
+      },
+      {
+        "asset": "1331-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-00.png",
+        "sha256": "f0971944d85fe809b486d7f55107cb19fbc3a86b7574c519b85adc2f8d9c0cf5"
+      },
+      {
+        "asset": "1331-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-01.png",
+        "sha256": "97853e9434c46132919b741633399473959bee1bf436f6432f04ffd04479deb9"
+      },
+      {
+        "asset": "1331-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-02.png",
+        "sha256": "c93b8f71cf9ebf7d076936a95fadc12413c954a74aa8c563ef2b6b33eaea59aa"
+      },
+      {
+        "asset": "1331-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-03.png",
+        "sha256": "2602e097565054197e4e464c2200962fbde52c54ff7c3f3870d0f25c4b55108b"
+      },
+      {
+        "asset": "1331-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-04.png",
+        "sha256": "32335270169573fee7bb053338d08744678cc8ed4ff65dd1c636e236addfdcb2"
+      },
+      {
+        "asset": "1331-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-05.png",
+        "sha256": "b337ff9ebdd6940e1971cd150e776a1ffda5ce1a7ce200a5caa1414d9c0157c1"
+      },
+      {
+        "asset": "1331-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-06.png",
+        "sha256": "e929ac06de3ed7c392ff68d0ee4b97e5ce69c45805553616ac8fc7bbe76e5e7c"
+      },
+      {
+        "asset": "1331-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-07.png",
+        "sha256": "5821a0c725c9fcf0a5cc51ebcecb56768755f5600d13e44b68dfa82b3de76940"
+      },
+      {
+        "asset": "1331-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-08.png",
+        "sha256": "8c7072b39c431e4676eb51ef1877e50428c6e3e66cf8a2b3e17acdf6b861174a"
+      },
+      {
+        "asset": "1331-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-29/1331/card-09.png",
+        "sha256": "2b5ccc8b3bfd10f5ab847a5cdb471401d8802ab3fa614c8c224585f1f0122dfb"
+      },
+      {
+        "asset": "1332-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-00.png",
+        "sha256": "f9c7f5cc16af5758f0ea325596d71a8941fad41cdcde93bdb744bdc8dd1c3270"
+      },
+      {
+        "asset": "1332-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-01.png",
+        "sha256": "19de74502bb6c529c18c5d51f5ea185e4cd8b6a45addff9130261d8f94701879"
+      },
+      {
+        "asset": "1332-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-02.png",
+        "sha256": "f9ab8a172d12b2762114bb46cee1e9f119a0cecb3077e7946d920920a0c45547"
+      },
+      {
+        "asset": "1332-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-03.png",
+        "sha256": "d0edc10d4ff4fd4def131f1895717a3e700e163269d7472230448b81e6c3673c"
+      },
+      {
+        "asset": "1332-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-04.png",
+        "sha256": "8b3d249f6af881bda88b664d7df071a755518b1a524e4be663258fbfac9f97c3"
+      },
+      {
+        "asset": "1332-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-05.png",
+        "sha256": "8d0e259582fb67aa04ce161cfefbe96ca62b96d3051f77b46aac2d32989b9eeb"
+      },
+      {
+        "asset": "1332-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-06.png",
+        "sha256": "40d2386f56c4298faa88fba13dc89dcdac517d40e2fc35f53b7cb9b7fa0160b5"
+      },
+      {
+        "asset": "1332-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-07.png",
+        "sha256": "062e98453f08ef71b5a430756ebaf7b302deb272a65592035e924e3aa7590c0e"
+      },
+      {
+        "asset": "1332-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-08.png",
+        "sha256": "4a584833ce39df08a760f038b78ca6a636014b333d22771041164c6558288899"
+      },
+      {
+        "asset": "1332-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-29/1332/card-09.png",
+        "sha256": "db2acf445ff28e28a3d0f5edb6563460b35b10e8dfd2e7bbfceab774e9407f1c"
+      },
+      {
+        "asset": "1345-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-00.png",
+        "sha256": "d115369e91c071196e6fc2e01f3fd11be945e2110555b955cb296849d36749e3"
+      },
+      {
+        "asset": "1345-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-01.png",
+        "sha256": "2cd4fd7c9f0ad683bca6ac338e2ccc7881cc7ff9f1811c294a8abc4b02ffb556"
+      },
+      {
+        "asset": "1345-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-02.png",
+        "sha256": "cb69243a7fc9b1bf29d11992a9f08aacc2cc25b7d5947700588d8706585d25c7"
+      },
+      {
+        "asset": "1345-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-03.png",
+        "sha256": "f452da53c8669ef6675124cc4c7502546aee2552f138e2bc4d4953595cbbe214"
+      },
+      {
+        "asset": "1345-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-04.png",
+        "sha256": "0172ac215b1e6a1ef862a4f1513973b0a6240d0b9a2330af0c9e923a55769078"
+      },
+      {
+        "asset": "1345-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-05.png",
+        "sha256": "806aaaff4abe953d54c27b5e90823e2d4f0eeb48c04f894c7c411b075ad68005"
+      },
+      {
+        "asset": "1345-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-06.png",
+        "sha256": "0be680671a791b56a08122734ba3d91109f506160c00c90a9ab6652d88d849fe"
+      },
+      {
+        "asset": "1345-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-07.png",
+        "sha256": "400b2834e3ad15914cf516c6513e2d443b87a42aac84810f6f6916baaa39b6dc"
+      },
+      {
+        "asset": "1345-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-08.png",
+        "sha256": "45ef99c95ddc9b9a44aa87ba46ca887b2650d2b6212f2e8d9bf85bc9c320f391"
+      },
+      {
+        "asset": "1345-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-29/1345/card-09.png",
+        "sha256": "c620415550f3554989b55413bfed22412f3cee7c4a45591b6ca9f330c9f7c46c"
+      },
+      {
+        "asset": "1291-card-00.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-00.png",
+        "sha256": "1e78503d6b104078e9de4ca38fcce55afae61a90ad0df92d35366e737b5fe4fe"
+      },
+      {
+        "asset": "1291-card-01.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-01.png",
+        "sha256": "b916fc0fa7c3af22a2fec23193556ad4690c7af9690a85fdef43704f06f59088"
+      },
+      {
+        "asset": "1291-card-02.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-02.png",
+        "sha256": "4cbe5affccca02e1c9f220f98e854056511f9da4784a16563248fe49d5a85fe1"
+      },
+      {
+        "asset": "1291-card-03.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-03.png",
+        "sha256": "59ab53bb7729a7641dc27051d776425e6a8d9bc71f3910ad84c225f4190eede0"
+      },
+      {
+        "asset": "1291-card-04.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-04.png",
+        "sha256": "914ee8b826a97c95974d6098b74b102194d8195ea52d3a6cde9480e4b53fede2"
+      },
+      {
+        "asset": "1291-card-05.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-05.png",
+        "sha256": "9b2c5cea8d56762baf7d394d696c7cfe3214c3ed2a898882a618943a1455e7d1"
+      },
+      {
+        "asset": "1291-card-06.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-06.png",
+        "sha256": "f6b674b1b2dd427c1d636dfd9281194aa1ad5e67ededfdbd92f2876276953146"
+      },
+      {
+        "asset": "1291-card-07.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-07.png",
+        "sha256": "6a27826731a2f73f26ed357377365153564581387a4b2a4b6ddb4973da27ea12"
+      },
+      {
+        "asset": "1291-card-08.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-08.png",
+        "sha256": "24afe6ddb8a4e16d29ea09fdeecbd0da12ae3e2ca969017e72a5782ca72b9703"
+      },
+      {
+        "asset": "1291-card-09.png",
+        "path": "data/reddit-life-cards/2026-12-29/1291/card-09.png",
+        "sha256": "98ab6e16f945ae8fb4753abb8a06b823928510e143da6011c8e50755ca414210"
+      }
+    ]
+  }
+}

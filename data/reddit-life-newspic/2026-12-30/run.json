@@ -1,0 +1,223 @@
+{
+  "version": 4,
+  "archiveDate": "2026-12-30",
+  "timeZone": "America/Los_Angeles",
+  "issueCount": 2,
+  "status": "processed",
+  "upstream": {
+    "generatedSha": "2215e588ab0be76f7a8eeb4b3fecc02a87f1728b",
+    "selection": {
+      "path": "data/reddit-life-video/2026-12-30/video.json",
+      "sha256": "4c53240679b08404841fca48706ef78710c85bfb145d93f142ee157d333374b8"
+    }
+  },
+  "rawSources": {
+    "videoSelection": {
+      "path": "data/reddit-life-newspic/2026-12-30/video.json",
+      "sha256": "4c53240679b08404841fca48706ef78710c85bfb145d93f142ee157d333374b8"
+    }
+  },
+  "drafts": [
+    {
+      "path": "data/reddit-life-newspic/2026-12-30/01/01.md",
+      "sha256": "6f7683367bca32c89b65de1737812dbf82cdc1cbe5b7c5cc5319adbf02133352",
+      "issueNumber": 1,
+      "answerCount": 9,
+      "cards": [
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-00.png",
+          "sha256": "5d97a5ab94aa51c3e708559147cf8a8020ba514fe40199e577e87310c385586b"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-01.png",
+          "sha256": "4cd204c05250c0857264269926fb1e0918dad14eab474c0cb304606e43c61a86"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-02.png",
+          "sha256": "c35d2caa04cdb4af072f065ad80208d78e2a914a02325b4521835dfce4dd2410"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-03.png",
+          "sha256": "a3a083f1d44a50a12800e4c8cc3af97cb57bce0acf7333a13cdaaaf21c7f3af7"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-04.png",
+          "sha256": "a958b507086d703355f84234cdaa6dcc9062df24ac420e3a3093b9c98455f4b4"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-05.png",
+          "sha256": "8da56729ff7fa429ccf6e587792a6aba301f73e85928d755855e5cca232411a6"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-06.png",
+          "sha256": "27d0c8d4c87921bf63461fdfb236539d5c0fba03ee16830e591c6fcbdc487d90"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-07.png",
+          "sha256": "3a07f0f0edfc86b7a1c6b9e3e852789054c5dd6a86830ed90ddbe584642f7127"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-08.png",
+          "sha256": "e65d087ab4a938f8f6d101ed7f5e9497fdfe58667b2ac6d62f70d34fe81c0c18"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/01/card-09.png",
+          "sha256": "9073abe1d04b5c9e194ccf23d877e704229c1bd8462a98e8313a2d80a90e8d0b"
+        }
+      ]
+    },
+    {
+      "path": "data/reddit-life-newspic/2026-12-30/02/01.md",
+      "sha256": "3f0a9314c1362c2ef80a82a4dafeeb50472ab42be128b42a8228f7ce734597af",
+      "issueNumber": 2,
+      "answerCount": 9,
+      "cards": [
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-00.png",
+          "sha256": "d1271cb69fc934a130ee2e644cf1bef73290867693dc0cb05eacbdf95fe407c0"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-01.png",
+          "sha256": "591ae46a2f41a97cb21c5c05c18f191d0dd2389ac4bf34ec474f58830ae26959"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-02.png",
+          "sha256": "1cb8151dc0ac26b1bb698b552c104dd1e5e67268a51d6cfbf11fa803d3063aa9"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-03.png",
+          "sha256": "9de10aba19c384acc0f036e3fc8ff35b762557bee094176f2d837f5ded86e960"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-04.png",
+          "sha256": "94d0661ff41df66bc88837fe7b536c934306fc1407ffadaefcddc99910b73d99"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-05.png",
+          "sha256": "4303593e896a9507a1802197632448a5b859853dc50eed849361426ce77a7e98"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-06.png",
+          "sha256": "2a6d92f0880cd79ec12e712005684b2b749081ba34c27f86c7cdc2e76ec44923"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-07.png",
+          "sha256": "1af79b999b85991b9a5dfbd26417940e623b86df30a2da7855b49d6b6b460aea"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-08.png",
+          "sha256": "59b636b00b4853b8deb50e9ce16400f8d6ddf275731334fae75b5a6014cd437d"
+        },
+        {
+          "path": "data/reddit-life-newspic/2026-12-30/02/card-09.png",
+          "sha256": "8f611d9a31fe098244d43348d42d34d3eab75a469a85bb5b9ee27f3bb82f2bd8"
+        }
+      ]
+    }
+  ],
+  "release": {
+    "tag": "reddit-life-newspic-2026-12-30",
+    "assets": [
+      {
+        "asset": "01-card-00.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-00.png",
+        "sha256": "5d97a5ab94aa51c3e708559147cf8a8020ba514fe40199e577e87310c385586b"
+      },
+      {
+        "asset": "01-card-01.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-01.png",
+        "sha256": "4cd204c05250c0857264269926fb1e0918dad14eab474c0cb304606e43c61a86"
+      },
+      {
+        "asset": "01-card-02.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-02.png",
+        "sha256": "c35d2caa04cdb4af072f065ad80208d78e2a914a02325b4521835dfce4dd2410"
+      },
+      {
+        "asset": "01-card-03.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-03.png",
+        "sha256": "a3a083f1d44a50a12800e4c8cc3af97cb57bce0acf7333a13cdaaaf21c7f3af7"
+      },
+      {
+        "asset": "01-card-04.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-04.png",
+        "sha256": "a958b507086d703355f84234cdaa6dcc9062df24ac420e3a3093b9c98455f4b4"
+      },
+      {
+        "asset": "01-card-05.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-05.png",
+        "sha256": "8da56729ff7fa429ccf6e587792a6aba301f73e85928d755855e5cca232411a6"
+      },
+      {
+        "asset": "01-card-06.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-06.png",
+        "sha256": "27d0c8d4c87921bf63461fdfb236539d5c0fba03ee16830e591c6fcbdc487d90"
+      },
+      {
+        "asset": "01-card-07.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-07.png",
+        "sha256": "3a07f0f0edfc86b7a1c6b9e3e852789054c5dd6a86830ed90ddbe584642f7127"
+      },
+      {
+        "asset": "01-card-08.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-08.png",
+        "sha256": "e65d087ab4a938f8f6d101ed7f5e9497fdfe58667b2ac6d62f70d34fe81c0c18"
+      },
+      {
+        "asset": "01-card-09.png",
+        "path": "data/reddit-life-newspic/2026-12-30/01/card-09.png",
+        "sha256": "9073abe1d04b5c9e194ccf23d877e704229c1bd8462a98e8313a2d80a90e8d0b"
+      },
+      {
+        "asset": "02-card-00.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-00.png",
+        "sha256": "d1271cb69fc934a130ee2e644cf1bef73290867693dc0cb05eacbdf95fe407c0"
+      },
+      {
+        "asset": "02-card-01.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-01.png",
+        "sha256": "591ae46a2f41a97cb21c5c05c18f191d0dd2389ac4bf34ec474f58830ae26959"
+      },
+      {
+        "asset": "02-card-02.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-02.png",
+        "sha256": "1cb8151dc0ac26b1bb698b552c104dd1e5e67268a51d6cfbf11fa803d3063aa9"
+      },
+      {
+        "asset": "02-card-03.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-03.png",
+        "sha256": "9de10aba19c384acc0f036e3fc8ff35b762557bee094176f2d837f5ded86e960"
+      },
+      {
+        "asset": "02-card-04.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-04.png",
+        "sha256": "94d0661ff41df66bc88837fe7b536c934306fc1407ffadaefcddc99910b73d99"
+      },
+      {
+        "asset": "02-card-05.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-05.png",
+        "sha256": "4303593e896a9507a1802197632448a5b859853dc50eed849361426ce77a7e98"
+      },
+      {
+        "asset": "02-card-06.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-06.png",
+        "sha256": "2a6d92f0880cd79ec12e712005684b2b749081ba34c27f86c7cdc2e76ec44923"
+      },
+      {
+        "asset": "02-card-07.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-07.png",
+        "sha256": "1af79b999b85991b9a5dfbd26417940e623b86df30a2da7855b49d6b6b460aea"
+      },
+      {
+        "asset": "02-card-08.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-08.png",
+        "sha256": "59b636b00b4853b8deb50e9ce16400f8d6ddf275731334fae75b5a6014cd437d"
+      },
+      {
+        "asset": "02-card-09.png",
+        "path": "data/reddit-life-newspic/2026-12-30/02/card-09.png",
+        "sha256": "8f611d9a31fe098244d43348d42d34d3eab75a469a85bb5b9ee27f3bb82f2bd8"
+      }
+    ]
+  }
+}

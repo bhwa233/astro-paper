@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-30",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "4c53240679b08404841fca48706ef78710c85bfb145d93f142ee157d333374b8",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "人性观察",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "有人用复利漏洞算计全球经济，也有人只愿换取亲人手术台上的生机。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "避坑指南",
+        "反常识"
+      ],
+      "summary": "触控屏、智能家电和订阅制看似高科技，实则剥夺了用户的掌控感与耐用性。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

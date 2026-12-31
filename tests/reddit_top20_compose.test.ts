@@ -1,6 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { parseRedditItemSummary, parseSourceFacts, redditCategoryArticleFromSource, redditCategoryByKey } from "../scripts/reddit_top20_compose.ts";
+import {
+  parseRedditItemOutcome,
+  parseRedditItemSummary,
+  parseSourceFacts,
+  redditSummaryEvidence,
+  redditItemStage,
+  redditCategoryArticleFromSource,
+  redditCategoryByKey,
+} from "../scripts/reddit_top20_compose.ts";
 
 function item(summary: string): string {
   return JSON.stringify({ rank: 1, title_zh: "一次失误如何失控", description: "当事人的选择引发了一连串后果。", summary });
@@ -19,6 +27,57 @@ test("Reddit numbered summaries restore escaped newlines and reject replies sque
   assert.equal(parseRedditItemSummary(item(escaped), 1, 1, "numbered").summary, "1\\. 第一条回答。\n\n2\\. 第二条回答。");
 
   assert.throws(() => parseRedditItemSummary(item("1\\. 第一条回答。 2\\. 第二条回答。"), 1, 1, "numbered"), /several numbered replies on one line/);
+});
+
+// 2026-12-24: AMA replies escaped Markdown dots with a single slash in JSON. Two posts failed both attempts.
+test("Reddit renders array answers and repairs only malformed legacy number markers", () => {
+  const entries = ["第一段有 2.5 个单位。", "下一段。"];
+  const asArray = JSON.stringify({ ...JSON.parse(item("")), summary: entries });
+  const archived = parseRedditItemOutcome(asArray, 1, 1)!.summary;
+  assert.deepEqual(
+    archived.split("\n\n"),
+    entries.map((text, index) => String(index + 1) + "\\. " + text)
+  );
+  const malformed = item(archived).replaceAll("\\\\.", "\\.");
+  assert.equal(parseRedditItemOutcome(malformed, 1, 1)?.summary, archived);
+  assert.equal(parseRedditItemOutcome(item(archived).replace("\\n\\n", "\n\n"), 1, 1)?.summary, archived);
+  assert.throws(() => parseRedditItemOutcome(malformed.replace("2.5", "2\\.5"), 1, 1), /not valid JSON/);
+  assert.throws(() => parseRedditItemOutcome(asArray, 1, 1, "narrative"));
+  assert.throws(() => parseRedditItemOutcome(asArray, 1, 300), /too short/);
+});
+
+test("fixing an oversized title cannot change the approved body, skip the post or rescue an invalid summary", () => {
+  const stage = redditItemStage(1, 10, "numbered", "Original");
+  const title = "题".repeat(51);
+  const body = "回答".repeat(20);
+  const input = (text: string) => JSON.stringify({ rank: 1, title_zh: title, description: "题意", summary: [text] });
+  const draft = stage.parse(input(body));
+  const request = stage.partial.retry(draft);
+  assert.ok(request && !request.prompt.includes(body));
+  assert.throws(() => stage.parse(input("短")), /too short/);
+  assert.throws(() => stage.parse(JSON.stringify({ rank: 1, skip: true }), draft));
+  assert.throws(() => stage.parse(JSON.stringify({ rank: 2, title_zh: "题" }), draft));
+  const result = stage.parse(JSON.stringify({ rank: 1, title_zh: "题", summary: ["篡改"] }), draft);
+  assert.equal(result.summary?.summary, draft.summary?.summary);
+  assert.deepEqual(stage.parse(stage.partial.serialize(result)), result);
+});
+
+test("Reddit prompt compression removes only source metadata and keeps comment structure", () => {
+  const evidence = redditSummaryEvidence(
+    [
+      "7. [r/AMA] fixture",
+      "- 帖子链接：https://example.org/unused",
+      "- 正文：intro",
+      "- 来源：inside the body",
+      "- 顶层高赞回答（按赞数排序，共 2 条）：",
+      "  1. [32 赞] $& first",
+      "    - 回复 [2 赞] - 来源：reply",
+      "  2. [12 赞] last",
+    ].join("\n")
+  );
+  assert.doesNotMatch(evidence, /example.org|32 赞/);
+  assert.match(evidence, /inside the body/);
+  assert.ok(evidence.endsWith("- $& first\n  > - 来源：reply\n- last"));
 });
 
 test("Reddit source facts use the local subreddit split over a legacy category label", () => {

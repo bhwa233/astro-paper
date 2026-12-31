@@ -40,8 +40,9 @@ import { buildHnSource } from "./hn_top10_source.ts";
 import { hnMarkdownFromModelJson } from "./hn_compose.ts";
 import {
   redditSourceBlocks,
-  parseRedditItemOutcome,
-  parseRedditTitleOutcome,
+  redditSummaryEvidence,
+  redditItemStage,
+  type RedditItemSummaryOutcome,
   redditCategoryArticleFromSource,
   redditCategoryByKey,
   type RedditCategory,
@@ -49,6 +50,7 @@ import {
   type RedditSummaryFormat,
   type RedditTitleTranslation,
 } from "./reddit_top20_compose.ts";
+import { translateRedditTitles, type RedditTitleOutcome } from "./reddit_titles.ts";
 import { configuredRedditCategory } from "./reddit_life_config.ts";
 import { githubTrendingMarkdownFromModelJson } from "./github_trending_compose.ts";
 import { mdblistMarkdownFromModelJson } from "./mdblist_compose.ts";
@@ -564,22 +566,12 @@ async function buildCombinedTechDailySource({
   return combined;
 }
 
-type RedditItemSummaryOutcome = {
-  summary: RedditModelItem | null;
-  error?: string;
-};
-
 export type RedditItemProcessingOutcome = RedditItemSummaryOutcome & {
   block: string;
   rank: number;
 };
 
-type RedditTitleTranslationOutcome = { translation: RedditTitleTranslation | null; error?: string };
-
-type RedditTitleProcessingOutcome = RedditTitleTranslationOutcome & {
-  block: string;
-  rank: number;
-};
+type RedditTitleProcessingOutcome = RedditTitleOutcome & { block: string };
 
 // 显式映射供约定检查器追踪模板归属，避免动态文件名让孤儿模板悄然失效。
 // 五个栏目读的是同一形状的 source block，各自的提示词决定怎么读它。
@@ -610,6 +602,7 @@ export function partitionRedditItemOutcomes(outcomes: RedditItemProcessingOutcom
 // 单帖失败不能带走整批，因此这里给 onExhausted 而不是让它抛。
 function summarizeRedditItem(
   prompt: string,
+  originalTitle: string,
   rank: number,
   model: string,
   artifactsDir: string,
@@ -624,23 +617,11 @@ function summarizeRedditItem(
     model,
     artifactsDir,
     jitterMs: 1_000,
-    parse: content => ({ summary: parseRedditItemOutcome(content, rank, minChars, summaryFormat) }),
+    // 连续叙事比逐条问答短。保留长帖完整输出空间，截断交由公共阶段扩容重试。
+    maxTokens: summaryFormat === "narrative" ? 12_288 : 20_480,
+    geminiThinkingLevel: "low",
+    ...redditItemStage(rank, minChars, summaryFormat, originalTitle),
     onExhausted: error => ({ summary: null, error }),
-  });
-}
-
-// 标题栏目同样单帖失败不带走整批：翻译不出来的那条丢掉，其余照常成篇。
-function translateRedditTitle(prompt: string, rank: number, model: string, artifactsDir: string): Promise<RedditTitleTranslationOutcome> {
-  return generateJsonStageWithRetries<RedditTitleTranslationOutcome>({
-    task: "reddit-top20",
-    stage: `Reddit title ${rank}`,
-    artifactPrefix: `item-${String(rank).padStart(2, "0")}-title`,
-    prompt,
-    model,
-    artifactsDir,
-    jitterMs: 1_000,
-    parse: content => ({ translation: parseRedditTitleOutcome(content, rank) }),
-    onExhausted: error => ({ translation: null, error }),
   });
 }
 
@@ -663,15 +644,22 @@ async function buildCombinedRedditTitleOnlySource({
   artifactsDir: string;
   categoryKey: RedditCategory["key"];
 }): Promise<string> {
-  const outcomes: RedditTitleProcessingOutcome[] = await mapWithConcurrency(blocks, envPositiveInt("REDDIT_AI_CONCURRENCY", 3), async block => {
+  const titles = blocks.map(block => {
     const rank = Number(block.match(/^(\d+)\.\s*\[r\//)?.[1]);
     if (!Number.isInteger(rank)) throw new Error("Reddit source item is missing rank");
     const originalTitle = block.match(/^\d+\.\s*\[r\/[^\]]+\]\s+(.+)$/m)?.[1]?.trim();
     if (!originalTitle) throw new Error(`Reddit source item ${rank} is missing its original title`);
-    const prompt = template.replaceAll("{date}", date).replaceAll("{rank}", String(rank)).replaceAll("{title}", originalTitle);
-    const outcome = await translateRedditTitle(prompt, rank, model, artifactsDir);
-    return { block, rank, ...outcome };
+    return { rank, title: originalTitle };
   });
+  const translations = await translateRedditTitles({
+    task: "reddit-top20",
+    titles,
+    template: template.replaceAll("{date}", date),
+    model,
+    artifactsDir,
+    allowSkip: true,
+  });
+  const outcomes: RedditTitleProcessingOutcome[] = translations.map((outcome, index) => ({ ...outcome, block: blocks[index] }));
   const kept = outcomes.filter((outcome): outcome is RedditTitleProcessingOutcome & { translation: RedditTitleTranslation } => outcome.translation !== null);
   const excluded = outcomes.filter(outcome => outcome.translation === null && !outcome.error).map(outcome => outcome.rank);
   const failed = outcomes
@@ -741,8 +729,19 @@ async function buildCombinedRedditSource({
   const outcomes: RedditItemProcessingOutcome[] = await mapWithConcurrency(blocks, envPositiveInt("REDDIT_AI_CONCURRENCY", 3), async block => {
     const rank = Number(block.match(/^(\d+)\.\s*\[r\//)?.[1]);
     if (!Number.isInteger(rank)) throw new Error("Reddit source item is missing rank");
-    const prompt = template.replaceAll("{date}", date).replaceAll("{rank}", String(rank)).replaceAll("{post_text}", block);
-    const outcome = await summarizeRedditItem(prompt, rank, model, artifactsDir, redditCategory.summaryMinChars, redditCategory.summaryFormat);
+    const prompt = template
+      .replaceAll("{date}", date)
+      .replaceAll("{rank}", String(rank))
+      .replaceAll("{post_text}", () => redditSummaryEvidence(block));
+    const outcome = await summarizeRedditItem(
+      prompt,
+      block.split("\n", 1)[0],
+      rank,
+      model,
+      artifactsDir,
+      redditCategory.summaryMinChars,
+      redditCategory.summaryFormat
+    );
     return { block, rank, ...outcome };
   });
   const { kept, excluded, failed } = partitionRedditItemOutcomes(outcomes);
@@ -830,7 +829,8 @@ type EconomistItemSummary = {
 };
 
 export function parseMagazineItemSummary(raw: string, rank: number, label = "\u6742\u5fd7"): EconomistItemSummary {
-  const payload = parseModelJsonObject(raw, `${label} item summary`);
+  // 杂志稿偶尔把美元金额写成 Markdown 的 \$24，JSON 中单个反斜杠会让全文重试。
+  const payload = parseModelJsonObject(raw.replace(/(?<!\\)\\\$(?=\d)/g, "$"), `${label} item summary`);
   const responseRank = Number(payload.rank);
   const titleZh = String(payload.title_zh || "")
     .replace(/\s+/g, " ")
@@ -857,6 +857,8 @@ function summarizeMagazineItem(config: MagazineConfig, prompt: string, rank: num
     model,
     artifactsDir,
     jitterMs: 1_000,
+    maxTokens: 12_288,
+    geminiThinkingLevel: "low",
     parse: content => parseMagazineItemSummary(content, rank, config.name),
   });
 }
@@ -892,7 +894,7 @@ async function buildCombinedMagazineSource({
       .replaceAll("{magazine}", config.name)
       .replaceAll("{date}", date)
       .replaceAll("{rank}", String(rank))
-      .replaceAll("{article_text}", block);
+      .replaceAll("{article_text}", () => block);
     summaries.push(await summarizeMagazineItem(config, prompt, rank, model, artifactsDir));
   }
   const byRank = new Map(summaries.map(summary => [summary.rank, summary]));

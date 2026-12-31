@@ -185,6 +185,8 @@ export async function rateRedditLifePost(post: SparkhubRedditLifePost, model: st
     prompt,
     model,
     artifactsDir: dir,
+    maxTokens: 12_288,
+    geminiThinkingLevel: "low",
     parse: content => parseAnswerRatings(content, answers.length),
   });
   return { post_id: post.post_id, content_sha256: post.content_sha256, model, ...result };

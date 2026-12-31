@@ -29,7 +29,7 @@ export const CARD_BODY_MAX_CHARS = 100;
 export const REDDIT_LIFE_VIDEO_TITLE_MAX_CHARS = 20;
 
 /** 长回答喂给模型时的上界。实测最长 313 字，这个数只防异常输入，正常不会触发。 */
-const EVIDENCE_ANSWER_MAX_CHARS = 600;
+export const EVIDENCE_ANSWER_MAX_CHARS = 600;
 
 /**
  * 纯拉丁字符的括注，如「耳塞（earplugs）」「听力受损（noise induced hearing loss）」。
@@ -45,8 +45,7 @@ const LATIN_GLOSS = /\s*[（(]\s*[A-Za-z][A-Za-z0-9\s.,/'’&+-]*\s*[）)]/g;
  * 但视频一屏只有十行字，一个「（noise induced hearing loss）」就占掉两行，
  * 而视频观众既不会去查也复制不走。
  *
- * 用规则删而不是写进提示词：正文上限内的回答要求模型原样照抄，两条指令会打架，
- * 而模型照抄时保留括注其实是对的——该让它消失的是渲染前的这一步。
+ * 短答直接从候选原文回填，因此在选答前统一剥掉英文括注，保证上屏文字和字数判断一致。
  */
 export function stripLatinGloss(text: string): string {
   return compact(text.replace(LATIN_GLOSS, ""));
@@ -135,14 +134,20 @@ export function readRedditLifeWechatDrafts(archiveDir: string): { files: string[
 /**
  * 喂给模型的证据：全部合格问题连同各自的全部回答。
  *
- * 不抽样也不截到几十字：短回答要原样上屏，模型得看到完整文本才能照抄；
+ * 不抽样也不截到几十字：短回答由程序原样上屏，模型根据全文筛选；
  * 长回答要压缩，截断过的输入只会让它压出没头没尾的半句话。
  * 实测一天全量约两万字，一次调用装得下。
  */
 export function questionEvidence(questions: RedditLifeVideoQuestion[]): string {
   return questions
     .map(question => {
-      const answers = question.answers.map(entry => `${entry.index}. ${entry.answer.slice(0, EVIDENCE_ANSWER_MAX_CHARS)}`).join("\n");
+      const answers = question.answers
+        .map(entry => {
+          const text = [...entry.answer];
+          const mark = text.length > CARD_BODY_MAX_CHARS ? "*" : "";
+          return `${entry.index}${mark}. ${text.slice(0, EVIDENCE_ANSWER_MAX_CHARS).join("")}`;
+        })
+        .join("\n");
       return [`## 问题 ${question.index}（共 ${question.answers.length} 条回答）`, question.question, "", answers].join("\n");
     })
     .join("\n\n");

@@ -8,6 +8,8 @@ import { APICallError } from "ai";
 import { callBlogAiWithFailover, envAiConfig } from "../scripts/blog_ai_client.ts";
 import { fetchAiSnapshot, runtimeSnapshot, loadRuntimeCredentials } from "../scripts/ai_runtime_config.ts";
 import { generateJsonStageWithRetries } from "../scripts/ai_json_stage.ts";
+import { selectRedditLifeCards } from "../scripts/reddit_life_video_cards.ts";
+import { translateRedditTitles } from "../scripts/reddit_titles.ts";
 import { tempDir, withMocks } from "./helpers/mocks.ts";
 
 const CHAT_OK = JSON.stringify({ choices: [{ index: 0, message: { content: "## 标题\n\n" + "有效正文".repeat(80) } }] });
@@ -218,6 +220,160 @@ test("JSON generation stages regenerate invalid output on the primary and retain
   assert.equal(artifact("response-attempt-2.json").trim(), '{"summary":"valid"}');
   assert.match(artifact("error-attempt-1.txt"), /Unterminated string/);
   assert.match(artifact("retry-prompt-attempt-2.md"), /完整、合法且字段齐全/);
+});
+
+test("Reddit batches repair only invalid ranks and cache the complete, ordered result", async () => {
+  const titles = ["first $&", "skip", "duplicate", "missing", "last"].map((title, i) => ({ rank: i + 6, title }));
+  const request = () =>
+    translateRedditTitles({
+      task: "reddit-top20",
+      titles,
+      template: "{titles}",
+      model: "test-model",
+      artifactsDir: "",
+      allowSkip: true,
+    });
+  const prompts: [number, string][][] = [];
+  await withMocks(
+    {
+      env: {
+        AI_API_KEY: "test-key",
+        AI_CONFIG_JSON: configJson("test-model", undefined, false),
+        AI_RETRY_ATTEMPTS: "2",
+        AI_RETRY_DELAY_MS: "0",
+        REDDIT_TITLE_BATCH_SIZE: undefined,
+        AI_SUCCESS_CACHE_DIR: tempDir("title-cache"),
+      },
+      fetch: async (_, init) => {
+        const prompt = JSON.parse(String(init?.body)).messages.at(-1).content;
+        prompts.push(JSON.parse(prompt.split("\n")[0]));
+        const items =
+          prompts.length === 1
+            ? [
+                { rank: 10, title_zh: "末" },
+                { rank: 7, skip: true },
+                { rank: 6, title_zh: "首" },
+                { rank: 8, title_zh: "甲" },
+                { rank: 8, title_zh: "乙" },
+                { rank: 23, title_zh: "越界" },
+              ]
+            : [
+                { rank: 9, title_zh: "补" },
+                { rank: 8, title_zh: "正" },
+                { rank: 6, title_zh: "不得覆盖" },
+              ];
+        return Response.json({ choices: [{ index: 0, message: { content: JSON.stringify({ items }) } }] });
+      },
+    },
+    async () => {
+      const result = await request();
+      assert.deepEqual(
+        result.map(row => row.translation?.rank ?? null),
+        [6, null, 8, 9, 10]
+      );
+      assert.equal(result[0].translation?.title_zh, "首");
+      assert.equal(result[1].error, undefined);
+      assert.deepEqual(await request(), result);
+      assert.deepEqual(
+        prompts.map(rows => rows.map(([rank]) => rank)),
+        [
+          [6, 7, 8, 9, 10],
+          [8, 9],
+        ]
+      );
+      assert.equal(prompts[0][0][1], titles[0].title);
+    }
+  );
+});
+
+test("a failed title repair keeps valid translations and does not cache an incomplete batch", async () => {
+  const cache = tempDir("incomplete-title");
+  const request = () =>
+    translateRedditTitles({
+      task: "reddit-trending",
+      titles: [
+        { rank: 1, title: "one" },
+        { rank: 2, title: "two" },
+      ],
+      template: "{titles}",
+      model: "test-model",
+      artifactsDir: "",
+      allowSkip: false,
+    });
+  let calls = 0;
+  await withMocks(
+    {
+      env: {
+        AI_API_KEY: "test-key",
+        AI_CONFIG_JSON: configJson("test-model", undefined, false),
+        AI_SUCCESS_CACHE_DIR: cache,
+        AI_RETRY_ATTEMPTS: "2",
+        AI_RETRY_DELAY_MS: "0",
+        REDDIT_TITLE_BATCH_SIZE: undefined,
+      },
+      fetch: async () => {
+        calls++;
+        if (calls === 2) return new Response("rejected", { status: 400 });
+        const items = [{ rank: 1, title_zh: "甲" }, calls === 1 ? { rank: 2, skip: true } : { rank: 2, title_zh: "乙" }];
+        return Response.json({ choices: [{ index: 0, message: { content: JSON.stringify({ items }) } }] });
+      },
+    },
+    async () => {
+      const first = await request();
+      assert.equal(first[0].translation?.rank, 1);
+      assert.ok(first[1].error);
+      assert.equal((await request())[1].translation?.rank, 2);
+      assert.equal(calls, 3);
+    }
+  );
+});
+
+// Overlong cards used to trigger a second selection, dropping otherwise valid answers.
+test("only invalid long cards are sent for correction and the fixed issue is reusable", async () => {
+  const short = "短".repeat(100);
+  const long = "长".repeat(101);
+  const question = {
+    index: 1,
+    question: "题目",
+    answers: [
+      { index: 4, answer: short },
+      { index: 7, answer: long },
+    ],
+  };
+  const request = () => selectRedditLifeCards({ question, model: "test-model", artifactsDir: "", promptDir: path.resolve("prompts/blog") });
+  const prompts: string[] = [];
+  await withMocks(
+    {
+      env: {
+        AI_API_KEY: "test-key",
+        AI_CONFIG_JSON: configJson("test-model", undefined, false),
+        AI_RETRY_DELAY_MS: "0",
+        AI_RETRY_ATTEMPTS: "2",
+        AI_SUCCESS_CACHE_DIR: tempDir("cards-repair"),
+      },
+      fetch: async (_, init) => {
+        prompts.push(JSON.parse(String(init?.body)).messages.at(-1).content);
+        const content =
+          prompts.length === 1
+            ? { issues: [{ questionIndex: 1, title: "标题", cards: [{ sourceIndex: 7, body: long }, { sourceIndex: 4 }] }] }
+            : { cards: [{ id: 1, sourceIndex: 4, body: "压缩" }] };
+        return Response.json({ choices: [{ index: 0, message: { content: JSON.stringify(content) } }] });
+      },
+    },
+    async () => {
+      const result = await request();
+      assert.ok(prompts[1].includes(long) && !prompts[1].includes(short));
+      assert.deepEqual(
+        result.cards.map(card => [card.sourceIndex, card.verbatim]),
+        [
+          [7, false],
+          [4, true],
+        ]
+      );
+      assert.deepEqual(await request(), result);
+      assert.equal(prompts.length, 2);
+    }
+  );
 });
 
 // Gemini spent the entire 2026-12-15 Reddit card response budget on reasoning, leaving no JSON to parse.

@@ -34,7 +34,7 @@ test("Reddit life card batch takes every answer when a question has fewer than t
       {
         questionIndex: 1,
         title: "最该警惕的普通习惯",
-        cards: sourceIndexes.map(sourceIndex => ({ sourceIndex, body: question.answers[sourceIndex - 1]!.answer })),
+        cards: sourceIndexes.map(sourceIndex => ({ sourceIndex })),
       },
     ],
   });
@@ -46,6 +46,9 @@ test("Reddit life card batch takes every answer when a question has fewer than t
     [2, 1, 3]
   );
   assert.ok(selected!.cards.every(card => card.verbatim));
+  assert.equal(selected.cards[0].body, question.answers[1].answer);
+  const withLongAnswer = { ...question, answers: [...question.answers.slice(0, 2), { index: 3, answer: "长".repeat(101) }] };
+  assert.throws(() => validateRedditLifeVideoSelection(issue([1, 2, 3]), [withLongAnswer], 1, redditLifeCardCount), /empty body/);
   assert.throws(() => validateRedditLifeVideoSelection(issue([1, 2]), [question], 1, redditLifeCardCount), /exactly 3 cards/);
   // 每日视频不传 cardCount，仍是固定九条。
   assert.throws(() => validateRedditLifeVideoSelection(issue([1, 2, 3]), [question], 1), /exactly 9 cards/);

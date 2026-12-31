@@ -1,7 +1,7 @@
 # Reddit 人生精选竖屏视频技术方案
 
 状态：选卡在用，渲染与 Release 自 2026-09-26 起暂停
-最后更新：2026-10-16
+最后更新 2026-12-31
 
 > **2026-10-07 起的变化。**
 >
@@ -15,7 +15,7 @@
 > **刷新与评分先于所有下游产物。** `publish-reddit-life.yml` 在元数据入库之后调用 `refresh-reddit-life.yml`；默认 K=100，首页轮的新候选全部刷新。刷新后的回答由后续生成步骤统一写入文章与 `upstream-life.md`，并完成 hash 绑定的 AI 评分。
 >
 > - 向 SparkHub `POST /refresh/runs` 开一次任务，由 SparkHub 按后台配置选帖：人工请求最多 20 条，再加按领取顺序的前 K 个从未成功刷新的待用帖。K 保留上限，默认 100；历史成功素材复用，不再按 N 天重复刷新。
-> - 对这些帖子调用来源服务 `reddit-post-detail-source.v1`（`fetchRedditPostDetail`，每次最多 10 帖，超过分批）深抓评论，拼成 v7 source block 的形状，用上游 life 栏目同一份提示词 `reddit-item-summary`（numbered 口径）逐帖重写回答，逐帖回报 `POST /refresh/runs/{run}/items/{id}`，最后 `finish`。
+> - 对这些帖子调用来源服务 `reddit-post-detail-source.v1`（`fetchRedditPostDetail`，每次最多 10 帖，超过分批）深抓评论，按父子关系保留回答和直接回复，用上游 life 栏目同一份提示词 `reddit-item-summary` 逐帖整理段落，程序生成连续编号，逐帖回报 `POST /refresh/runs/{run}/items/{id}`，最后 `finish`。
 > - 回报中文标题并**整体替换**池里的 `content_md`（`reply_count` 由 SparkHub 重算），不保留旧版本，也不设条数下限保护。帖子在回报前已被领走（reserved / used）的，SparkHub 记为 rejected、不改正文。
 > - SparkHub 接受之后，refresh 脚本不直接编辑文章。生成脚本重新读取最终 archive，用同一份刷新正文生成 `src/content/posts/zh-cn/reddit-<date>-life.md` 与 `data/reddit-life-wechat/<date>/upstream-life.md`。
 > - 单帖失败（帖子被删或锁、没有顶层评论、模型判定排除主题、重试后仍不合格）只回报 error，旧回答不动，下次运行会再挑到它。刷新任务失败时不允许后续生成阶段绕过门槛。
@@ -65,7 +65,7 @@ publish-reddit-life.yml
        └─ SparkHub archive + data/reddit-life-wechat/<date>/0X-<postId>.md  ← 刷新且评分后的内容
        └─ scripts/generate_reddit_life_video.ts
             ├─ 解析出全部候选问题和回答
-            ├─ [Gemini] 一次选 2 组不同的 1 问 10 答，各生成 ≤20 字标题
+            ├─ [Gemini] 按配置选题，每题 9 条回答，各生成 ≤20 字标题
             └─ data/reddit-life-video/<date>/video.json v4 ← 提交
                  └─ video/（Remotion）
                       └─ out/<date>/1.mp4                  ← 不提交
@@ -78,12 +78,12 @@ publish-reddit-life.yml
 
 ## 4. 内容选取
 
-- **候选**：`reddit_life_video_source.ts` 从 SparkHub 领取已经刷新并完成 hash 评分的候选，再由 `parseRedditLifeVideoQuestions` 按 `## ` 二级标题和 `N\.` 编号切出问题与回答；回答少于 10 条的问题不进入候选。
-- **模型职责**：一次请求选出一个问题，选 10 条回答并生成内容标题，同时用于当天的视频和图片消息。原回答不超过 100 字时原样使用，超长时只压缩、不扩写。
-- **标题**：每组 `title` 必须是基于该组最终问题与回答生成的具体中文标题，最多 20 个 Unicode 字符；不得使用固定栏目名、日期或 `Reddit` 前缀，也不得照抄完整问题。图片消息直接复用，不再调用模型。
-- **硬约束**（校验不过就 JSON 重试）：恰好一组；每组恰好 10 条；所有 `sourceIndex` 都属于本组问题且互不重复；`body` 含中文、≤100 字且不长于原回答；`title` 满足上述边界。
-- **候选不足**：少于两个问题达到 10 条回答时写 `status: insufficient-candidates` 且不出片。
-- **提示词**：`prompts/blog/daily/reddit-life-video-cards.md`，与其他栏目同目录同命名习惯。
+每次选题的组数取视频和图文配置中的较大值。每道入选问题需要 9 条回答，候选不足时跳过。素材池单题卡片任务允许少于 9 条，候选数不超过 9 时全部使用。
+
+- 先由程序去掉英文括注。每条回答只要不超过 100 个 Unicode 字符，模型只返回 `sourceIndex`，程序从当前问题的候选里取回原文。编号带 `*` 的长答才需要返回压缩后的 `body`。
+- 每题的回答编号不能重复，禁止跨题取用。正文必须含中文且不超过 100 个字符。标题贴合入选内容，最多 20 个字符，不照抄问题，不加栏目名。
+- 如果只有长答正文缺失、超长或没有中文，重试时只提供这些回答，按临时编号回填。整组再次通过校验后才缓存。选题、阅读顺序和其他卡片不随局部重试改变。
+- 视频与图片任务共用 `prompts/blog/_reddit-life-card-rules.md`。自定义模板需要保留 `{card_rules}` 和 `{source_text}`。
 
 ## 5. 版式
 

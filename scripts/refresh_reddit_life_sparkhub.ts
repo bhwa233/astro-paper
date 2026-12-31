@@ -13,12 +13,12 @@
 // 下次运行会再挑到它。逐帖回报并写交接文件，超时也保留已成功的结果供评分继续。
 import path from "node:path";
 import { writeJson } from "./committed_handoff.ts";
-import { dateStringInTimeZone, envPositiveInt, mapWithConcurrency, parseArgs, repoRoot, stringArg, writeStderr, writeStdout } from "./blog_common.ts";
+import { chunks, dateStringInTimeZone, envPositiveInt, mapWithConcurrency, parseArgs, repoRoot, stringArg, writeStderr, writeStdout } from "./blog_common.ts";
 import { readPromptTemplate } from "./ai_blog_writer.ts";
 import { generateJsonStageWithRetries } from "./ai_json_stage.ts";
 import { envAiConfig } from "./blog_ai_client.ts";
 import { type RedditEvidenceComment, type RedditPostEvidence, REDDIT_TRENDING_MAX_DETAIL_POSTS, fetchRedditPostDetail } from "./reddit_trending_api.ts";
-import { parseRedditItemOutcome, redditCategoryByKey } from "./reddit_top20_compose.ts";
+import { redditItemStage, redditCategoryByKey, type RedditItemSummaryOutcome } from "./reddit_top20_compose.ts";
 import { loadRedditLifeConfig } from "./reddit_life_config.ts";
 import { finishRedditLifeRefreshRun, reportRedditLifeRefreshItem, sparkhubEndpoint, startRedditLifeRefreshRun } from "./sparkhub_client.ts";
 
@@ -32,8 +32,8 @@ const PROMPT_RANK = 1;
 type Outcome = { title: string; content: string } | { error: string };
 
 /**
- * 把单帖深抓证据拼成 reddit-top20 v7 source block 的形状，这样上游的 reddit-item-summary 提示词不用改就能读。
- * 行格式与来源服务 app/reddit.py 渲染 v7 块的写法一致（没有栏目行：这里只有一个栏目）。
+ * 与 redditSummaryEvidence 使用同样的缩进标记。评论总数和链接不参与生成，
+ * 不让无关元数据变化导致相同回答重复转写。
  */
 export function redditLifeEvidenceBlock(post: RedditPostEvidence): string {
   const repliesByParent = new Map<string, RedditEvidenceComment[]>();
@@ -42,22 +42,16 @@ export function redditLifeEvidenceBlock(post: RedditPostEvidence): string {
     repliesByParent.set(reply.parentId, [...(repliesByParent.get(reply.parentId) ?? []), reply]);
   }
   const lines = [
-    `${PROMPT_RANK}. [r/${post.subreddit}] ${post.title}`,
-    `- 评论数：${post.numComments ?? "未知"}`,
-    `- 来源：r/${post.subreddit}`,
+    `[r/${post.subreddit}] ${post.title}`,
     `- 发布时间：${post.publishedAt}`,
-    `- 帖子链接：https://www.reddit.com${post.permalink}`,
-    `- 正文类型：${post.body ? "作者正文" : "无正文"}`,
     `- 正文截断：${post.bodyTruncated ? "是" : "否"}`,
     `- 正文：${post.body || "（无正文）"}`,
-    `- 顶层回答（共 ${post.topComments.length} 条）：`,
-    "",
+    "回答",
   ];
-  post.topComments.forEach((comment, index) => {
-    lines.push(`  ${index + 1}. ${comment.text}`);
-    for (const reply of repliesByParent.get(comment.id) ?? []) lines.push(`    - 回复：${reply.text}`);
-  });
-  lines.push(`- 高赞直接回复：共 ${post.replies.length} 条，已附在对应顶层评论下。`);
+  for (const comment of post.topComments) {
+    lines.push(`- ${comment.text}`);
+    for (const reply of repliesByParent.get(comment.id) ?? []) lines.push(`  > ${reply.text}`);
+  }
   return lines.join("\n");
 }
 
@@ -76,8 +70,12 @@ export function redditLifeRefreshedContent(summary: string): string {
 async function rewrite(post: RedditPostEvidence, template: string, date: string, model: string, artifactsDir: string): Promise<Outcome> {
   const category = redditCategoryByKey("life");
   if (category.mode !== "summary") throw new Error("Reddit life category must be a summary category");
-  const prompt = template.replaceAll("{date}", date).replaceAll("{rank}", String(PROMPT_RANK)).replaceAll("{post_text}", redditLifeEvidenceBlock(post));
-  const outcome = await generateJsonStageWithRetries<Outcome>({
+  const prompt = template
+    .replaceAll("{date}", date)
+    .replaceAll("{rank}", String(PROMPT_RANK))
+    .replaceAll("{post_text}", () => redditLifeEvidenceBlock(post));
+  const stage = redditItemStage(PROMPT_RANK, category.summaryMinChars, category.summaryFormat, post.title);
+  const outcome = await generateJsonStageWithRetries<RedditItemSummaryOutcome>({
     task: "reddit-life-refresh",
     stage: `Reddit life refresh ${post.postId}`,
     artifactPrefix: post.postId,
@@ -87,16 +85,16 @@ async function rewrite(post: RedditPostEvidence, template: string, date: string,
     jitterMs: 1_000,
     maxTokens: 12_000,
     geminiThinkingLevel: "low",
-    parse: raw => {
-      const item = parseRedditItemOutcome(raw, PROMPT_RANK, category.summaryMinChars, category.summaryFormat);
-      if (!item) return { error: "Model excluded this post by topic" };
-      const content = redditLifeRefreshedContent(item.summary);
-      if (!/^\d+\\\.\s/m.test(content)) throw new Error("Rewritten replies have no numbered items");
-      return { title: item.title_zh, content };
+    partial: stage.partial,
+    parse: (raw, previous) => {
+      const result = stage.parse(raw, previous);
+      if (result.summary && !/^\d+\\?\.\s/m.test(result.summary.summary)) throw new Error("Rewritten replies have no numbered items");
+      return result;
     },
-    onExhausted: error => ({ error }),
+    onExhausted: error => ({ summary: null, error }),
   });
-  return outcome;
+  if (!outcome.summary) return { error: outcome.error || "Model excluded this post by topic" };
+  return { title: outcome.summary.title_zh, content: redditLifeRefreshedContent(outcome.summary.summary) };
 }
 
 async function refreshItem(
@@ -107,12 +105,6 @@ async function refreshItem(
   if (evidence.status !== "ok") return { error: `Reddit post ${evidence.status}${evidence.errorCode ? ` (${evidence.errorCode})` : ""}` };
   if (!evidence.topComments.length) return { error: "No top-level comments" };
   return rewrite(evidence, context.template, context.date, context.model, context.artifactsDir);
-}
-
-function chunks<T>(items: T[], size: number): T[][] {
-  const out: T[][] = [];
-  for (let index = 0; index < items.length; index += size) out.push(items.slice(index, index + size));
-  return out;
 }
 
 function githubRun(): { github_run_id: string | null; github_run_url: string | null } {

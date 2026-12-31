@@ -15,7 +15,8 @@ import { readPromptTemplate, resolvePromptFile } from "./ai_blog_writer.ts";
 import { generateJsonStageWithRetries, writeAiArtifact } from "./ai_json_stage.ts";
 import { parseModelJsonObject } from "./compose_common.ts";
 import { REDDIT_TRENDING_MAX_DETAIL_POSTS, fetchRedditTrendingBoard, type RedditTrendingBoard, type RedditTrendingItem } from "./reddit_trending_api.ts";
-import { parseRedditTitleTranslation, type RedditTitleTranslation } from "./reddit_top20_compose.ts";
+import { translateRedditTitles } from "./reddit_titles.ts";
+import type { RedditTitleTranslation } from "./reddit_top20_compose.ts";
 
 const SELECTION_PROMPT_TASK = "reddit-trending-selection";
 const ITEM_TITLE_PROMPT_TASK = "reddit-trending";
@@ -31,8 +32,6 @@ export const REDDIT_TRENDING_CANDIDATE_LIMIT = 25;
 export type RedditTrendingCandidate = RedditTrendingItem & { density: number };
 
 export type RedditTrendingSelection = { rank: number; reason: string };
-
-type RedditTrendingTitleOutcome = { translation: RedditTitleTranslation | null; error?: string };
 
 /** 讨论密度：评论数与分数之比。高分低评是「点个赞就划走」的图，高评是真在吵。 */
 export function discussionDensity(item: { score: number; numComments: number }): number {
@@ -147,7 +146,6 @@ export function parseRedditTrendingSelection(raw: string, candidateCount: number
 
 async function selectLongTailPosts({
   candidates,
-  candidateSource,
   date,
   model,
   promptDir,
@@ -155,7 +153,6 @@ async function selectLongTailPosts({
   repo,
 }: {
   candidates: RedditTrendingCandidate[];
-  candidateSource: string;
   date: string;
   model: string;
   promptDir: string;
@@ -164,10 +161,12 @@ async function selectLongTailPosts({
 }): Promise<RedditTrendingSelection[]> {
   const resolvedPromptDir = promptDir || path.join(repo, "prompts/blog");
   const template = fs.readFileSync(resolvePromptFile(resolvedPromptDir, SELECTION_PROMPT_TASK), "utf8");
+  // 候选编号是密度排序后的下标，原榜排名、链接和时间留在抓取证据里，供程序组装成文。
+  const evidence = candidates.map((item, index) => [index + 1, item.subreddit, item.title, item.score, item.numComments, item.density]);
   const prompt = template
     .replaceAll("{date}", date)
     .replaceAll("{max_posts}", String(REDDIT_TRENDING_MAX_DETAIL_POSTS))
-    .replaceAll("{source_text}", candidateSource);
+    .replaceAll("{source_text}", () => JSON.stringify(evidence));
   writeAiArtifact(artifactsDir, SELECTION_PROMPT_TASK, "prompt.md", prompt);
   return generateJsonStageWithRetries<RedditTrendingSelection[]>({
     task: SELECTION_PROMPT_TASK,
@@ -176,26 +175,14 @@ async function selectLongTailPosts({
     prompt,
     model,
     artifactsDir,
+    maxTokens: 4_096,
+    geminiThinkingLevel: "low",
     parse: content => parseRedditTrendingSelection(content, candidates.length),
     // 选不出题就当作「今天没有值得写的长尾选题」，让上层跳过当天，而不是让整个任务失败。
     onExhausted: message => {
       writeStderr(`WARN: [reddit-trending] ${message}; treating the day as having no long-tail picks`);
       return [];
     },
-  });
-}
-
-function translateRedditTrendingTitle(prompt: string, rank: number, model: string, artifactsDir: string): Promise<RedditTrendingTitleOutcome> {
-  return generateJsonStageWithRetries<RedditTrendingTitleOutcome>({
-    task: "reddit-trending",
-    stage: `Reddit trending title ${rank}`,
-    artifactPrefix: `item-${String(rank).padStart(2, "0")}-title`,
-    prompt,
-    model,
-    artifactsDir,
-    jitterMs: 1_000,
-    parse: content => ({ translation: parseRedditTitleTranslation(content, rank) }),
-    onExhausted: error => ({ translation: null, error }),
   });
 }
 
@@ -226,7 +213,7 @@ export async function buildCombinedRedditTrendingSource({
     return `${header}\n\n- 选题：0 条，当天榜单粗筛后没有候选。\n`;
   }
 
-  const selections = await selectLongTailPosts({ candidates, candidateSource: source, date, model, promptDir, artifactsDir, repo });
+  const selections = await selectLongTailPosts({ candidates, date, model, promptDir, artifactsDir, repo });
   writeStdout(`[reddit-trending] selected=${selections.length}/${candidates.length}\n`);
   for (const selection of selections) {
     writeStdout(`[reddit-trending] pick #${selection.rank} r/${candidates[selection.rank - 1].subreddit} ${candidates[selection.rank - 1].title}\n`);
@@ -241,13 +228,17 @@ export async function buildCombinedRedditTrendingSource({
   const template = readPromptTemplate(resolvedPromptDir, ITEM_TITLE_PROMPT_TASK, REDDIT_PROMPT_FRAGMENTS);
   const translated: Array<{ selection: RedditTrendingSelection; candidate: RedditTrendingCandidate; translation: RedditTitleTranslation }> = [];
   const failed: Array<{ rank: number; error: string }> = [];
-  for (const [index, item] of picked.entries()) {
-    const rank = index + 1;
-    const prompt = template.replaceAll("{date}", date).replaceAll("{rank}", String(rank)).replaceAll("{title}", item.candidate.title);
-    writeAiArtifact(artifactsDir, "reddit-trending", `item-${String(rank).padStart(2, "0")}-title-prompt.md`, prompt);
-    const outcome = await translateRedditTrendingTitle(prompt, rank, model, artifactsDir);
-    if (outcome.translation) translated.push({ ...item, translation: outcome.translation });
-    else failed.push({ rank, error: outcome.error || "title translation failed" });
+  const translations = await translateRedditTitles({
+    task: "reddit-trending",
+    titles: picked.map(({ candidate }, index) => ({ rank: index + 1, title: candidate.title })),
+    template: template.replaceAll("{date}", date),
+    model,
+    artifactsDir,
+    allowSkip: false,
+  });
+  for (const { rank, translation, error } of translations) {
+    if (translation) translated.push({ ...picked[rank - 1], translation });
+    else failed.push({ rank, error: error || "title translation failed" });
   }
   if (failed.length) {
     writeStderr(
@@ -265,7 +256,7 @@ export async function buildCombinedRedditTrendingSource({
   const combined = [
     summary,
     "",
-    "每帖仅由独立模型调用翻译原始标题；热度、来源、帖子链接与文章层级均由代码从榜单事实组装。",
+    "模型按批翻译原始标题，热度、来源、帖子链接与文章层级均由代码从榜单事实组装。",
     "",
     ...translated.map(({ selection, candidate, translation }, index) =>
       [

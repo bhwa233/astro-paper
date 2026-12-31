@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "archiveDate": "2026-12-31",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "d6c3bd4cb77edb1dfce87dbdf3ceb26a3c655123bbb0765922b5c59363524106",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "金钱消费",
+        "身心健康",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "4%的微小增幅在复利、健康与幸运值上能撬动巨大差异，人们在暴富、长寿与幸福感间各有取舍。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "避坑指南",
+        "高赞问答"
+      ],
+      "summary": "触控屏、强制联网与订阅制看似科技进步，实则牺牲了耐用性与便利，把简单需求复杂化。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

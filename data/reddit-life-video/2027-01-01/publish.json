@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "archiveDate": "2027-01-01",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "f02ea60d81985b88a412da158fbb4bb6c770d7e66fdb3344114443bf2fd6cdb5",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "金钱消费",
+        "灵魂拷问",
+        "意想不到"
+      ],
+      "summary": "看似微小的4%增量在复利或生死关头威力巨大，人们更看重利率漏洞、健康亲情与长远幸福。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "社会变迁",
+        "金钱消费",
+        "破防瞬间",
+        "亲身经历"
+      ],
+      "summary": "触控、联网与订阅制强行替代物理实体，厂商省了成本并借此收费，却把麻烦与风险全转嫁给用户。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    }
+  ]
+}

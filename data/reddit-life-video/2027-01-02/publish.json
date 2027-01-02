@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "archiveDate": "2027-01-02",
+  "model": "gemini-4-hydrogen",
+  "sourceSha": "1ba88de6bfd3ac387d2fc7ccc46dff650e4df613d0c2e4ee2abafc392c272589",
+  "issues": [
+    {
+      "position": 1,
+      "questionIndex": 1,
+      "status": "processed",
+      "tags": [
+        "人性观察",
+        "认知思维",
+        "从业者爆料",
+        "冷知识",
+        "反常识"
+      ],
+      "summary": "动物对人类表情、衣着和弱者极其敏感，敲玻璃、露齿笑是挑衅，而母性共鸣和慢眨眼能换来信任。",
+      "droppedTags": [],
+      "summaryOutOfBand": false,
+      "problems": []
+    },
+    {
+      "position": 2,
+      "questionIndex": 2,
+      "status": "processed",
+      "tags": [
+        "认知思维",
+        "身心健康",
+        "年轻人困境",
+        "中年人生",
+        "避坑指南"
+      ],
+      "summary": "奔三后潜力过期、身体折旧且无人兜底，真正的成熟是停止抱怨和等待，学会在无解的麻烦中扛起自己。",
+      "droppedTags": [],
+      "summaryOutOfBand": true,
+      "problems": []
+    }
+  ]
+}

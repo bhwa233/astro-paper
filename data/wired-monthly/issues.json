@@ -56,6 +56,14 @@
       "epubSha256": "68f526a3f09dc19743df7de07257113056d5cc72a6ac9a0c9fe827731a1c800f",
       "archivedAt": "2026-12-06",
       "postPath": "src/content/posts/zh-cn/连线-2026-12-02.md"
+    },
+    {
+      "key": "wired:2027-01-02:080b4663581071a3eec68bc8222d3b83fb495ad8b8c12201322f72ec1f4c17f2",
+      "issueDate": "2027-01-02",
+      "sourceCommit": "e6e89a40ea3bab654e439d0e2b648c46d901d4ad",
+      "epubSha256": "080b4663581071a3eec68bc8222d3b83fb495ad8b8c12201322f72ec1f4c17f2",
+      "archivedAt": "2027-01-02",
+      "postPath": "src/content/posts/zh-cn/连线-2027-01-02.md"
     }
   ]
 }
